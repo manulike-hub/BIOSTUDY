@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "bankVersion",
+    "questions"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "bankVersion": {
+      "type": "string"
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "topics",
+          "concept",
+          "difficulty",
+          "status",
+          "statements"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "topics": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 8,
+              "maximum": 16
+            }
+          },
+          "concept": {
+            "type": "string",
+            "minLength": 1
+          },
+          "difficulty": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "status": {
+            "enum": [
+              "DRAFT",
+              "REVIEW",
+              "REJECTED",
+              "APPROVED",
+              "PUBLISHED"
+            ]
+          },
+          "statements": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "text",
+                "truth",
+                "explanation",
+                "technique",
+                "references",
+                "knowledgeIds"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "truth": {
+                  "type": "boolean"
+                },
+                "explanation": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "technique": {
+                  "enum": [
+                    "G01",
+                    "G02",
+                    "G03",
+                    "G04",
+                    "G05",
+                    "G06",
+                    "G07",
+                    "G08",
+                    "G09",
+                    "G10",
+                    "G11",
+                    "G12",
+                    "G13",
+                    "G14",
+                    "G15"
+                  ]
+                },
+                "references": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "file",
+                      "page"
+                    ],
+                    "properties": {
+                      "file": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "page": {
+                        "type": "integer",
+                        "minimum": 1
+                      }
+                    }
+                  }
+                },
+                "knowledgeIds": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "image": {
+            "type": "object",
+            "required": [
+              "path",
+              "reference",
+              "alt"
+            ],
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "reference": {
+                "type": "object",
+                "required": [
+                  "file",
+                  "page"
+                ],
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "page": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              },
+              "alt": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

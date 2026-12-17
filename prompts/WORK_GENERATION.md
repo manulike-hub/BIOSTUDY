@@ -1,0 +1,2 @@
+# Prompt para Work — generación
+Lee las especificaciones, conocimiento extraído y PDF originales; usa el modelo de examen solo como guía de estilo. Genera 30 preguntas piloto originales de cuatro afirmaciones enrevesadas, con cobertura de los nueve temas y dificultad mayoritariamente 3–5. Cumple QUESTION_GENERATION.md y el esquema JSON. Cada afirmación debe tener clave, explicación, técnica y referencias verificables. Guarda en question_bank/drafts/pilot.json con estado DRAFT. No publiques ni simules validación independiente. Entrega informe de cobertura y distribución.

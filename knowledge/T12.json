@@ -1,0 +1,1426 @@
+[
+  {
+    "id": "T12-K001",
+    "topic": 12,
+    "section": "1. Origen, funciones y partes del tallo",
+    "concept": "Brote",
+    "proposition": "Tallo y hojas constituyen el brote, que se diferencia de la raíz ya en el embrión.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K002"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 2
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T12-K002",
+    "topic": 12,
+    "section": "1. Origen, funciones y partes del tallo",
+    "concept": "Brote",
+    "proposition": "La plúmula origina el brote y la radícula la raíz principal durante la germinación.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K001"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T12-K003",
+    "topic": 12,
+    "section": "1. Origen, funciones y partes del tallo",
+    "concept": "Continuidad de sistemas",
+    "proposition": "Los sistemas dérmico, fundamental y vascular se distribuyen por hoja, tallo y raíz.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K009",
+      "T12-K004"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T12-K004",
+    "topic": 12,
+    "section": "1. Origen, funciones y partes del tallo",
+    "concept": "Continuidad de sistemas",
+    "proposition": "El tallo mantiene la continuidad vascular entre raíz y hoja.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K003"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T12-K005",
+    "topic": 12,
+    "section": "1. Origen, funciones y partes del tallo",
+    "concept": "Funciones caulinares",
+    "proposition": "El tallo sostiene hojas, flores y frutos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K006"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T12-K006",
+    "topic": 12,
+    "section": "1. Origen, funciones y partes del tallo",
+    "concept": "Funciones caulinares",
+    "proposition": "El parénquima clorofílico permite fotosintetizar a los tallos verdes y el de reserva permite acumular sustancias.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K005",
+      "T12-K007"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T12-K007",
+    "topic": 12,
+    "section": "1. Origen, funciones y partes del tallo",
+    "concept": "Funciones caulinares",
+    "proposition": "El meristemo apical caulinar y los intercalares participan en el crecimiento del tallo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K006"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T12-K008",
+    "topic": 12,
+    "section": "1. Origen, funciones y partes del tallo",
+    "concept": "Organización caulinar",
+    "proposition": "Las hojas y ramas se organizan en el ápice del tallo, donde se observan primordios foliares y yemas laterales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K026",
+      "T12-K009",
+      "T14-K001"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T12-K009",
+    "topic": 12,
+    "section": "1. Origen, funciones y partes del tallo",
+    "concept": "Organización caulinar",
+    "proposition": "El entrenudo es el tramo de tallo entre dos nudos sucesivos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K008"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 4
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T12-K010",
+    "topic": 12,
+    "section": "2.1. Tallo primario de gimnospermas y dicotiledóneas",
+    "concept": "Organización transversal",
+    "proposition": "De la periferia al centro se distinguen epidermis, córtex, cilindro vascular y médula.",
+    "conditions": [
+      "Gimnospermas y dicotiledóneas con crecimiento primario"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K011"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 6
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 8
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T12-K011",
+    "topic": 12,
+    "section": "2.1. Tallo primario de gimnospermas y dicotiledóneas",
+    "concept": "Epidermis y córtex",
+    "proposition": "La epidermis caulinar presenta cutícula, células epidérmicas, estomas y tricomas.",
+    "conditions": [
+      "Tallo primario de gimnospermas y dicotiledóneas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K010",
+      "T12-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T12-K012",
+    "topic": 12,
+    "section": "2.1. Tallo primario de gimnospermas y dicotiledóneas",
+    "concept": "Epidermis y córtex",
+    "proposition": "El córtex contiene clorénquima en las capas externas y parénquima de reserva en las internas.",
+    "conditions": [
+      "Tallo primario de gimnospermas y dicotiledóneas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K011",
+      "T12-K013"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T12-K013",
+    "topic": 12,
+    "section": "2.1. Tallo primario de gimnospermas y dicotiledóneas",
+    "concept": "Epidermis y córtex",
+    "proposition": "Es frecuente encontrar colénquima bajo la epidermis y esclerénquima cerca del sistema vascular.",
+    "conditions": [
+      "Tallo primario de gimnospermas y dicotiledóneas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K012",
+      "T12-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T12-K014",
+    "topic": 12,
+    "section": "2.1. Tallo primario de gimnospermas y dicotiledóneas",
+    "concept": "Médula",
+    "proposition": "La médula está formada por parénquima de reserva y suele incluir esclerénquima.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K013",
+      "T12-K015"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T12-K015",
+    "topic": 12,
+    "section": "2.1. Tallo primario de gimnospermas y dicotiledóneas",
+    "concept": "Cilindro continuo",
+    "proposition": "En el cilindro continuo no hay áreas interfasciculares y el procambium separa el floema externo del xilema interno.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K014",
+      "T12-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 6
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T12-K016",
+    "topic": 12,
+    "section": "2.1. Tallo primario de gimnospermas y dicotiledóneas",
+    "concept": "Cilindro discontinuo",
+    "proposition": "En el cilindro discontinuo el parénquima interfascicular separa los haces dispuestos en anillo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K015",
+      "T12-K017"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T12-K017",
+    "topic": 12,
+    "section": "2.1. Tallo primario de gimnospermas y dicotiledóneas",
+    "concept": "Cilindro discontinuo",
+    "proposition": "Cada haz presenta de fuera adentro floema primario, procambium y xilema primario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T12-K018",
+    "topic": 12,
+    "section": "2.2 y 2.3. Monocotiledóneas y comparación",
+    "concept": "Haces dispersos",
+    "proposition": "En las monocotiledóneas los haces se dispersan por el tejido fundamental sin diferenciar córtex y médula.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K019"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 6
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T12-K019",
+    "topic": 12,
+    "section": "2.2 y 2.3. Monocotiledóneas y comparación",
+    "concept": "Haces dispersos",
+    "proposition": "Los haces suelen quedar rodeados por fibras perivasculares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K018"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T12-K020",
+    "topic": 12,
+    "section": "2.2 y 2.3. Monocotiledóneas y comparación",
+    "concept": "Tejido fundamental",
+    "proposition": "En el tallo de monocotiledónea el tejido fundamental incluye parénquima clorofílico y de reserva.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K021"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T12-K021",
+    "topic": 12,
+    "section": "2.2 y 2.3. Monocotiledóneas y comparación",
+    "concept": "Tejido fundamental",
+    "proposition": "Bajo su epidermis cutinizada suele haber colénquima o fibras de esclerénquima.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K020",
+      "T12-K022"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T12-K022",
+    "topic": 12,
+    "section": "2.2 y 2.3. Monocotiledóneas y comparación",
+    "concept": "Haz de monocotiledónea",
+    "proposition": "El haz ilustrado con aspecto de «cara de mosca» muestra una cavidad lisígena junto al xilema.",
+    "conditions": [
+      "Ejemplo de corte transversal"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K021",
+      "T12-K023"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T12-K023",
+    "topic": 12,
+    "section": "2.2 y 2.3. Monocotiledóneas y comparación",
+    "concept": "Tallos huecos",
+    "proposition": "El bambú y el arroz ilustran tallos huecos con haces dispersos en la pared del tallo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K022",
+      "T12-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T12-K024",
+    "topic": 12,
+    "section": "2.2 y 2.3. Monocotiledóneas y comparación",
+    "concept": "Maíz",
+    "proposition": "El corte de Zea mays permite distinguir haces dispersos, fibras perivasculares y estomas en la epidermis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K023",
+      "T12-K025"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T12-K025",
+    "topic": 12,
+    "section": "2.2 y 2.3. Monocotiledóneas y comparación",
+    "concept": "Diagnóstico del tallo primario",
+    "proposition": "Para distinguir los grupos en estructura primaria se combinan la distribución de los haces y el carácter homogéneo o heterogéneo del xilema.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T12-K026",
+    "topic": 12,
+    "section": "3.1. Formación de tejidos secundarios",
+    "concept": "Secuencia de engrosamiento",
+    "proposition": "Tras el crecimiento primario actúa primero el cambium vascular y después el felógeno, que forma la peridermis.",
+    "conditions": [
+      "Tallo leñoso"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K027"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 17
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T12-K027",
+    "topic": 12,
+    "section": "3.1. Formación de tejidos secundarios",
+    "concept": "Secuencia de engrosamiento",
+    "proposition": "Puede haber xilema y floema secundarios cuando todavía se conserva la epidermis.",
+    "conditions": [
+      "Tallo leñoso"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K026",
+      "T12-K028"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T12-K028",
+    "topic": 12,
+    "section": "3.1. Formación de tejidos secundarios",
+    "concept": "Continuidad vascular",
+    "proposition": "Si el cilindro primario es continuo, el procambium forma un cambium continuo y los tejidos secundarios también forman un cilindro continuo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K027",
+      "T12-K029"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T12-K029",
+    "topic": 12,
+    "section": "3.1. Formación de tejidos secundarios",
+    "concept": "Cambium en haces",
+    "proposition": "En un cilindro primario discontinuo, el procambium genera cambium fascicular y el parénquima entre haces genera cambium interfascicular.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K044",
+      "T12-K028",
+      "T12-K030",
+      "T12-K032"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T12-K030",
+    "topic": 12,
+    "section": "3.1. Formación de tejidos secundarios",
+    "concept": "Felógeno caulinar",
+    "proposition": "El esquema muestra el parénquima cortical o el colénquima como posibles orígenes del felógeno.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K037",
+      "T12-K029",
+      "T12-K031",
+      "T13-K046"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T12-K031",
+    "topic": 12,
+    "section": "3.1. Formación de tejidos secundarios",
+    "concept": "Felógeno caulinar",
+    "proposition": "En el corte con restos de epidermis el felógeno se sitúa entre súber externo y felodermis interna.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K030",
+      "T12-K032"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 22
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T12-K032",
+    "topic": 12,
+    "section": "3.1. Formación de tejidos secundarios",
+    "concept": "Persistencia de haces",
+    "proposition": "Se conserva un cilindro discontinuo si solo el cambium fascicular produce tejidos vasculares y el interfascicular forma parénquima.",
+    "conditions": [
+      "Cilindro primario discontinuo"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K029",
+      "T12-K031",
+      "T12-K033"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T12-K033",
+    "topic": 12,
+    "section": "3.1. Formación de tejidos secundarios",
+    "concept": "Cierre del cilindro",
+    "proposition": "Se obtiene un cilindro continuo cuando ambos cambium, fascicular e interfascicular, producen xilema y floema secundarios.",
+    "conditions": [
+      "Cilindro primario discontinuo"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K032"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T12-K034",
+    "topic": 12,
+    "section": "3.2. Tallo secundario de gimnospermas",
+    "concept": "Sección del pino",
+    "proposition": "En el pino se suceden peridermis, córtex, floema secundario, cambium vascular, xilema secundario, restos de xilema primario y médula.",
+    "conditions": [
+      "De fuera hacia dentro"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K035"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 27
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 29
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 30
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "T12-K035",
+    "topic": 12,
+    "section": "3.2. Tallo secundario de gimnospermas",
+    "concept": "Cilindro de gimnospermas",
+    "proposition": "El cilindro vascular secundario es continuo y se desintegra el floema primario.",
+    "conditions": [
+      "Gimnospermas del tema"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K034",
+      "T12-K036"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T12-K036",
+    "topic": 12,
+    "section": "3.2. Tallo secundario de gimnospermas",
+    "concept": "Cilindro de gimnospermas",
+    "proposition": "Al engrosar mucho el tallo la médula pasa a ser tejido muerto.",
+    "conditions": [
+      "Gimnospermas del tema"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K035",
+      "T12-K037"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T12-K037",
+    "topic": 12,
+    "section": "3.2. Tallo secundario de gimnospermas",
+    "concept": "Conductos y anillos",
+    "proposition": "Las secciones de pino con uno, dos y tres años de crecimiento secundario muestran conductos resiníferos, radios y acumulación de xilema.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K036",
+      "T12-K038"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 29
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T12-K038",
+    "topic": 12,
+    "section": "3.2. Tallo secundario de gimnospermas",
+    "concept": "Restos de floema",
+    "proposition": "Los cortes ilustran restos de floemas anteriores por fuera del floema secundario reciente.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K037"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 30
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "T12-K039",
+    "topic": 12,
+    "section": "3.3. Tallo secundario de dicotiledóneas",
+    "concept": "Organización secundaria",
+    "proposition": "Las dicotiledóneas leñosas pueden presentar un cilindro vascular continuo o haces secundarios separados por parénquima.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K040"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T12-K040",
+    "topic": 12,
+    "section": "3.3. Tallo secundario de dicotiledóneas",
+    "concept": "Organización secundaria",
+    "proposition": "En los haces secundarios el cambium fascicular separa el floema externo del xilema interno.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K039",
+      "T12-K041"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T12-K041",
+    "topic": 12,
+    "section": "3.3. Tallo secundario de dicotiledóneas",
+    "concept": "Organización secundaria",
+    "proposition": "Junto al primer anillo de xilema secundario persisten restos de xilema primario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K040",
+      "T12-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T12-K042",
+    "topic": 12,
+    "section": "3.3. Tallo secundario de dicotiledóneas",
+    "concept": "Hipérico",
+    "proposition": "El corte de Hypericum perforatum de un año muestra un cilindro secundario continuo sin peridermis todavía.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K041",
+      "T12-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "id": "T12-K043",
+    "topic": 12,
+    "section": "3.3. Tallo secundario de dicotiledóneas",
+    "concept": "Anillos y radios",
+    "proposition": "Los cortes de dicotiledóneas muestran anillos concéntricos atravesados por radios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K014",
+      "T12-K042",
+      "T12-K044",
+      "T13-K056"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 34
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 35
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 36
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "T12-K044",
+    "topic": 12,
+    "section": "3.3. Tallo secundario de dicotiledóneas",
+    "concept": "Anillos y radios",
+    "proposition": "Los anillos más antiguos del xilema están más cerca de la médula que los recientes.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 34
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "T12-K045",
+    "topic": 12,
+    "section": "3.3. Tallo secundario de dicotiledóneas",
+    "concept": "Lenticelas caulinares",
+    "proposition": "El poro y los espacios del tejido de relleno permiten intercambiar gases entre el interior del tallo y el ambiente.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K040",
+      "T12-K046"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "T12-K046",
+    "topic": 12,
+    "section": "3.3. Tallo secundario de dicotiledóneas",
+    "concept": "Lenticelas caulinares",
+    "proposition": "Las lenticelas pueden verse como líneas horizontales sobre la corteza.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K045"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "T12-K047",
+    "topic": 12,
+    "section": "3.4. Comparación y estructura de la madera",
+    "concept": "Diagnóstico de la madera",
+    "proposition": "La gimnosperma ilustrada presenta radios uniseriados y xilema homogéneo con traqueidas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K051",
+      "T12-K048",
+      "T13-K054"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 39
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 40
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "id": "T12-K048",
+    "topic": 12,
+    "section": "3.4. Comparación y estructura de la madera",
+    "concept": "Diagnóstico de la madera",
+    "proposition": "La dicotiledónea presenta radios multiseriados y xilema heterogéneo con traqueidas y vasos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K047",
+      "T12-K049"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 39
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 40
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "id": "T12-K049",
+    "topic": 12,
+    "section": "3.4. Comparación y estructura de la madera",
+    "concept": "Diagnóstico del floema",
+    "proposition": "El floema de gimnospermas conduce por células cribosas y el de dicotiledóneas incorpora también elementos de los tubos cribosos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K048",
+      "T12-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 39
+      }
+    ]
+  },
+  {
+    "id": "T12-K050",
+    "topic": 12,
+    "section": "3.4. Comparación y estructura de la madera",
+    "concept": "Albura",
+    "proposition": "La albura es xilema activo que conduce savia bruta y contiene elementos traqueales, fibras y parénquima.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K001",
+      "T12-K049",
+      "T12-K051",
+      "T12-K052"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "T12-K051",
+    "topic": 12,
+    "section": "3.4. Comparación y estructura de la madera",
+    "concept": "Albura",
+    "proposition": "Al cesar la conducción y morir las células parenquimáticas, la albura se convierte en duramen.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "T12-K052",
+    "topic": 12,
+    "section": "3.4. Comparación y estructura de la madera",
+    "concept": "Duramen",
+    "proposition": "El duramen es xilema no conductor que sostiene al árbol adulto.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K050",
+      "T12-K053"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "T12-K053",
+    "topic": 12,
+    "section": "3.4. Comparación y estructura de la madera",
+    "concept": "Duramen",
+    "proposition": "La médula es un resto de la estructura primaria situado hacia el interior del duramen.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K052"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "T12-K054",
+    "topic": 12,
+    "section": "3.4. Comparación y estructura de la madera",
+    "concept": "Organización del tallo leñoso",
+    "proposition": "El cambium vascular se mantiene entre el xilema y el floema secundarios y el cambium suberoso pertenece a la peridermis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 42
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 43
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 44
+      }
+    ]
+  },
+  {
+    "id": "T12-K055",
+    "topic": 12,
+    "section": "3.4. Comparación y estructura de la madera",
+    "concept": "Organización del tallo leñoso",
+    "proposition": "El floema secundario distribuye los azúcares procedentes de la fotosíntesis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K054"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "T12-K056",
+    "topic": 12,
+    "section": "4. Adaptaciones del tallo",
+    "concept": "Aerénquima",
+    "proposition": "El aerénquima desarrollado facilita el intercambio gaseoso y la flotación de órganos sumergidos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K016",
+      "T12-K057",
+      "T13-K057"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 45
+      }
+    ]
+  },
+  {
+    "id": "T12-K057",
+    "topic": 12,
+    "section": "4. Adaptaciones del tallo",
+    "concept": "Aerénquima",
+    "proposition": "En Typha domingensis se ilustra aerénquima tanto en la hoja como en el tallo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K056"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 46
+      }
+    ]
+  },
+  {
+    "id": "T12-K058",
+    "topic": 12,
+    "section": "4. Adaptaciones del tallo",
+    "concept": "Tallo acuático",
+    "proposition": "Las paredes finas y la falta de cutícula facilitan absorber agua y minerales.",
+    "conditions": [
+      "Adaptaciones de las plantas acuáticas descritas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K006",
+      "T12-K059"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 45
+      }
+    ]
+  },
+  {
+    "id": "T12-K059",
+    "topic": 12,
+    "section": "4. Adaptaciones del tallo",
+    "concept": "Tallo acuático",
+    "proposition": "Las células superficiales pueden contener cloroplastos, incluidas las epidérmicas.",
+    "conditions": [
+      "Adaptaciones de las plantas acuáticas descritas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K058",
+      "T12-K060"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 45
+      }
+    ]
+  },
+  {
+    "id": "T12-K060",
+    "topic": 12,
+    "section": "4. Adaptaciones del tallo",
+    "concept": "Tallo acuático",
+    "proposition": "El xilema y los tejidos de sostén están poco desarrollados.",
+    "conditions": [
+      "Adaptaciones de las plantas acuáticas descritas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K059",
+      "T12-K061"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 45
+      }
+    ]
+  },
+  {
+    "id": "T12-K061",
+    "topic": 12,
+    "section": "4. Adaptaciones del tallo",
+    "concept": "Tallo acuático",
+    "proposition": "Los órganos sumergidos descritos carecen de estomas.",
+    "conditions": [
+      "Adaptaciones de las plantas acuáticas descritas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K060"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 45
+      }
+    ]
+  },
+  {
+    "id": "T12-K062",
+    "topic": 12,
+    "section": "4. Adaptaciones del tallo",
+    "concept": "Tallo xerófito",
+    "proposition": "Los tallos xerófitos pueden ser esféricos o aplanados, como en Opuntia.",
+    "conditions": [
+      "Xerófitas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K063"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 47
+      }
+    ]
+  },
+  {
+    "id": "T12-K063",
+    "topic": 12,
+    "section": "4. Adaptaciones del tallo",
+    "concept": "Tallo xerófito",
+    "proposition": "El córtex verde puede asumir la fotosíntesis cuando se pierden las hojas en la estación seca o se reducen a espinas.",
+    "conditions": [
+      "Xerófitas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K062",
+      "T12-K064"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 47
+      }
+    ]
+  },
+  {
+    "id": "T12-K064",
+    "topic": 12,
+    "section": "4. Adaptaciones del tallo",
+    "concept": "Tallo xerófito",
+    "proposition": "La epidermis pluriestratificada, la cutícula gruesa y los estomas hundidos y protegidos por surcos o tricomas son adaptaciones descritas frente a la aridez.",
+    "conditions": [
+      "Xerófitas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K063",
+      "T12-K065"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 47
+      }
+    ]
+  },
+  {
+    "id": "T12-K065",
+    "topic": 12,
+    "section": "4. Adaptaciones del tallo",
+    "concept": "Reserva de agua",
+    "proposition": "En las cactáceas ilustradas el parénquima acuífero desarrollado presenta grandes vacuolas y contribuye al aspecto carnoso.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K018",
+      "T12-K064",
+      "T14-K059"
+    ],
+    "references": [
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 47
+      },
+      {
+        "file": "Tema12- El tallo.pdf",
+        "page": 48
+      }
+    ]
+  }
+]

@@ -1,0 +1,1169 @@
+[
+  {
+    "id": "T08-K001",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Tejido vegetal",
+    "proposition": "Un tejido agrupa células de morfología semejante que comparten función.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K002"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T08-K002",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "División celular",
+    "proposition": "Los tejidos meristemáticos o embrionarios conservan gran capacidad de división y carecen de diferenciación.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K001",
+      "T08-K003"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T08-K003",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "División celular",
+    "proposition": "Los tejidos adultos se diferencian y reducen o pierden su capacidad de dividirse según su especialización.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K002"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T08-K004",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Diversidad celular",
+    "proposition": "Parénquima y colénquima son simples porque cada uno reúne un solo tipo celular.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K005"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T08-K005",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Diversidad celular",
+    "proposition": "Epidermis, esclerénquima, xilema y floema se clasifican como complejos por reunir varios tipos celulares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K004",
+      "T08-K006"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T08-K006",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Tejidos adultos",
+    "proposition": "La clasificación funcional distingue tejidos fundamentales, protectores, mecánicos, conductores y secretores.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K005",
+      "T08-K007",
+      "T08-K009"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 3
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T08-K007",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Origen de los tejidos",
+    "proposition": "Los meristemos primarios producen epidermis, parénquima, colénquima, esclerénquima y tejidos vasculares primarios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K006",
+      "T08-K008"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T08-K008",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Origen de los tejidos",
+    "proposition": "Peridermis y tejidos vasculares secundarios proceden de meristemos secundarios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K007"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T08-K009",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Sistemas de tejidos",
+    "proposition": "Epidermis y peridermis forman el sistema dérmico protector.",
+    "conditions": [
+      "Plantas vasculares"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K006",
+      "T08-K010",
+      "T12-K003"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T08-K010",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Sistemas de tejidos",
+    "proposition": "El sistema fundamental integra el parénquima metabólico y de almacenamiento con el colénquima y el esclerénquima de sostén.",
+    "conditions": [
+      "Plantas vasculares"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K009",
+      "T08-K011"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T08-K011",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Sistemas de tejidos",
+    "proposition": "En el sistema vascular, el xilema conduce agua y nutrientes minerales y el floema distribuye productos de la fotosíntesis.",
+    "conditions": [
+      "Plantas vasculares"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K010",
+      "T08-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T08-K012",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Sistemas de tejidos",
+    "proposition": "El sistema vascular se continúa de la hoja al tallo y de este a la raíz.",
+    "conditions": [
+      "Plantas vasculares"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K011"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T08-K013",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Grupos vegetales",
+    "proposition": "Musgos y hepáticas son briófitos y carecen de verdaderos tejidos conductores, de sostén y protectores.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T08-K014",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Grupos vegetales",
+    "proposition": "Los pteridófitos son vasculares y carecen de flores y semillas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K013",
+      "T08-K015"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T08-K015",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Grupos vegetales",
+    "proposition": "Las espermatófitas poseen semillas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K014",
+      "T08-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T08-K016",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Grupos vegetales",
+    "proposition": "Las gimnospermas presentan semillas desnudas y carecen de fruto.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K015",
+      "T08-K017"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T08-K017",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Grupos vegetales",
+    "proposition": "En las angiospermas la semilla queda encerrada en un fruto.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K016",
+      "T08-K018"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T08-K018",
+    "topic": 8,
+    "section": "1. Clasificación de tejidos",
+    "concept": "Cotiledones",
+    "proposition": "El embrión de una dicotiledónea tiene dos cotiledones u hojas embrionarias y el de una monocotiledónea tiene uno.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K017",
+      "T16-K075"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T08-K019",
+    "topic": 8,
+    "section": "2. Tejidos meristemáticos",
+    "concept": "Autoperpetuación",
+    "proposition": "Las mitosis permiten al meristemo conservar células meristemáticas y aportar células que se diferencian.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K020"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T08-K020",
+    "topic": 8,
+    "section": "2. Tejidos meristemáticos",
+    "concept": "Autoperpetuación",
+    "proposition": "El aumento de tamaño de las células hijas tras la división contribuye al crecimiento.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K019"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T08-K021",
+    "topic": 8,
+    "section": "2. Tejidos meristemáticos",
+    "concept": "Célula meristemática",
+    "proposition": "Las células meristemáticas son pequeñas, redondeadas o alargadas, con núcleo grande y pared primaria delgada.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K022"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T08-K022",
+    "topic": 8,
+    "section": "2. Tejidos meristemáticos",
+    "concept": "Célula meristemática",
+    "proposition": "Su disposición compacta impide que queden espacios intercelulares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K021"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T08-K023",
+    "topic": 8,
+    "section": "2. Tejidos meristemáticos",
+    "concept": "Crecimiento primario",
+    "proposition": "Los meristemos primarios aumentan la longitud y la superficie de los órganos tanto en herbáceas como en leñosas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T08-K024",
+    "topic": 8,
+    "section": "2. Tejidos meristemáticos",
+    "concept": "Crecimiento primario",
+    "proposition": "Los apicales alargan tallo y raíz, y los intercalares alargan entrenudos y hojas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K023",
+      "T08-K025"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 8
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T08-K025",
+    "topic": 8,
+    "section": "2. Tejidos meristemáticos",
+    "concept": "Crecimiento secundario",
+    "proposition": "El cambium vascular y el suberoso son meristemos laterales que engrosan el tallo y la raíz.",
+    "conditions": [
+      "Plantas leñosas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 8
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T08-K026",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Meristemos apicales",
+    "proposition": "Los meristemos apicales ocupan los extremos del tallo y la raíz, incluidas las ramas y raíces laterales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K027",
+      "T12-K008"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T08-K027",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Meristemos apicales",
+    "proposition": "Del meristemo apical se originan protodermis, meristemo fundamental y procambium.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K026"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T08-K028",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Derivados primarios",
+    "proposition": "La protodermis origina la epidermis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K029",
+      "T09-K001"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 13
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T08-K029",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Derivados primarios",
+    "proposition": "El procambium da lugar al xilema y al floema primarios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K028",
+      "T08-K030"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 13
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T08-K030",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Derivados primarios",
+    "proposition": "El meristemo fundamental origina tejido parenquimático y de sostén.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K029",
+      "T08-K031"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T08-K031",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Ápice caulinar",
+    "proposition": "En el ápice de Coleus se distinguen primordios foliares y yemas laterales junto a las zonas meristemáticas.",
+    "conditions": [
+      "Ejemplo de Coleus"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K030",
+      "T08-K032"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T08-K032",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Haz vascular primario",
+    "proposition": "El esquema del tallo sitúa el procambium entre el floema primario externo y el xilema primario interno.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K031",
+      "T08-K033"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T08-K033",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Caliptra",
+    "proposition": "La caliptra recubre el ápice radical y renueva continuamente sus células parenquimáticas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K032",
+      "T08-K034",
+      "T13-K010"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T08-K034",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Caliptra",
+    "proposition": "La caliptra protege el meristemo y facilita la entrada de la raíz en el suelo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K033"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T08-K035",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Zonas de la raíz",
+    "proposition": "Al alejarse del ápice radical se suceden las zonas de división, elongación y diferenciación.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K036",
+      "T13-K009"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T08-K036",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Zonas de la raíz",
+    "proposition": "Los pelos radicales aparecen en la zona de diferenciación.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K035"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T08-K037",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Meristemos intercalares",
+    "proposition": "Los meristemos intercalares son porciones del meristemo apical caulinar separadas del ápice por tejidos adultos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K038"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T08-K038",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Meristemos intercalares",
+    "proposition": "En la base de entrenudos y en vainas o pecíolos foliares promueven el alargamiento local.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K037"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T08-K039",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Roseta",
+    "proposition": "La inactividad de los meristemos intercalares mantiene cortos los entrenudos y agrupadas las hojas basales.",
+    "conditions": [
+      "Plantas en roseta"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K040"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T08-K040",
+    "topic": 8,
+    "section": "2.1. Meristemos primarios",
+    "concept": "Roseta",
+    "proposition": "Los meristemos intercalares se activan al formarse el tallo floral.",
+    "conditions": [
+      "Plantas en roseta"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K039"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T08-K041",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Meristemos laterales",
+    "proposition": "Cada meristemo lateral forma un cilindro hueco continuo de una célula de espesor, paralelo a la circunferencia del órgano.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T08-K042",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Meristemos laterales",
+    "proposition": "Se forman al acabar el crecimiento primario del tallo o de la raíz de gimnospermas y dicotiledóneas leñosas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K041",
+      "T08-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T08-K043",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Meristemos laterales",
+    "proposition": "El procambium y células que recuperan actividad meristemática, como las del parénquima o el periciclo, pueden originar meristemos secundarios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T08-K044",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Cambium vascular del tallo",
+    "proposition": "El cilindro de cambium vascular puede derivar de un cilindro de procambium o de la unión de zonas fasciculares e interfasciculares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K045",
+      "T12-K029"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T08-K045",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Cambium vascular del tallo",
+    "proposition": "El cambium fascicular procede del procambium y el interfascicular del parénquima entre haces.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K044",
+      "T08-K046"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 20
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T08-K046",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Cambium vascular de la raíz",
+    "proposition": "En la raíz contribuyen al cambium vascular el procambium y el periciclo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K045",
+      "T08-K047",
+      "T13-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "T08-K047",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Actividad vascular",
+    "proposition": "El cambium vascular se sitúa entre xilema y floema y produce xilema secundario al interior y floema secundario al exterior.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K046",
+      "T08-K048"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T08-K048",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Actividad vascular",
+    "proposition": "La producción de xilema secundario supera a la de floema secundario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T08-K049",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Anillos de crecimiento",
+    "proposition": "La actividad del cambium vascular en primavera y verano añade cada año tejidos conductores secundarios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K050",
+      "T11-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T08-K050",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Anillos de crecimiento",
+    "proposition": "El xilema secundario se conserva en anillos anuales y el floema se destruye sin formar anillos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K049"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T08-K051",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Origen del felógeno",
+    "proposition": "El cambium suberoso o felógeno actúa después del vascular.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K052"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T08-K052",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Origen del felógeno",
+    "proposition": "En el tallo el felógeno surge del parénquima cortical próximo a la epidermis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K051",
+      "T08-K053"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T08-K053",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Origen del felógeno",
+    "proposition": "En la raíz se origina en el periciclo y ocupa una posición más interna.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K052"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T08-K054",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Peridermis",
+    "proposition": "La peridermis sustituye a la epidermis durante el crecimiento secundario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K055",
+      "T09-K037"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T08-K055",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Peridermis",
+    "proposition": "El felógeno produce hacia fuera súber o corcho de células muertas suberificadas y hacia dentro felodermis de células parenquimáticas vivas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K054"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 24
+      },
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T08-K056",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Actividad del felógeno",
+    "proposition": "En primavera y verano el felógeno produce más súber que felodermis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K057"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T08-K057",
+    "topic": 8,
+    "section": "2.2. Meristemos secundarios",
+    "concept": "Actividad del felógeno",
+    "proposition": "La felodermis se conserva y el súber se desprende con los tejidos primarios situados por fuera de él.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K056"
+    ],
+    "references": [
+      {
+        "file": "Tema08-Tejidos meristemáticos.pdf",
+        "page": 23
+      }
+    ]
+  }
+]

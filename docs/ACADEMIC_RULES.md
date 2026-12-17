@@ -1,0 +1,3 @@
+# Reglas académicas
+Temas 08–16: meristemos; protectores y secretores; parénquimas y mecánicos; conductores; tallo; raíz; hoja; flor; fruto y semilla.
+Extraer unidades evaluables con ID, tema, apartado, concepto, proposición, condiciones, excepciones, relaciones y referencias al archivo y página física (numeración desde 1). Inspeccionar tablas, esquemas y micrografías. Parafrasear; conservar terminología docente. No incorporar conocimientos externos ni corregir silenciosamente los apuntes. Registrar contradicciones y excluirlas hasta revisión. Una falsedad debe ser refutable con evidencia positiva del temario: la ausencia de información no basta. Toda parte de una afirmación compuesta debe poder comprobarse. No inferir reglas universales de un ejemplo aislado.

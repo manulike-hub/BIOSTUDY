@@ -1,0 +1,1505 @@
+[
+  {
+    "id": "T14-K001",
+    "topic": 14,
+    "section": "1. Origen y función",
+    "concept": "Primordios foliares",
+    "proposition": "Las hojas se desarrollan como expansiones laterales a partir de primordios formados en el ápice caulinar.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K008",
+      "T14-K002",
+      "T15-K001"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T14-K002",
+    "topic": 14,
+    "section": "1. Origen y función",
+    "concept": "Primordios foliares",
+    "proposition": "La hoja realiza fotosíntesis e intercambia gases por los estomas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K001"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T14-K003",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Limbo",
+    "proposition": "La lámina o limbo es la parte ensanchada de la hoja.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K004"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T14-K004",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Limbo",
+    "proposition": "El haz es su cara superior y el envés la inferior.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K003"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T14-K005",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Inserción foliar",
+    "proposition": "El pecíolo une el limbo al tallo en las hojas pecioladas, típicas de dicotiledóneas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K006"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 3
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T14-K006",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Inserción foliar",
+    "proposition": "La hoja sésil o sentada carece de pecíolo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K005",
+      "T14-K007"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 3
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T14-K007",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Inserción foliar",
+    "proposition": "La vaina es una base ensanchada que rodea parcial o totalmente el tallo y es típica de monocotiledóneas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K006"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 3
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T14-K008",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Hojas simples y compuestas",
+    "proposition": "Una hoja simple posee un limbo y en la compuesta cada lámina recibe el nombre de folíolo o pinna.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K009"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 3
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 4
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 5
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T14-K009",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Hojas simples y compuestas",
+    "proposition": "En el ejemplo de hoja compuesta los folíolos se insertan a lo largo del raquis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K008",
+      "T14-K010"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T14-K010",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Estípulas",
+    "proposition": "Las estípulas son pequeños apéndices de aspecto foliar en la base de las hojas estipuladas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K009",
+      "T14-K011"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T14-K011",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Disposición de las hojas",
+    "proposition": "Los esquemas distinguen hojas alternas, opuestas, opuestas decusadas y verticiladas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K010",
+      "T14-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T14-K012",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Disposición de las hojas",
+    "proposition": "En la disposición decusada los pares de hojas sucesivos se orientan en direcciones cruzadas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K011"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T14-K013",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Nerviación",
+    "proposition": "Los nervios constituyen el sistema conductor foliar.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T14-K014",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Nerviación",
+    "proposition": "Los esquemas distinguen nerviación pinnada, palmeada, reticulada, dicótoma y paralela.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K013"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T14-K015",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Nerviación por grupos",
+    "proposition": "La dicotiledónea típica presenta una red de nervios secundarios y terciarios a partir de un nervio principal.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T14-K016",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Nerviación por grupos",
+    "proposition": "Las monocotiledóneas típicas presentan nervios paralelos de grosor similar.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K015",
+      "T14-K017"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T14-K017",
+    "topic": 14,
+    "section": "2. Morfología foliar",
+    "concept": "Nerviación por grupos",
+    "proposition": "En gimnospermas se describen hojas uninervias o con nerviación dicótoma.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T14-K018",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Epidermis y mesófilo",
+    "proposition": "El mesófilo clorofílico queda entre las epidermis del haz y del envés.",
+    "conditions": [
+      "Hoja de dicotiledónea"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K019"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T14-K019",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Epidermis y mesófilo",
+    "proposition": "Las epidermis cutinizadas pueden presentar una o varias capas, estomas y tricomas protectores o secretores.",
+    "conditions": [
+      "Hoja de dicotiledónea"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K018"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T14-K020",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Empalizada",
+    "proposition": "La empalizada presenta células alargadas y compactas perpendiculares a la epidermis, con cloroplastos grandes y abundantes.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K009",
+      "T14-K021",
+      "T14-K022"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T14-K021",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Empalizada",
+    "proposition": "Se dispone en una o varias capas normalmente bajo el haz.",
+    "conditions": [],
+    "exceptions": [
+      "Puede aparecer en ambas caras de la hoja."
+    ],
+    "relatedIds": [
+      "T14-K020"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T14-K022",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Parénquima lagunar",
+    "proposition": "El parénquima lagunar o esponjoso se sitúa entre empalizada y epidermis inferior en los cortes típicos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K020",
+      "T14-K023"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T14-K023",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Parénquima lagunar",
+    "proposition": "Sus células redondeadas dejan amplios espacios intercelulares y poseen menos cloroplastos y más pequeños que las de empalizada.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K022"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T14-K024",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Nervios foliares",
+    "proposition": "El nervio central es de mayor diámetro que los laterales.",
+    "conditions": [
+      "Dicotiledóneas de los cortes"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K025"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 13
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T14-K025",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Nervios foliares",
+    "proposition": "En el haz vascular el xilema primario mira al haz foliar y el floema primario al envés, con el procambium entre ambos.",
+    "conditions": [
+      "Dicotiledóneas de los cortes"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K024",
+      "T14-K026"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T14-K026",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Nervios foliares",
+    "proposition": "El nervio principal puede estar reforzado por colénquima o esclerénquima.",
+    "conditions": [
+      "Dicotiledóneas de los cortes"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K025",
+      "T14-K027"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T14-K027",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Vaina perivascular",
+    "proposition": "La vaina que rodea al haz vascular de la dicotiledónea típica descrita contiene pocos cloroplastos o carece de ellos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K026",
+      "T14-K028"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T14-K028",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Hojas de sol y sombra",
+    "proposition": "Las hojas de sol de Fagus sylvatica presentan cutícula más gruesa y más capas de empalizada que las de sombra.",
+    "conditions": [
+      "Ejemplo del haya"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K027",
+      "T14-K029"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T14-K029",
+    "topic": 14,
+    "section": "3.1. Dicotiledóneas",
+    "concept": "Tricomas",
+    "proposition": "El tomate ilustra tricomas secretores y el geranio muestra tricomas protectores y secretores.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K028"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T14-K030",
+    "topic": 14,
+    "section": "3.2. Monocotiledóneas",
+    "concept": "Morfología y epidermis",
+    "proposition": "La monocotiledónea típica tiene limbo alargado y estrecho con vaina y sin pecíolo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K031"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T14-K031",
+    "topic": 14,
+    "section": "3.2. Monocotiledóneas",
+    "concept": "Morfología y epidermis",
+    "proposition": "Sus epidermis son monoestratificadas y cutinizadas, con estomas y tricomas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K030"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T14-K032",
+    "topic": 14,
+    "section": "3.2. Monocotiledóneas",
+    "concept": "Mesófilo y nervios",
+    "proposition": "El mesófilo de la monocotiledónea descrita carece de diferenciación en empalizada y lagunar.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K033"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 17
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T14-K033",
+    "topic": 14,
+    "section": "3.2. Monocotiledóneas",
+    "concept": "Mesófilo y nervios",
+    "proposition": "Los nervios paralelos presentan haces de diámetro similar con xilema hacia el haz y floema hacia el envés.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K032",
+      "T14-K034"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 17
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T14-K034",
+    "topic": 14,
+    "section": "3.2. Monocotiledóneas",
+    "concept": "Mesófilo y nervios",
+    "proposition": "Cada haz está rodeado de una vaina perivascular.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K033",
+      "T14-K035"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 17
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T14-K035",
+    "topic": 14,
+    "section": "3.2. Monocotiledóneas",
+    "concept": "Células buliformes",
+    "proposition": "Los cortes ilustran células buliformes en la epidermis superior y fibras próximas a los haces.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K034",
+      "T14-K036"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T14-K036",
+    "topic": 14,
+    "section": "3.2. Monocotiledóneas",
+    "concept": "Separación de vainas en C3",
+    "proposition": "En las hojas C3 de monocotiledóneas descritas se observan más de cuatro células del mesófilo entre vainas consecutivas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K035",
+      "T14-K037"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 17
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 22
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T14-K037",
+    "topic": 14,
+    "section": "3.2. Monocotiledóneas",
+    "concept": "Ejemplos C3",
+    "proposition": "El trigo y Bromus se presentan como ejemplos de monocotiledóneas C3.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K036"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T14-K038",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Hoja C3",
+    "proposition": "En las hojas C3 la Rubisco fija el CO₂ atmosférico en el mesófilo mediante el ciclo de Calvin y se forman compuestos de tres carbonos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K039"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T14-K039",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Hoja C3",
+    "proposition": "La vaina perivascular de las hojas C3 descritas no realiza el ciclo de Calvin.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K038"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T14-K040",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Distribución de cloroplastos",
+    "proposition": "En las monocotiledóneas C3 comparadas el mesófilo reúne más del 90 % de los cloroplastos y la vaina menos del 10 % o ninguno.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K041"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T14-K041",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Distribución de cloroplastos",
+    "proposition": "En las C4 los cloroplastos se distribuyen entre mesófilo y vaina.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K040",
+      "T14-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T14-K042",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Anatomía Kranz",
+    "proposition": "En la anatomía en corona o Kranz las grandes células de la vaina rodean al haz y las pequeñas del mesófilo se disponen radialmente a su alrededor.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K041",
+      "T14-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T14-K043",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Mesófilo C4",
+    "proposition": "La PEP carboxilasa fija CO₂ atmosférico en el mesófilo y da lugar a ácidos de cuatro carbonos como el oxalacético.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K042",
+      "T14-K044"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T14-K044",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Mesófilo C4",
+    "proposition": "El mesófilo C4 descrito no realiza el ciclo de Calvin.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T14-K045",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Vaina C4",
+    "proposition": "La descarboxilación de los ácidos de cuatro carbonos libera CO₂ en las células de la vaina.",
+    "conditions": [
+      "Hojas C4 descritas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K046"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 24
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T14-K046",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Vaina C4",
+    "proposition": "En la vaina la Rubisco incorpora ese CO₂ al ciclo de Calvin y se forman compuestos de tres carbonos.",
+    "conditions": [
+      "Hojas C4 descritas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K045"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 24
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T14-K047",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Ejemplos C4",
+    "proposition": "El maíz, la caña de azúcar y Setaria viridis se presentan como ejemplos C4.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K048"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 25
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 26
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T14-K048",
+    "topic": 14,
+    "section": "3.3. Anatomía y fijación del carbono",
+    "concept": "Ejemplos C4",
+    "proposition": "Las vainas de los ejemplos C4 están más próximas entre sí que las de los ejemplos C3 comparados.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T14-K049",
+    "topic": 14,
+    "section": "3.4. Gimnospermas",
+    "concept": "Acícula de pino",
+    "proposition": "La acícula presenta cutícula gruesa, estomas hundidos e hipodermis esclerenquimática de sostén.",
+    "conditions": [
+      "Hoja de pino ilustrada"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 29
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T14-K050",
+    "topic": 14,
+    "section": "3.4. Gimnospermas",
+    "concept": "Acícula de pino",
+    "proposition": "En el mesófilo hay parénquima clorofílico de células lobuladas y conductos resiníferos.",
+    "conditions": [
+      "Hoja de pino ilustrada"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K049",
+      "T14-K051"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 29
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T14-K051",
+    "topic": 14,
+    "section": "3.4. Gimnospermas",
+    "concept": "Acícula de pino",
+    "proposition": "El nervio central comprende dos haces vasculares rodeados de tejido de transfusión y endodermis.",
+    "conditions": [
+      "Hoja de pino ilustrada"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 29
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T14-K052",
+    "topic": 14,
+    "section": "3.4. Gimnospermas",
+    "concept": "Tejido de transfusión",
+    "proposition": "El tejido de transfusión de la acícula es parénquima sin cloroplastos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K022",
+      "T14-K053"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 29
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T14-K053",
+    "topic": 14,
+    "section": "3.4. Gimnospermas",
+    "concept": "Tejido de transfusión",
+    "proposition": "La endodermis de la acícula forma una capa celular con banda de Caspary.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K052"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "T14-K054",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Hojas acuáticas",
+    "proposition": "Las hojas sumergidas son finas y carecen de cutícula, lo que facilita difusión gaseosa y absorción.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "T14-K055",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Hojas acuáticas",
+    "proposition": "Las emergentes presentan cutícula delgada y abundantes estomas elevados en el haz.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K054",
+      "T14-K056"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "T14-K056",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Hojas acuáticas",
+    "proposition": "En las plantas acuáticas descritas se reducen los tejidos de sostén y los vasculares, que pueden faltar.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "T14-K057",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Aerénquima foliar",
+    "proposition": "El aerénquima del mesófilo presenta amplios espacios que favorecen flotación y difusión de gases.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K057",
+      "T14-K058"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 31
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "id": "T14-K058",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Aerénquima foliar",
+    "proposition": "Los cortes de Nymphaea y arroz ilustran grandes espacios intercelulares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K057"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 31
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T14-K059",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Xerófitas suculentas",
+    "proposition": "Las hojas carnosas combinan mucho volumen con poca superficie y acumulan agua en parénquima acuífero.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K065",
+      "T14-K060"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 34
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 35
+      }
+    ]
+  },
+  {
+    "id": "T14-K060",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Xerófitas suculentas",
+    "proposition": "En Aloe vera se distinguen parénquimas acuífero y clorofílico y haces vasculares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K059"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 35
+      }
+    ]
+  },
+  {
+    "id": "T14-K061",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Xerófitas",
+    "proposition": "En cactus con hojas reducidas a espinas el tallo asume la fotosíntesis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K062"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 34
+      }
+    ]
+  },
+  {
+    "id": "T14-K062",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Xerófitas",
+    "proposition": "La epidermis puede ser pluriestratificada y presentar cutícula gruesa, tricomas y estomas hundidos o en criptas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K061",
+      "T14-K063"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 34
+      }
+    ]
+  },
+  {
+    "id": "T14-K063",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Xerófitas",
+    "proposition": "La empalizada puede ocupar las dos caras y el parénquima acuífero sustituir al lagunar.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K062",
+      "T14-K064"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 34
+      }
+    ]
+  },
+  {
+    "id": "T14-K064",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Xerófitas",
+    "proposition": "El tema describe abundancia de xilema en las hojas xerófitas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K063",
+      "T14-K065"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 34
+      }
+    ]
+  },
+  {
+    "id": "T14-K065",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Enrollamiento foliar",
+    "proposition": "Ammophila arenaria ilustra una hoja enrollada con tricomas y estomas protegidos en criptas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K064",
+      "T14-K066"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "T14-K066",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Adelfa",
+    "proposition": "Nerium oleander presenta epidermis pluriestratificada, cutícula gruesa y criptas con estomas y tricomas en el envés.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K021",
+      "T14-K065",
+      "T14-K067"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 37
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "T14-K067",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Adelfa",
+    "proposition": "En esta hoja xeromórfica coexisten parénquima lagunar y empalizada en ambas caras.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K066"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 37
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "T14-K068",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Olivo",
+    "proposition": "Los cortes del olivo muestran tricomas y epidermis pluriestratificada en el envés.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K028",
+      "T14-K069"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 39
+      },
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "T14-K069",
+    "topic": 14,
+    "section": "4. Adaptaciones de las hojas",
+    "concept": "Olivo",
+    "proposition": "En la hoja de olivo se distinguen parénquimas en empalizada y lagunar y macroesclereidas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K068"
+    ],
+    "references": [
+      {
+        "file": "Tema14- La hoja.pdf",
+        "page": 40
+      }
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+# Evaluación
+Por pregunta: P=max(0,A-floor(E/2)); A aciertos, E errores, B blancos; A+E+B=4. Los blancos no penalizan, los errores no se acumulan entre preguntas. Nota=10*sum(P)/(4*N). N debe ser positivo. Redondear solo al mostrar.
+Casos (A,E,B,P): (4,0,0,4); (3,1,0,3); (3,0,1,3); (2,2,0,1); (2,1,1,2); (2,0,2,2); (1,3,0,0); (1,2,1,0); (1,1,2,1); (1,0,3,1); cualquier caso A=0 da 0. Probar las 15 combinaciones y las 81 secuencias de acierto/error/blanco. Probar cuatro preguntas con un error cada una: 12/16, nota 7.5. Guardar aciertos, errores, blancos y penalización efectiva A-P. No confundir nota con porcentaje de aciertos.

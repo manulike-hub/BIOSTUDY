@@ -1,0 +1,1342 @@
+[
+  {
+    "id": "T13-K001",
+    "topic": 13,
+    "section": "1. Origen, funciones y partes de la raíz",
+    "concept": "Raíz principal",
+    "proposition": "La raíz principal deriva del meristemo apical de la radícula embrionaria.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K002",
+      "T16-K072"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T13-K002",
+    "topic": 13,
+    "section": "1. Origen, funciones y partes de la raíz",
+    "concept": "Raíz principal",
+    "proposition": "Absorción de agua y minerales, fijación al suelo y reserva son funciones de la raíz.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K001"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T13-K003",
+    "topic": 13,
+    "section": "1. Origen, funciones y partes de la raíz",
+    "concept": "Ramificación radical",
+    "proposition": "El ápice radical no organiza estructuras laterales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K004"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T13-K004",
+    "topic": 13,
+    "section": "1. Origen, funciones y partes de la raíz",
+    "concept": "Ramificación radical",
+    "proposition": "Las raíces laterales surgen del periciclo en partes ya maduras de la raíz.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K003"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T13-K005",
+    "topic": 13,
+    "section": "1. Origen, funciones y partes de la raíz",
+    "concept": "Raíces adventicias",
+    "proposition": "Las raíces adventicias nacen de tejidos maduros de otros órganos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K006"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T13-K006",
+    "topic": 13,
+    "section": "1. Origen, funciones y partes de la raíz",
+    "concept": "Raíces adventicias",
+    "proposition": "Las adventicias caulógenas se originan en tallos y las filógenas en hojas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K005"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T13-K007",
+    "topic": 13,
+    "section": "1. Origen, funciones y partes de la raíz",
+    "concept": "Sistemas radicales",
+    "proposition": "En la dicotiledónea representada se diferencia la raíz principal de sus ramificaciones.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K008"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 5
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T13-K008",
+    "topic": 13,
+    "section": "1. Origen, funciones y partes de la raíz",
+    "concept": "Sistemas radicales",
+    "proposition": "En la monocotiledónea ilustrada las raíces adventicias de la base caulinar sustituyen a la principal y forman un sistema fasciculado.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K007"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 5
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T13-K009",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Organización longitudinal",
+    "proposition": "Desde la caliptra hacia la parte madura se suceden división, elongación y zona pilífera.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K035",
+      "T09-K036",
+      "T13-K010"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T13-K010",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Mucílago",
+    "proposition": "El mucílago que se desprende de la caliptra es un polisacárido gelatinoso que lubrica la raíz y facilita la penetración en el suelo.",
+    "conditions": [
+      "Ejemplo del maíz"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K033",
+      "T13-K009",
+      "T13-K011"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 8
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T13-K011",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Zonas y medidas",
+    "proposition": "La zona de división forma células nuevas y se representa con 0,5–1,5 mm.",
+    "conditions": [
+      "Intervalos del esquema docente"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K010",
+      "T13-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T13-K012",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Zonas y medidas",
+    "proposition": "En la zona de elongación de 4–10 mm las células crecen y empiezan a diferenciarse.",
+    "conditions": [
+      "Intervalos del esquema docente"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K011",
+      "T13-K013"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T13-K013",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Zonas y medidas",
+    "proposition": "La zona pilífera o de maduración de 10–50 mm presenta tejidos adultos diferenciados.",
+    "conditions": [
+      "Intervalos del esquema docente"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T13-K014",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Rizodermis",
+    "proposition": "De fuera adentro se encuentran rizodermis, córtex, periciclo y tejidos vasculares primarios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K031",
+      "T13-K015"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T13-K015",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Rizodermis",
+    "proposition": "Las células alargadas de pared delgada de la rizodermis carecen de cutícula y estomas y originan pelos en la zona pilífera.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T13-K016",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Córtex radical",
+    "proposition": "El córtex entre epidermis y periciclo es más ancho que el caulinar y contiene numerosas capas de parénquima de reserva.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K017"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T13-K017",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Córtex radical",
+    "proposition": "El córtex radical puede contener esclerénquima pero carece de colénquima.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K016",
+      "T13-K018"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T13-K018",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Córtex radical",
+    "proposition": "La endodermis constituye la capa más interna del córtex.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K017",
+      "T13-K019"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T13-K019",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Exodermis",
+    "proposition": "Justo bajo la epidermis puede diferenciarse una exodermis de una o varias capas.",
+    "conditions": [],
+    "exceptions": [
+      "Hay raíces sin exodermis."
+    ],
+    "relatedIds": [
+      "T13-K018",
+      "T13-K020"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T13-K020",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Suberificación externa",
+    "proposition": "Una exodermis totalmente suberificada impide absorber agua.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K019",
+      "T13-K021"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T13-K021",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Suberificación externa",
+    "proposition": "La suberificación parcial obliga al agua y a los nutrientes a entrar en el citoplasma de las células exodérmicas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K020",
+      "T13-K022"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T13-K022",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Banda de Caspary",
+    "proposition": "En el estado I un cinturón impermeable de lignina y suberina ocupa las paredes radiales y transversales de la endodermis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K021",
+      "T13-K023",
+      "T14-K052"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T13-K023",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Absorción selectiva",
+    "proposition": "La banda de Caspary interrumpe el tránsito entre las células y obliga a atravesar la membrana plasmática antes de llegar al xilema.",
+    "conditions": [
+      "Endodermis joven"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K022",
+      "T13-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 16
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T13-K024",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Maduración endodérmica",
+    "proposition": "En el estado II se superpone a la banda de Caspary una capa continua de suberina en toda la pared.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K023",
+      "T13-K025"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T13-K025",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Maduración endodérmica",
+    "proposition": "El estado III añade una capa de celulosa.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K024",
+      "T13-K026"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T13-K026",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Células de paso",
+    "proposition": "En zonas maduras la mayor parte de la endodermis se hace impermeable.",
+    "conditions": [],
+    "exceptions": [
+      "Frente al xilema primario las células de paso mantienen solo la banda de Caspary y siguen siendo permeables."
+    ],
+    "relatedIds": [
+      "T13-K025",
+      "T13-K027"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T13-K027",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Zonas viejas",
+    "proposition": "Cuando también se suberifican las células de paso cesa la absorción de agua en esa zona de la raíz.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K026",
+      "T13-K028"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T13-K028",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Periciclo",
+    "proposition": "El periciclo está bajo la endodermis y consta de una o más capas parenquimáticas capaces de recuperar actividad meristemática.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K027",
+      "T13-K029"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T13-K029",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Periciclo",
+    "proposition": "Del periciclo proceden las raíces laterales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K028",
+      "T13-K030"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T13-K030",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Periciclo",
+    "proposition": "El periciclo aporta todo el felógeno y parte del cambium vascular cuando hay crecimiento secundario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K029",
+      "T13-K031"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T13-K031",
+    "topic": 13,
+    "section": "2. Raíz primaria",
+    "concept": "Emergencia lateral",
+    "proposition": "Las raíces laterales atraviesan el córtex desde su origen interno y emergen a distintas alturas de la raíz principal.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K030"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T13-K032",
+    "topic": 13,
+    "section": "2.1. Cilindro vascular y diagnóstico",
+    "concept": "Haces radiales",
+    "proposition": "En las raíces con xilema radial los haces separados de floema primario alternan con los radios del xilema.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K033"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 21
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T13-K033",
+    "topic": 13,
+    "section": "2.1. Cilindro vascular y diagnóstico",
+    "concept": "Haces radiales",
+    "proposition": "La clasificación de la raíz utiliza el número de haces de xilema primario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K032",
+      "T13-K034"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 21
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T13-K034",
+    "topic": 13,
+    "section": "2.1. Cilindro vascular y diagnóstico",
+    "concept": "Número de radios",
+    "proposition": "Las raíces diarca, triarca y tetrarca presentan respectivamente dos, tres y cuatro radios de xilema.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K033",
+      "T13-K035"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 21
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 22
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T13-K035",
+    "topic": 13,
+    "section": "2.1. Cilindro vascular y diagnóstico",
+    "concept": "Raíces pentarcas y exarcas",
+    "proposition": "El tema denomina pentarca a la raíz con cinco haces y exarca a la de seis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K034",
+      "T13-K036"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T13-K036",
+    "topic": 13,
+    "section": "2.1. Cilindro vascular y diagnóstico",
+    "concept": "Raíz poliarca",
+    "proposition": "En la raíz poliarca numerosos haces de xilema alternan periféricamente con el floema y dejan médula central.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K035",
+      "T13-K037"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 21
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T13-K037",
+    "topic": 13,
+    "section": "2.1. Cilindro vascular y diagnóstico",
+    "concept": "Raíz poliarca",
+    "proposition": "La organización poliarca es típica de monocotiledóneas como el maíz.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K036"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 25
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T13-K038",
+    "topic": 13,
+    "section": "2.1. Cilindro vascular y diagnóstico",
+    "concept": "Médula radical",
+    "proposition": "El tema caracteriza la disposición poliarca por más de diez haces de xilema.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K039"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T13-K039",
+    "topic": 13,
+    "section": "2.1. Cilindro vascular y diagnóstico",
+    "concept": "Médula radical",
+    "proposition": "La médula de la raíz contiene parénquima de reserva y puede incluir esclerénquima.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K038",
+      "T13-K040"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T13-K040",
+    "topic": 13,
+    "section": "2.1. Cilindro vascular y diagnóstico",
+    "concept": "Diagnóstico primario",
+    "proposition": "La disposición radial sin médula es típica de las gimnospermas y dicotiledóneas representadas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K039",
+      "T13-K041"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 24
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T13-K041",
+    "topic": 13,
+    "section": "2.1. Cilindro vascular y diagnóstico",
+    "concept": "Tipo de xilema",
+    "proposition": "El xilema primario homogéneo caracteriza a las gimnospermas y el heterogéneo a las dicotiledóneas de la comparación.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K040"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T13-K042",
+    "topic": 13,
+    "section": "3.1. Crecimiento secundario radical",
+    "concept": "Cambium lobulado",
+    "proposition": "Las primeras bandas de cambium vascular derivan del procambium indiferenciado entre xilema y floema primarios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K046",
+      "T13-K043",
+      "T13-K044"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T13-K043",
+    "topic": 13,
+    "section": "3.1. Crecimiento secundario radical",
+    "concept": "Cambium lobulado",
+    "proposition": "El periciclo situado frente al xilema primario completa un cambium continuo con contorno lobulado.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T13-K044",
+    "topic": 13,
+    "section": "3.1. Crecimiento secundario radical",
+    "concept": "Cambium circular",
+    "proposition": "El cambium lobulado forma xilema secundario al interior y floema secundario al exterior.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K042",
+      "T13-K045"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T13-K045",
+    "topic": 13,
+    "section": "3.1. Crecimiento secundario radical",
+    "concept": "Cambium circular",
+    "proposition": "El xilema que se acumula desplaza hacia fuera al cambium y redondea su contorno.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K044"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T13-K046",
+    "topic": 13,
+    "section": "3.1. Crecimiento secundario radical",
+    "concept": "Peridermis radical",
+    "proposition": "El felógeno se forma desde el periciclo después de comenzar la actividad vascular.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K030",
+      "T13-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 27
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T13-K047",
+    "topic": 13,
+    "section": "3.1. Crecimiento secundario radical",
+    "concept": "Peridermis radical",
+    "proposition": "El felógeno produce súber hacia fuera y felodermis hacia dentro.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K046",
+      "T13-K048"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T13-K048",
+    "topic": 13,
+    "section": "3.1. Crecimiento secundario radical",
+    "concept": "Peridermis radical",
+    "proposition": "La epidermis y el córtex, incluida la endodermis, quedan por fuera del súber y acaban desprendiéndose.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T13-K049",
+    "topic": 13,
+    "section": "3.2 a 3.4. Comparación de raíces leñosas",
+    "concept": "Orden radial",
+    "proposition": "Desde la peridermis hacia el centro se suceden posibles restos de periciclo, floema secundario, cambium vascular, xilema secundario y restos de xilema primario.",
+    "conditions": [
+      "Raíz con crecimiento secundario"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 29
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T13-K050",
+    "topic": 13,
+    "section": "3.2 a 3.4. Comparación de raíces leñosas",
+    "concept": "Orden radial",
+    "proposition": "El floema primario se desintegra y el secundario conduce savia elaborada.",
+    "conditions": [
+      "Raíz con crecimiento secundario"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K049",
+      "T13-K051"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 29
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T13-K051",
+    "topic": 13,
+    "section": "3.2 a 3.4. Comparación de raíces leñosas",
+    "concept": "Orden radial",
+    "proposition": "El xilema secundario conduce savia bruta y puede mostrar anillos de crecimiento.",
+    "conditions": [
+      "Raíz con crecimiento secundario"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 29
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T13-K052",
+    "topic": 13,
+    "section": "3.2 a 3.4. Comparación de raíces leñosas",
+    "concept": "Pino",
+    "proposition": "Las raíces de pino ilustradas muestran conductos resiníferos y restos de periciclo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K053"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 29
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T13-K053",
+    "topic": 13,
+    "section": "3.2 a 3.4. Comparación de raíces leñosas",
+    "concept": "Pino",
+    "proposition": "Los anillos pueden distinguirse con dificultad en una raíz de gimnosperma.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K052",
+      "T13-K054"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "T13-K054",
+    "topic": 13,
+    "section": "3.2 a 3.4. Comparación de raíces leñosas",
+    "concept": "Gimnospermas",
+    "proposition": "Las raíces de pino y secuoya ilustran xilema homogéneo con traqueidas como únicos conductores y radios uniseriados.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K047",
+      "T13-K053",
+      "T13-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 30
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 31
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "T13-K055",
+    "topic": 13,
+    "section": "3.2 a 3.4. Comparación de raíces leñosas",
+    "concept": "Dicotiledóneas",
+    "proposition": "Las raíces de Salix, malva y tilia ilustran radios multiseriados y xilema heterogéneo con traqueidas y elementos de vasos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K053",
+      "T13-K054",
+      "T13-K056"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 32
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 33
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 34
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "T13-K056",
+    "topic": 13,
+    "section": "3.2 a 3.4. Comparación de raíces leñosas",
+    "concept": "Anillo radical",
+    "proposition": "En la sección se distinguen xilema secundario de primavera y de verano, además de radios del xilema y del floema.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K043",
+      "T13-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 35
+      }
+    ]
+  },
+  {
+    "id": "T13-K057",
+    "topic": 13,
+    "section": "4. Adaptaciones radicales",
+    "concept": "Aerénquima radical",
+    "proposition": "En los cortes de Potamogeton, arroz y Acorus calamus destacan grandes espacios intercelulares corticales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T12-K056",
+      "T13-K058",
+      "T14-K057"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 37
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 38
+      },
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 39
+      }
+    ]
+  },
+  {
+    "id": "T13-K058",
+    "topic": 13,
+    "section": "4. Adaptaciones radicales",
+    "concept": "Función del aerénquima",
+    "proposition": "En plantas acuáticas el aerénquima facilita el intercambio gaseoso y favorece la flotación.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K057",
+      "T13-K059"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "T13-K059",
+    "topic": 13,
+    "section": "4. Adaptaciones radicales",
+    "concept": "Neumatóforos y raíces zanco",
+    "proposition": "Los neumatóforos sobresalen del agua y conducen aire por el aerénquima hasta órganos sumergidos.",
+    "conditions": [
+      "Ambientes con cieno pobre en oxígeno"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K058",
+      "T13-K060"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "T13-K060",
+    "topic": 13,
+    "section": "4. Adaptaciones radicales",
+    "concept": "Neumatóforos y raíces zanco",
+    "proposition": "Las raíces zanco aportan soporte y estabilidad al árbol.",
+    "conditions": [
+      "Ambientes con cieno pobre en oxígeno"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K059"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "T13-K061",
+    "topic": 13,
+    "section": "4. Adaptaciones radicales",
+    "concept": "Adaptación al ambiente",
+    "proposition": "En ambientes húmedos y sombríos la transpiración escasa se asocia a un xilema poco desarrollado.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K062"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "id": "T13-K062",
+    "topic": 13,
+    "section": "4. Adaptaciones radicales",
+    "concept": "Adaptación al ambiente",
+    "proposition": "Las xerófitas pueden desarrollar raíces largas y profundas que alcanzan las capas freáticas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K061",
+      "T13-K063"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "id": "T13-K063",
+    "topic": 13,
+    "section": "4. Adaptaciones radicales",
+    "concept": "Adaptación al ambiente",
+    "proposition": "Las raíces de epífitas absorben agua ambiental mediante una epidermis pluriestratificada llamada velamen.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K062"
+    ],
+    "references": [
+      {
+        "file": "Tema13- La raíz.pdf",
+        "page": 41
+      }
+    ]
+  }
+]

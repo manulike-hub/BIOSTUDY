@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "T09-K001",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Epidermis aérea",
+    "proposition": "La epidermis procede de la protodermis y recubre tallos, hojas, flores, frutos y semillas.",
+    "conditions": [
+      "Crecimiento primario"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K028",
+      "T09-K002",
+      "T09-K031"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T09-K002",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Organización epidérmica",
+    "proposition": "La epidermis es compleja e incluye células epidérmicas, estomáticas y tricomas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K001",
+      "T09-K003"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 2
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T09-K003",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Organización epidérmica",
+    "proposition": "Lo habitual es una sola capa celular.",
+    "conditions": [],
+    "exceptions": [
+      "Puede ser pluriestratificada, como muestran los cortes foliares."
+    ],
+    "relatedIds": [
+      "T09-K002"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 2
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T09-K004",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Funciones epidérmicas",
+    "proposition": "La epidermis protege los tejidos primarios aéreos y limita la evaporación mediante la cutícula.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K005"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T09-K005",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Funciones epidérmicas",
+    "proposition": "Los estomas permiten el intercambio gaseoso y las estructuras secretoras almacenan o expulsan desechos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K004"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T09-K006",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Células epidérmicas",
+    "proposition": "Las células epidérmicas ordinarias son las más abundantes y menos especializadas, con formas y contornos variables.",
+    "conditions": [
+      "Células epidérmicas ordinarias"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K007",
+      "T12-K058"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T09-K007",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Células epidérmicas",
+    "proposition": "Son células vivas sin cloroplastos, con pared primaria y comunicación por plasmodesmos.",
+    "conditions": [
+      "Células epidérmicas ordinarias"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K006",
+      "T09-K008"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 5
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T09-K008",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Células epidérmicas",
+    "proposition": "Las células epidérmicas se adosan sin dejar espacios entre ellas.",
+    "conditions": [
+      "Células epidérmicas ordinarias"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K007"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T09-K009",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Cutícula",
+    "proposition": "La cutícula forma una cubierta hidrofóbica continua de cutina y ceras sobre la pared externa de la epidermis aérea.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K010"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T09-K010",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Cutícula",
+    "proposition": "La capa cuticular contiene cutina y celulosa, a diferencia de la cutícula con ceras.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K009",
+      "T09-K011"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T09-K011",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Cutícula",
+    "proposition": "Resinas, aceites y ceras superficiales pueden reforzar la protección frente a la pérdida de agua.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K010",
+      "T09-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T09-K012",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Espesor cuticular",
+    "proposition": "El tipo de planta y las condiciones ambientales influyen en el grosor de la cutícula.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K011",
+      "T09-K013"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T09-K013",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Estoma",
+    "proposition": "Dos células oclusivas con cloroplastos delimitan el ostiolo o espacio intercelular del estoma.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K012",
+      "T09-K014",
+      "T09-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T09-K014",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Estoma",
+    "proposition": "El complejo estomático puede incluir dos o más células acompañantes diferenciadas junto a las oclusivas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K013",
+      "T09-K015"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T09-K015",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Cámara subestomática",
+    "proposition": "El ostiolo comunica con la cámara subestomática y esta con los espacios intercelulares internos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K014",
+      "T09-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 3
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T09-K016",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Turgencia y apertura",
+    "proposition": "La pared de la célula oclusiva es más gruesa junto al ostiolo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K013",
+      "T09-K015",
+      "T09-K017",
+      "T09-K019"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T09-K017",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Turgencia y apertura",
+    "proposition": "Con turgencia, la pared externa se alarga más que la interna, las oclusivas se arquean y el estoma se abre.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K016",
+      "T09-K018"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T09-K018",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Turgencia y apertura",
+    "proposition": "Al perder turgencia las oclusivas, el estoma se cierra.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K017",
+      "T09-K019"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T09-K019",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Transpiración",
+    "proposition": "La apertura estomática permite el intercambio de O₂ y CO₂ y conlleva pérdida de vapor de agua por transpiración.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K016",
+      "T09-K018",
+      "T09-K020",
+      "T09-K054"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T09-K020",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Posición estomática",
+    "proposition": "Los estomas abundan en hojas, en el haz, el envés o ambos, y también aparecen en tallos, flores y frutos verdes.",
+    "conditions": [],
+    "exceptions": [
+      "No se localizan en la raíz."
+    ],
+    "relatedIds": [
+      "T09-K019",
+      "T09-K021"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T09-K021",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Criptas estomáticas",
+    "proposition": "Los estomas pueden quedar al nivel de la epidermis, elevados o hundidos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K020",
+      "T09-K022",
+      "T14-K066"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T09-K022",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Criptas estomáticas",
+    "proposition": "En Nerium oleander se observan estomas en depresiones epidérmicas llamadas criptas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K021"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T09-K023",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Tricomas",
+    "proposition": "Los tricomas son apéndices epidérmicos de células vivas que pueden ser efímeros o persistentes.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T09-K024",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Tricomas",
+    "proposition": "Hay pelos y escamas unicelulares o pluricelulares, con o sin ramificación.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K023"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T09-K025",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Funciones de los tricomas",
+    "proposition": "Algunos tricomas protegen estomas o forman una cubierta blanquecina.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K026"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T09-K026",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Funciones de los tricomas",
+    "proposition": "Otros almacenan o expulsan sales, compuestos tóxicos o aceites esenciales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K025",
+      "T09-K027"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T09-K027",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Funciones de los tricomas",
+    "proposition": "Los pelos radicales y ciertos tricomas de epífitas y carnívoras intervienen en la absorción.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K026",
+      "T09-K028"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T09-K028",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Tricomas de olivo y plátano",
+    "proposition": "Olea europaea presenta pelos escamosos y Platanus orientalis pelos pluricelulares ramificados.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K027",
+      "T09-K029",
+      "T14-K068"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 15
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T09-K029",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Tricomas de geranio",
+    "proposition": "En Pelargonium se ilustran pelos pluricelulares sin ramificar y pelos glandulares con pie y cabeza.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K028",
+      "T09-K030"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T09-K030",
+    "topic": 9,
+    "section": "1.1. Epidermis",
+    "concept": "Tricomas de epífitas",
+    "proposition": "Los tricomas de las epífitas ilustradas recogen gotas de rocío.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K029"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "T09-K031",
+    "topic": 9,
+    "section": "1.2. Rizodermis y pelos radicales",
+    "concept": "Rizodermis",
+    "proposition": "La rizodermis o epidermis radical proviene de la protodermis y recubre la raíz primaria salvo la caliptra.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K001",
+      "T09-K032",
+      "T13-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T09-K032",
+    "topic": 9,
+    "section": "1.2. Rizodermis y pelos radicales",
+    "concept": "Rizodermis",
+    "proposition": "Carece de cutinización y de estomas y participa en protección y absorción de agua y minerales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K031",
+      "T09-K033"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T09-K033",
+    "topic": 9,
+    "section": "1.2. Rizodermis y pelos radicales",
+    "concept": "Rizodermis",
+    "proposition": "El velamen de la raíz de orquídea ilustra una epidermis pluriestratificada.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K032"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T09-K034",
+    "topic": 9,
+    "section": "1.2. Rizodermis y pelos radicales",
+    "concept": "Pelos radicales",
+    "proposition": "Cada pelo radical es una prolongación tubular de una célula rizodérmica.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K035"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 21
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T09-K035",
+    "topic": 9,
+    "section": "1.2. Rizodermis y pelos radicales",
+    "concept": "Pelos radicales",
+    "proposition": "Los pelos aumentan la superficie absorbente de la raíz.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K034",
+      "T09-K036"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 21
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T09-K036",
+    "topic": 9,
+    "section": "1.2. Rizodermis y pelos radicales",
+    "concept": "Zona pilífera",
+    "proposition": "Los pelos radicales miden entre 0,1 y 8 mm y aparecen a pocos milímetros del ápice.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K035",
+      "T13-K009"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T09-K037",
+    "topic": 9,
+    "section": "1.3. Peridermis y lenticelas",
+    "concept": "Peridermis",
+    "proposition": "El cambium suberoso origina la cubierta que reemplaza a la epidermis del tallo y la raíz al engrosar.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K054",
+      "T09-K038",
+      "T12-K030"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T09-K038",
+    "topic": 9,
+    "section": "1.3. Peridermis y lenticelas",
+    "concept": "Peridermis",
+    "proposition": "El súber externo consta de células muertas suberificadas y la felodermis interna de parénquima vivo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K037",
+      "T09-K039"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T09-K039",
+    "topic": 9,
+    "section": "1.3. Peridermis y lenticelas",
+    "concept": "Peridermis",
+    "proposition": "Cada año se produce más súber que felodermis y se conserva la felodermis mientras el súber se desprende con los tejidos externos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K038"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T09-K040",
+    "topic": 9,
+    "section": "1.3. Peridermis y lenticelas",
+    "concept": "Lenticelas",
+    "proposition": "El tejido de relleno bajo el poro de la lenticela tiene células laxas y espacios intercelulares abundantes.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K041",
+      "T12-K045"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 25
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T09-K041",
+    "topic": 9,
+    "section": "1.3. Peridermis y lenticelas",
+    "concept": "Lenticelas",
+    "proposition": "Las lenticelas permiten el intercambio gaseoso en tallos y raíces con crecimiento secundario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K040",
+      "T09-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 25
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T09-K042",
+    "topic": 9,
+    "section": "1.3. Peridermis y lenticelas",
+    "concept": "Lenticelas",
+    "proposition": "Pueden sobresalir como zonas circulares o lenticulares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K041",
+      "T09-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T09-K043",
+    "topic": 9,
+    "section": "1.3. Peridermis y lenticelas",
+    "concept": "Lenticelas en frutos",
+    "proposition": "Manzanas y peras pueden presentar lenticelas en la piel.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T09-K044",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Secreción externa",
+    "proposition": "Las estructuras externas son una o varias células vivas de la epidermis.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K045"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T09-K045",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Secreción externa",
+    "proposition": "El producto sale directamente al exterior o pasa antes por espacios intercelulares superficiales o por el espacio subcuticular.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K044"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T09-K046",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Tricomas glandulares",
+    "proposition": "En un tipo de pelo glandular una célula sostiene varias secretoras y la secreción acumulada se libera al romperse la cutícula.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T09-K047",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Tricomas glandulares",
+    "proposition": "En otro tipo un pie pluricelular sostiene una célula apical y la secreción atraviesa poros cuticulares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K046",
+      "T09-K048"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "T09-K048",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Glándulas de sal",
+    "proposition": "Atriplex ilustra la presencia de glándulas de sal.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K047",
+      "T09-K049"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "T09-K049",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Pelos urticantes",
+    "proposition": "El pelo de Urtica dioica presenta una pared rígida recubierta de sílice y una cabeza esférica.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K048",
+      "T09-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T09-K050",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Pelos urticantes",
+    "proposition": "El esquema de la ortiga asocia el pelo urticante con ácido fórmico, acetilcolina e histamina.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K049"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T09-K051",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Nectarios florales",
+    "proposition": "El néctar es una solución azucarada que atrae animales y favorece la polinización cuando se secreta en la flor.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K052",
+      "T15-K062"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "T09-K052",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Nectarios florales",
+    "proposition": "Los nectarios florales pueden situarse en sépalos, pétalos, estambres o gineceo, incluido el ovario, el estilo o el estigma.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K051",
+      "T09-K053"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "T09-K053",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Nectarios extraflorales",
+    "proposition": "Los nectarios extraflorales se relacionan con la defensa y pueden localizarse en la base foliar, el pecíolo, su base o las estípulas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K052",
+      "T09-K054"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 31
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T09-K054",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Gutación",
+    "proposition": "Los hidatodos expulsan gotas de agua líquida desde las terminaciones del xilema foliar.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K019",
+      "T09-K053",
+      "T09-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 33
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 34
+      }
+    ]
+  },
+  {
+    "id": "T09-K055",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Hidatodos",
+    "proposition": "El agua circula por los espacios del parénquima llamado epitema y sale por un estoma modificado siempre abierto.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K054",
+      "T09-K056"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "id": "T09-K056",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Hidatodos",
+    "proposition": "El exceso de presión en el xilema favorece la gutación con humedad ambiental alta y transpiración baja, como ocurre de noche.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "id": "T09-K057",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Osmóforos",
+    "proposition": "Los osmóforos producen sustancias volátiles que dan olor a la flor y suelen localizarse en los pétalos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K058"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 35
+      }
+    ]
+  },
+  {
+    "id": "T09-K058",
+    "topic": 9,
+    "section": "2.1. Estructuras secretoras externas",
+    "concept": "Osmóforos",
+    "proposition": "En Ophrys speculum imitan el olor de la hembra de abeja y atraen al macho, que se impregna de polen.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K057"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 35
+      }
+    ]
+  },
+  {
+    "id": "T09-K059",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Secreción interna",
+    "proposition": "La secreción interna queda en el citoplasma o en espacios internos sin salir de forma natural.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K060"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "T09-K060",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Secreción interna",
+    "proposition": "Los idioblastos secretores son células grandes que se clasifican por su contenido, como aceites en las oleíferas y cristales en los litocistes.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K059",
+      "T09-K061"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "T09-K061",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Secreción interna",
+    "proposition": "El litociste de Ficus elastica mostrado contiene un cistolito de carbonato cálcico.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K060"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "T09-K062",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Espacios secretores",
+    "proposition": "Las cavidades secretoras son redondeadas y los canales o conductos alargados.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K063"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 37
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "T09-K063",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Espacios secretores",
+    "proposition": "El origen esquizógeno implica disolución parcial de la pared y el lisígeno destrucción de células completas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K062"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 37
+      },
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "T09-K064",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Ejemplos de espacios secretores",
+    "proposition": "La acícula de pino muestra un conducto resinífero esquizógeno.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K065"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "T09-K065",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Ejemplos de espacios secretores",
+    "proposition": "Las bolsas oleíferas de la piel de los cítricos son lisígenas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K064"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "T09-K066",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Resina",
+    "proposition": "El ámbar procede de resina fósil, principalmente de coníferas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K067"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 39
+      }
+    ]
+  },
+  {
+    "id": "T09-K067",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Resina",
+    "proposition": "Entre los usos indicados para la resina figuran plásticos, barnices y pegamentos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K066"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 39
+      }
+    ]
+  },
+  {
+    "id": "T09-K068",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Laticíferos",
+    "proposition": "Los laticíferos son células o grupos celulares internos que secretan látex y pueden asociarse a floema o parénquima.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K069"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "T09-K069",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Laticíferos",
+    "proposition": "El látex puede contener glúcidos, ácidos orgánicos, resinas, alcaloides, aceites o caucho.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K068",
+      "T09-K070"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "T09-K070",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Laticíferos",
+    "proposition": "El tipo articulado es pluricelular y el no articulado ramificado ilustrado es unicelular.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K069",
+      "T09-K071"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "T09-K071",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Laticíferos",
+    "proposition": "Reserva, defensa y sellado de heridas se proponen como posibles funciones del látex.",
+    "conditions": [],
+    "exceptions": [
+      "La función fisiológica exacta queda abierta."
+    ],
+    "relatedIds": [
+      "T09-K070",
+      "T09-K072"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "T09-K072",
+    "topic": 9,
+    "section": "2.2. Estructuras secretoras internas",
+    "concept": "Látex y caucho",
+    "proposition": "Hevea brasiliensis se presenta como árbol productor de caucho.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K071"
+    ],
+    "references": [
+      {
+        "file": "Tema09-Tejidos protectores y secretores.pdf",
+        "page": 41
+      }
+    ]
+  }
+]

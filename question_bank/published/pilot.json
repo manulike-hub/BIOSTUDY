@@ -1,0 +1,3457 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "1.0.0-pilot.1",
+  "questions": [
+    {
+      "id": "BIO-P001",
+      "topics": [
+        8,
+        10
+      ],
+      "concept": "Diferenciación y sistemas de tejidos",
+      "difficulty": 3,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P001-1",
+          "text": "El parénquima y el colénquima son tejidos simples del mismo sistema, aunque uno intervenga en el almacenamiento y el otro en el sostén.",
+          "truth": true,
+          "explanation": "Ambos integran el sistema fundamental. La categoría de simple se aplica a la diversidad celular dentro de cada tejido.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 3
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 4
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 2
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 11
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K004",
+            "T08-K010",
+            "T10-K001",
+            "T10-K021"
+          ]
+        },
+        {
+          "id": "BIO-P001-2",
+          "text": "En un tallo que ya ha empezado a engrosar, el xilema formado previamente por el procambium pasa a clasificarse como secundario.",
+          "truth": false,
+          "explanation": "La clasificación depende del origen. El xilema derivado del procambium sigue siendo primario aunque el tallo produzca después xilema secundario.",
+          "technique": "G03",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 4
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 13
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 28
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K007",
+            "T08-K008",
+            "T08-K029"
+          ]
+        },
+        {
+          "id": "BIO-P001-3",
+          "text": "Una célula adulta que haya reducido su capacidad de división puede participar más tarde en la formación de un meristemo lateral.",
+          "truth": true,
+          "explanation": "Algunas células diferenciadas, como las parenquimáticas, pueden recuperar actividad meristemática y contribuir a un meristemo secundario.",
+          "technique": "G08",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 3
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 2
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K003",
+            "T08-K043",
+            "T10-K003"
+          ]
+        },
+        {
+          "id": "BIO-P001-4",
+          "text": "Por su función de sostén, el esclerénquima se incluye en el sistema fundamental y, por su composición celular, entre los tejidos simples.",
+          "truth": false,
+          "explanation": "La primera clasificación es correcta. El esclerénquima reúne varios tipos celulares y se clasifica como complejo.",
+          "technique": "G01",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 3
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 4
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K005",
+            "T08-K009",
+            "T08-K010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P002",
+      "topics": [
+        8,
+        13
+      ],
+      "concept": "Crecimiento apical e intercalar",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P002-1",
+          "text": "La separación entre un meristemo intercalar y el ápice caulinar se debe a que entre ambos persiste una franja de células meristemáticas indiferenciadas.",
+          "truth": false,
+          "explanation": "Lo que separa del ápice a esa porción del meristemo apical son regiones que ya se han diferenciado en tejidos adultos.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 16
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K037",
+            "T08-K038"
+          ]
+        },
+        {
+          "id": "BIO-P002-2",
+          "text": "Al formarse el tallo floral de una planta en roseta, dos hojas ya insertadas en nudos consecutivos pueden quedar más separadas sin que se forme un nuevo nudo entre ellas.",
+          "truth": true,
+          "explanation": "La activación de los meristemos intercalares alarga los entrenudos existentes, que antes mantenían las hojas agrupadas.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 17
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K039",
+            "T08-K040"
+          ]
+        },
+        {
+          "id": "BIO-P002-3",
+          "text": "En el ápice caulinar, la epidermis y los tejidos de sostén comparten como precursor inmediato el meristemo fundamental.",
+          "truth": false,
+          "explanation": "El meristemo fundamental origina tejidos de sostén. La epidermis deriva de otro meristemo primario, la protodermis.",
+          "technique": "G03",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 11
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 13
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 27
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 28
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K027",
+            "T08-K028",
+            "T08-K030"
+          ]
+        },
+        {
+          "id": "BIO-P002-4",
+          "text": "Al recorrer una raíz desde la caliptra hacia la base, se alcanza la región con pelos radicales antes de atravesar la zona de elongación.",
+          "truth": false,
+          "explanation": "Desde el ápice se pasa por división y elongación antes de llegar a la zona pilífera, donde los tejidos ya están diferenciados.",
+          "technique": "G05",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 15
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 10
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K035",
+            "T08-K036",
+            "T13-K012",
+            "T13-K013"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P003",
+      "topics": [
+        8,
+        13,
+        12
+      ],
+      "concept": "Origen y actividad de los meristemos laterales",
+      "difficulty": 5,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P003-1",
+          "text": "La contribución del procambium al cambium vascular es compatible con que otra parte de ese cambium proceda del periciclo en la raíz y del parénquima interfascicular en el tallo.",
+          "truth": true,
+          "explanation": "El procambium no es la única fuente posible. En la raíz interviene también el periciclo y en un tallo con haces contribuye el parénquima situado entre ellos.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 20
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 22
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 18
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K045",
+            "T08-K046",
+            "T13-K030"
+          ]
+        },
+        {
+          "id": "BIO-P003-2",
+          "text": "En una misma sección transversal de un tallo leñoso, la coexistencia de epidermis y xilema secundario puede corresponder a una etapa normal del engrosamiento.",
+          "truth": true,
+          "explanation": "El cambium vascular empieza a actuar antes que el felógeno. El corte de hipérico muestra tejidos secundarios cuando aún se conserva la epidermis.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 33
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K051",
+            "T12-K042"
+          ]
+        },
+        {
+          "id": "BIO-P003-3",
+          "text": "Tanto en el cambium vascular como en el suberoso, el producto que se forma en mayor cantidad queda hacia el interior del órgano.",
+          "truth": false,
+          "explanation": "El xilema secundario, más abundante que el floema, se deposita hacia dentro. En el felógeno predomina el súber, que se forma hacia fuera.",
+          "technique": "G02",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 21
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 22
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 24
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 25
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K047",
+            "T08-K048",
+            "T08-K055",
+            "T08-K056"
+          ]
+        },
+        {
+          "id": "BIO-P003-4",
+          "text": "El xilema secundario y la felodermis de años anteriores pueden persistir en el tallo aunque los produzcan meristemos distintos.",
+          "truth": true,
+          "explanation": "El xilema secundario se acumula en anillos y la felodermis permanece. Los apuntes describen destinos distintos para el floema y el súber.",
+          "technique": "G05",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 21
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 22
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 24
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 25
+            }
+          ],
+          "knowledgeIds": [
+            "T08-K047",
+            "T08-K050",
+            "T08-K055",
+            "T08-K057"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P004",
+      "topics": [
+        9
+      ],
+      "concept": "Intercambio gaseoso a través de las cubiertas",
+      "difficulty": 3,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P004-1",
+          "text": "Al pasar del exterior a la cámara subestomática, un gas atraviesa un espacio delimitado por dos células, sin tener que cruzar el citoplasma de esas células.",
+          "truth": true,
+          "explanation": "El ostiolo es el espacio intercelular que dejan las oclusivas y comunica directamente con la cámara subestomática.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 3
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 9
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 11
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K013",
+            "T09-K015"
+          ]
+        },
+        {
+          "id": "BIO-P004-2",
+          "text": "Al aumentar la turgencia de las oclusivas, el estoma se abre porque la pared próxima al ostiolo se alarga más que la pared opuesta.",
+          "truth": false,
+          "explanation": "La pared próxima al ostiolo es más gruesa. La expansión longitudinal mayor ocurre en la pared externa y arquea las oclusivas.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 12
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K016",
+            "T09-K017"
+          ]
+        },
+        {
+          "id": "BIO-P004-3",
+          "text": "La lenticela permite el intercambio gaseoso en los órganos leñosos gracias a un tejido de relleno compacto que concentra el paso de gases en el poro superficial.",
+          "truth": false,
+          "explanation": "El poro se continúa con un tejido de relleno laxo. Los numerosos espacios entre sus células permiten la comunicación con el interior.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 25
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 26
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K040",
+            "T09-K041",
+            "T09-K042"
+          ]
+        },
+        {
+          "id": "BIO-P004-4",
+          "text": "Identificar una lenticela en una muestra de tejido protector no basta para atribuirla a un tallo o a una raíz con crecimiento secundario.",
+          "truth": true,
+          "explanation": "Además de las lenticelas de tallos y raíces con crecimiento secundario, el tema cita las de la piel de la pera y la manzana.",
+          "technique": "G07",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 25
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 26
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K041",
+            "T09-K043"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P005",
+      "topics": [
+        9,
+        12,
+        13
+      ],
+      "concept": "Barreras epidérmicas y absorción",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P005-1",
+          "text": "En la pared externa de la epidermis aérea, la cutícula propiamente dicha combina cutina con celulosa, y la capa cuticular combina cutina con ceras.",
+          "truth": false,
+          "explanation": "Se han intercambiado los componentes asociados a la cutina. La cutícula contiene ceras y la capa cuticular contiene celulosa.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 7
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 8
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K009",
+            "T09-K010"
+          ]
+        },
+        {
+          "id": "BIO-P005-2",
+          "text": "En los tallos acuáticos descritos en el temario, los cloroplastos de las capas superficiales quedan restringidos a los tejidos situados por debajo de la epidermis.",
+          "truth": false,
+          "explanation": "Los tallos acuáticos estudiados constituyen un caso particular. Pueden presentar cloroplastos incluso en la epidermis.",
+          "technique": "G07",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 5
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 6
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 45
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K007",
+            "T12-K059"
+          ]
+        },
+        {
+          "id": "BIO-P005-3",
+          "text": "Una prolongación de una célula derivada de la protodermis puede aumentar la superficie absorbente sin constituir una célula adicional.",
+          "truth": true,
+          "explanation": "La protodermis origina la rizodermis. Cada pelo radical prolonga una célula rizodérmica y amplía su superficie.",
+          "technique": "G03",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 20
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 21
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 22
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 23
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K031",
+            "T09-K034",
+            "T09-K035"
+          ]
+        },
+        {
+          "id": "BIO-P005-4",
+          "text": "El velamen de una raíz epífita corresponde a varias capas de exodermis especializadas en captar agua del ambiente.",
+          "truth": false,
+          "explanation": "El velamen es una epidermis pluriestratificada. La exodermis, cuando se diferencia, queda debajo de la epidermis.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 20
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 13
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 41
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K033",
+            "T13-K019",
+            "T13-K063"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P006",
+      "topics": [
+        9
+      ],
+      "concept": "Vías de secreción y formación de cavidades",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P006-1",
+          "text": "Una secreción que permanece temporalmente bajo la cutícula puede pertenecer a una estructura secretora externa.",
+          "truth": true,
+          "explanation": "En ciertos pelos glandulares el producto se acumula en el espacio subcuticular y sale cuando se rompe la cutícula.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 28
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K045",
+            "T09-K046"
+          ]
+        },
+        {
+          "id": "BIO-P006-2",
+          "text": "En la piel de los cítricos, la formación de las bolsas de aceites esenciales implica la destrucción de células completas, a diferencia del conducto resinífero de la acícula de pino.",
+          "truth": true,
+          "explanation": "Las bolsas son lisígenas. El conducto del pino es esquizógeno y se forma por disolución parcial de paredes celulares.",
+          "technique": "G03",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 37
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 38
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K063",
+            "T09-K064",
+            "T09-K065"
+          ]
+        },
+        {
+          "id": "BIO-P006-3",
+          "text": "Una noche muy húmeda puede favorecer la salida de agua líquida por los hidatodos precisamente cuando disminuye la pérdida de agua por transpiración.",
+          "truth": true,
+          "explanation": "La humedad alta y la baja transpiración favorecen la gutación. La presión del xilema impulsa agua líquida por el epitema hasta el poro abierto.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 33
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 34
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K019",
+            "T09-K054",
+            "T09-K055",
+            "T09-K056"
+          ]
+        },
+        {
+          "id": "BIO-P006-4",
+          "text": "Un laticífero con ramificaciones puede estar constituido por una única célula secretora.",
+          "truth": true,
+          "explanation": "El laticífero no articulado ramificado del esquema es unicelular. La ramificación por sí sola no indica que haya varias células.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 40
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K068",
+            "T09-K070"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P007",
+      "topics": [
+        9
+      ],
+      "concept": "Localización y productos de las estructuras secretoras",
+      "difficulty": 2,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P007-1",
+          "text": "Un nectario situado en el pecíolo de una hoja se clasifica como floral si el néctar que produce atrae insectos.",
+          "truth": false,
+          "explanation": "La posición determina la denominación. El pecíolo es una localización extrafloral y estos nectarios se relacionan con la defensa.",
+          "technique": "G11",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 31
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 32
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K051",
+            "T09-K053"
+          ]
+        },
+        {
+          "id": "BIO-P007-2",
+          "text": "En Ophrys speculum, la atracción del macho de la abeja se relaciona con sustancias volátiles producidas por osmóforos.",
+          "truth": true,
+          "explanation": "Los osmóforos imitan el olor de la hembra y el macho atraído puede quedar impregnado de polen.",
+          "technique": "G02",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 35
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K057",
+            "T09-K058"
+          ]
+        },
+        {
+          "id": "BIO-P007-3",
+          "text": "El cistolito del litociste de Ficus elastica corresponde a una acumulación de aceite esencial en un idioblasto.",
+          "truth": false,
+          "explanation": "El cistolito es una acumulación de carbonato cálcico. Los idioblastos que almacenan aceites esenciales son las células oleíferas.",
+          "technique": "G01",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 36
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K059",
+            "T09-K060",
+            "T09-K061"
+          ]
+        },
+        {
+          "id": "BIO-P007-4",
+          "text": "En el modelo de tricoma glandular con pie pluricelular y una sola célula apical secretora descrito en el tema, la secreción sale al exterior por rotura de la cutícula.",
+          "truth": false,
+          "explanation": "En ese tipo de tricoma el producto atraviesa poros cuticulares. La rotura corresponde al modelo con una célula de sostén y varias secretoras.",
+          "technique": "G05",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 28
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 29
+            }
+          ],
+          "knowledgeIds": [
+            "T09-K046",
+            "T09-K047"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P008",
+      "topics": [
+        10,
+        11
+      ],
+      "concept": "Especialización de los parénquimas",
+      "difficulty": 3,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P008-1",
+          "text": "En el aerénquima y en el parénquima acuífero, la sustancia almacenada ocupa principalmente los espacios entre células contiguas.",
+          "truth": false,
+          "explanation": "El aire ocupa grandes espacios intercelulares en el aerénquima. En el acuífero, el agua se acumula dentro de grandes vacuolas.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 7
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 8
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 9
+            }
+          ],
+          "knowledgeIds": [
+            "T10-K016",
+            "T10-K018",
+            "T10-K019"
+          ]
+        },
+        {
+          "id": "BIO-P008-2",
+          "text": "La exposición a la luz puede cambiar la especialización de los plastos del parénquima de reserva de la patata.",
+          "truth": true,
+          "explanation": "En la patata iluminada los amiloplastos pueden convertirse en cloroplastos.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 5
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 6
+            }
+          ],
+          "knowledgeIds": [
+            "T10-K011",
+            "T10-K014"
+          ]
+        },
+        {
+          "id": "BIO-P008-3",
+          "text": "Una célula parenquimática puede contribuir a la solidez del órgano aun cuando su pared primaria sea delgada y deformable.",
+          "truth": true,
+          "explanation": "La gran vacuola favorece la turgencia de la célula. Esa turgencia contribuye al sostén sin exigir una pared lignificada.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 2
+            }
+          ],
+          "knowledgeIds": [
+            "T10-K004",
+            "T10-K005"
+          ]
+        },
+        {
+          "id": "BIO-P008-4",
+          "text": "Dentro de los tejidos conductores, la acumulación de reservas en células parenquimáticas es propia del xilema y queda excluida del floema.",
+          "truth": false,
+          "explanation": "Tanto el xilema como el floema incluyen parénquima vivo de reserva.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 3
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 5
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 23
+            }
+          ],
+          "knowledgeIds": [
+            "T10-K008",
+            "T10-K012",
+            "T11-K029",
+            "T11-K045"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P009",
+      "topics": [
+        10
+      ],
+      "concept": "Interpretación de cortes de tejidos mecánicos",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P009-1",
+          "text": "En un corte transversal de pecíolo, el engrosamiento de la pared primaria limitado a las caras tangenciales, paralelas a la superficie del órgano, identifica un colénquima angular.",
+          "truth": false,
+          "explanation": "El engrosamiento tangencial identifica al laminar. En el angular se concentra en los ángulos de las células.",
+          "technique": "G11",
+          "references": [
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 13
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 14
+            }
+          ],
+          "knowledgeIds": [
+            "T10-K026",
+            "T10-K027"
+          ]
+        },
+        {
+          "id": "BIO-P009-2",
+          "text": "En una región que aún se alarga, una banda de células vivas con paredes primarias muy engrosadas y sin lignificar puede desempeñar una función mecánica.",
+          "truth": true,
+          "explanation": "Es compatible con colénquima. La plasticidad de su pared permite sostener un órgano mientras crece.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 11
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 28
+            }
+          ],
+          "knowledgeIds": [
+            "T10-K021",
+            "T10-K022",
+            "T10-K024",
+            "T10-K049"
+          ]
+        },
+        {
+          "id": "BIO-P009-3",
+          "text": "Las células pétreas de la pulpa de pera se clasifican como fibras por tener una pared gruesa y una cavidad celular reducida.",
+          "truth": false,
+          "explanation": "Las células pétreas de la pera son braquiesclereidas. Las fibras presentan una forma mucho más alargada y extremos afilados.",
+          "technique": "G01",
+          "references": [
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 22
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 27
+            }
+          ],
+          "knowledgeIds": [
+            "T10-K038",
+            "T10-K041",
+            "T10-K042",
+            "T10-K048"
+          ]
+        },
+        {
+          "id": "BIO-P009-4",
+          "text": "La presencia de células estrelladas de esclerénquima en el tallo de Nymphoides es compatible con la especialización del parénquima circundante en almacenar aire.",
+          "truth": true,
+          "explanation": "En ese tallo acuático aparecen astroesclereidas asociadas al aerénquima, cuyos grandes espacios intercelulares contienen aire.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 7
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 8
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 21
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+              "page": 25
+            }
+          ],
+          "knowledgeIds": [
+            "T10-K043",
+            "T10-K046",
+            "T10-K016",
+            "T10-K017",
+            "T10-K033"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P010",
+      "topics": [
+        11
+      ],
+      "concept": "Continuidad de la conducción en el xilema",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P010-1",
+          "text": "En una traqueida superpuesta a otra, el agua puede pasar a la siguiente por una perforación terminal semejante a la de un elemento de vaso.",
+          "truth": false,
+          "explanation": "Las traqueidas tienen extremos sin perforar. El agua circula entre ellas a través de punteaduras.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 9
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 11
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K018",
+            "T11-K022",
+            "T11-K023"
+          ]
+        },
+        {
+          "id": "BIO-P010-2",
+          "text": "La membrana que persiste en el fondo de una punteadura está formada por la lámina media y la pared secundaria de las células contiguas.",
+          "truth": false,
+          "explanation": "En esa membrana intervienen la lámina media y la pared primaria. La identificación de la pared secundaria cambia su composición.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 13
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K025",
+            "T11-K026"
+          ]
+        },
+        {
+          "id": "BIO-P010-3",
+          "text": "En dos vasos contiguos, el paso lateral de agua puede realizarse por una estructura distinta de la que comunica los elementos sucesivos de un mismo vaso.",
+          "truth": true,
+          "explanation": "Las punteaduras permiten el paso entre vasos vecinos. Dentro de un vaso se atraviesan las perforaciones terminales.",
+          "technique": "G08",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 9
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 11
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K020",
+            "T11-K021",
+            "T11-K023"
+          ]
+        },
+        {
+          "id": "BIO-P010-4",
+          "text": "La identificación de traqueidas en una muestra de xilema es insuficiente para decidir entre gimnospermas y angiospermas.",
+          "truth": true,
+          "explanation": "Ambos grupos presentan traqueidas. En la comparación del tema, las angiospermas incorporan además elementos de los vasos.",
+          "technique": "G06",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 9
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 26
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 27
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 28
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K018",
+            "T11-K019",
+            "T11-K051",
+            "T11-K053"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P011",
+      "topics": [
+        11
+      ],
+      "concept": "Transporte y especialización del floema",
+      "difficulty": 3,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P011-1",
+          "text": "Si una hoja adulta queda por debajo de un fruto al que suministra fotoasimilados, la savia elaborada puede ascender sin alterar el sentido fuente–sumidero.",
+          "truth": true,
+          "explanation": "La hoja actúa como fuente y el fruto como sumidero. La posición relativa de ambos permite que el recorrido sea ascendente.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 2
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 3
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K002",
+            "T11-K003",
+            "T11-K004"
+          ]
+        },
+        {
+          "id": "BIO-P011-2",
+          "text": "Las perforaciones de mayor diámetro del tubo criboso se agrupan en las áreas laterales por las que se comunica con tubos vecinos.",
+          "truth": false,
+          "explanation": "Las placas de las paredes terminales tienen perforaciones mayores que las áreas cribosas laterales.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 24
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K038",
+            "T11-K039",
+            "T11-K040"
+          ]
+        },
+        {
+          "id": "BIO-P011-3",
+          "text": "La pérdida del núcleo durante la maduración de un elemento del tubo criboso es compatible con que siga vivo gracias a su conexión con una célula parenquimática.",
+          "truth": true,
+          "explanation": "Los plasmodesmos lo comunican con la célula acompañante, que permite la supervivencia del elemento enucleado.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 20
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 21
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 22
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K034",
+            "T11-K043",
+            "T11-K044"
+          ]
+        },
+        {
+          "id": "BIO-P011-4",
+          "text": "La interrupción estacional del transporte por depósito de calosa puede revertirse en primavera al disolverse ese polisacárido.",
+          "truth": true,
+          "explanation": "La calosa se deposita entre membrana y pared en otoño e invierno. Su disolución primaveral elimina esa interrupción temporal.",
+          "technique": "G05",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 19
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K041",
+            "T11-K042"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P012",
+      "topics": [
+        11,
+        12
+      ],
+      "concept": "Sistemas axial y radiomedular en un órgano leñoso",
+      "difficulty": 5,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P012-1",
+          "text": "En un corte de xilema, identificar parénquima orientado paralelamente al eje del órgano basta para atribuir la muestra al crecimiento secundario.",
+          "truth": false,
+          "explanation": "El parénquima vertical aparece también en el xilema primario. El sistema radiomedular se incorpora en el secundario.",
+          "technique": "G08",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 15
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 16
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K030",
+            "T11-K031",
+            "T11-K032"
+          ]
+        },
+        {
+          "id": "BIO-P012-2",
+          "text": "En el floema secundario, una fibra liberiana cuyo eje mayor sigue el del tallo forma parte del mismo sistema de orientación que las células de los radios.",
+          "truth": false,
+          "explanation": "La fibra pertenece al sistema vertical. Los radios corresponden al parénquima horizontal, perpendicular al eje del tallo.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 25
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 29
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K046",
+            "T11-K048",
+            "T11-K049"
+          ]
+        },
+        {
+          "id": "BIO-P012-3",
+          "text": "Una madera con vasos y traqueidas, acompañada de radios multiseriados, reúne los caracteres asignados a las gimnospermas.",
+          "truth": false,
+          "explanation": "La combinación corresponde a las angiospermas leñosas descritas. En las gimnospermas se presentan traqueidas como únicos conductores y radios uniseriados.",
+          "technique": "G06",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 26
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 27
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 28
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K051",
+            "T11-K052",
+            "T11-K053",
+            "T11-K054"
+          ]
+        },
+        {
+          "id": "BIO-P012-4",
+          "text": "Dentro de un mismo anillo anual, la madera de verano, con vasos más estrechos, se sitúa más cerca de la médula que la madera de primavera.",
+          "truth": false,
+          "explanation": "La madera primaveral, de vasos más anchos, se forma antes. La de verano se añade más hacia fuera, pues los incrementos más recientes quedan más lejos de la médula.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 7
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 8
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 34
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 36
+            }
+          ],
+          "knowledgeIds": [
+            "T11-K011",
+            "T11-K014",
+            "T11-K015",
+            "T12-K044"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P013",
+      "topics": [
+        12,
+        11
+      ],
+      "concept": "Organización vascular del tallo primario",
+      "difficulty": 3,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P013-1",
+          "text": "La separación de los haces por parénquima interfascicular puede coexistir con una distinción clara entre córtex y médula.",
+          "truth": true,
+          "explanation": "En el cilindro discontinuo los haces siguen dispuestos en anillo y delimitan ambas regiones aunque quede parénquima entre ellos.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 6
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 7
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 8
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 9
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 10
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K010",
+            "T12-K016",
+            "T12-K017"
+          ]
+        },
+        {
+          "id": "BIO-P013-2",
+          "text": "En un tallo de monocotiledónea con haces dispersos, el parénquima de reserva situado entre los haces más internos constituye una médula diferenciada.",
+          "truth": false,
+          "explanation": "El tejido fundamental se extiende por la sección sin separación entre córtex y médula. La función de reserva no delimita una médula.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 6
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 11
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 13
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K018",
+            "T12-K019",
+            "T12-K020"
+          ]
+        },
+        {
+          "id": "BIO-P013-3",
+          "text": "En un haz vascular primario del tallo de una dicotiledónea típica, el procambium se sitúa por fuera del floema, de modo que tanto el xilema como el floema quedan hacia la médula respecto a él.",
+          "truth": false,
+          "explanation": "El procambium queda entre ambos tejidos. Desde la periferia hacia la médula se encuentran floema, procambium y xilema.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 5
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 7
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 9
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 10
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K017",
+            "T11-K008"
+          ]
+        },
+        {
+          "id": "BIO-P013-4",
+          "text": "En el córtex de un tallo verde de dicotiledónea, el parénquima de reserva ocupa preferentemente las capas externas y el clorénquima las próximas al cilindro vascular.",
+          "truth": false,
+          "explanation": "La distribución típica es la inversa. El clorénquima ocupa la parte externa del córtex y el parénquima de reserva la interna.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 7
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K012"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P014",
+      "topics": [
+        12,
+        8
+      ],
+      "concept": "Reconstrucción del crecimiento secundario del tallo",
+      "difficulty": 5,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P014-1",
+          "text": "Si un tallo conserva haces vasculares secundarios separados por parénquima, se deduce que entre los haces no llegó a formarse cambium interfascicular.",
+          "truth": false,
+          "explanation": "Puede haberse formado y producir parénquima interfascicular. En ese caso solo el cambium fascicular origina tejidos conductores secundarios.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 20
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 25
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K029",
+            "T12-K032"
+          ]
+        },
+        {
+          "id": "BIO-P014-2",
+          "text": "La observación de un cilindro vascular secundario continuo deja abierta la posibilidad de que el cilindro primario hubiera sido discontinuo.",
+          "truth": true,
+          "explanation": "Un cilindro primario continuo conserva esa disposición. Uno discontinuo también puede cerrarse si el cambium fascicular y el interfascicular generan xilema y floema.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 24
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 26
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K028",
+            "T12-K033"
+          ]
+        },
+        {
+          "id": "BIO-P014-3",
+          "text": "Al recorrer radialmente un haz desde la médula hacia el cambium vascular de un tallo leñoso de dicotiledónea, se encuentran los restos del xilema primario antes que el xilema secundario más antiguo.",
+          "truth": true,
+          "explanation": "Los restos primarios quedan junto al primer anillo, por su cara interna. Los incrementos posteriores se añaden hacia el cambium.",
+          "technique": "G05",
+          "references": [
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 32
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 34
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 36
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K040",
+            "T12-K041",
+            "T12-K044"
+          ]
+        },
+        {
+          "id": "BIO-P014-4",
+          "text": "En una sección con peridermis ya formada, el recorrido desde el súber hacia el córtex atraviesa primero la felodermis y después el felógeno.",
+          "truth": false,
+          "explanation": "Desde fuera se atraviesan súber, felógeno y felodermis. El felógeno produce la felodermis hacia el interior.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 24
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 25
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 22
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 42
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 43
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 44
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K031",
+            "T12-K054",
+            "T08-K055"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P015",
+      "topics": [
+        12,
+        8,
+        9,
+        11
+      ],
+      "concept": "Función y persistencia de los tejidos leñosos",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P015-1",
+          "text": "La transformación de albura en duramen puede dejar en el tronco xilema que ha perdido su función conductora y sigue prestando sostén.",
+          "truth": true,
+          "explanation": "Cuando la albura deja de conducir y mueren sus células parenquimáticas se convierte en duramen, que sostiene al árbol.",
+          "technique": "G05",
+          "references": [
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 42
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K050",
+            "T12-K051",
+            "T12-K052"
+          ]
+        },
+        {
+          "id": "BIO-P015-2",
+          "text": "En el tallo de pino con varios años de crecimiento, pueden quedar restos de floemas anteriores más cerca de la superficie que el floema secundario reciente.",
+          "truth": true,
+          "explanation": "El floema nuevo se produce junto al cambium. En el corte de pino, los restos de años anteriores quedan hacia el córtex.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 22
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 30
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 31
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K038",
+            "T08-K047"
+          ]
+        },
+        {
+          "id": "BIO-P015-3",
+          "text": "Las líneas horizontales que permiten el intercambio gaseoso en la corteza de ciertos troncos corresponden a los radios del floema que alcanzan la superficie.",
+          "truth": false,
+          "explanation": "Esas líneas son lenticelas de la peridermis. El intercambio se realiza por el poro y los espacios del tejido de relleno.",
+          "technique": "G01",
+          "references": [
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 25
+            },
+            {
+              "file": "Tema09-Tejidos protectores y secretores.pdf",
+              "page": 26
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 38
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K045",
+            "T12-K046",
+            "T09-K040",
+            "T09-K041"
+          ]
+        },
+        {
+          "id": "BIO-P015-4",
+          "text": "En la albura, la conducción de savia bruta por elementos muertos puede coexistir con almacenamiento de reservas en células vivas del mismo tejido.",
+          "truth": true,
+          "explanation": "Los elementos traqueales están muertos al madurar, mientras que el parénquima del xilema activo conserva células vivas de reserva.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 2
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 9
+            },
+            {
+              "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 42
+            }
+          ],
+          "knowledgeIds": [
+            "T12-K050",
+            "T11-K001",
+            "T11-K017",
+            "T11-K029"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P016",
+      "topics": [
+        13
+      ],
+      "concept": "Maduración de las barreras radicales",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P016-1",
+          "text": "Al pasar del estado I al II de maduración de la endodermis, la banda de Caspary queda recubierta por una capa continua de celulosa antes de que se deposite la capa continua de suberina.",
+          "truth": false,
+          "explanation": "El estado II añade suberina continua a la banda de Caspary. La capa de celulosa se incorpora en el estado III.",
+          "technique": "G05",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 15
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K022",
+            "T13-K024",
+            "T13-K025"
+          ]
+        },
+        {
+          "id": "BIO-P016-2",
+          "text": "En una región joven, la impermeabilidad de la banda de Caspary puede favorecer la selección de los solutos que llegan al xilema sin impedir por completo su entrada.",
+          "truth": true,
+          "explanation": "La banda interrumpe el paso entre células. El agua y los solutos deben atravesar la membrana plasmática, lo que permite la selección.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 15
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 16
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 17
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K022",
+            "T13-K023"
+          ]
+        },
+        {
+          "id": "BIO-P016-3",
+          "text": "En una zona madura donde persisten células de paso, la entrada de agua queda restringida a células endodérmicas situadas frente al floema primario.",
+          "truth": false,
+          "explanation": "Las células de paso se conservan frente al xilema primario. Solo presentan la banda de Caspary.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 17
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K026",
+            "T13-K027"
+          ]
+        },
+        {
+          "id": "BIO-P016-4",
+          "text": "Una raíz con exodermis parcialmente suberificada puede obligar al agua a entrar en el citoplasma antes de alcanzar la endodermis.",
+          "truth": true,
+          "explanation": "La exodermis se encuentra bajo la epidermis y su suberificación parcial ya fuerza ese tránsito. La suberificación total impediría la absorción en esa zona.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 13
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K018",
+            "T13-K019",
+            "T13-K020",
+            "T13-K021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P017",
+      "topics": [
+        13,
+        12,
+        8
+      ],
+      "concept": "Formación de los meristemos laterales de la raíz",
+      "difficulty": 5,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P017-1",
+          "text": "Cuando el cambium vascular radical se hace continuo por primera vez, puede tener ya dos orígenes celulares y conservar todavía un contorno lobulado.",
+          "truth": true,
+          "explanation": "Las bandas de origen procambial se unen gracias al periciclo situado frente al xilema primario. El contorno sigue inicialmente los lóbulos de ese xilema.",
+          "technique": "G03",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 27
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K042",
+            "T13-K043"
+          ]
+        },
+        {
+          "id": "BIO-P017-2",
+          "text": "El desplazamiento hacia fuera que redondea el cambium vascular se atribuye al floema secundario que se deposita en su cara interna.",
+          "truth": false,
+          "explanation": "El tejido que se acumula por dentro y desplaza al cambium es el xilema secundario. El floema se produce por fuera.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 28
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K044",
+            "T13-K045"
+          ]
+        },
+        {
+          "id": "BIO-P017-3",
+          "text": "En los cortes de raíz y tallo de pino con crecimiento secundario, el córtex primario se conserva entre la peridermis y los tejidos vasculares en ambos órganos porque el felógeno se origina superficialmente en los dos.",
+          "truth": false,
+          "explanation": "En la raíz el felógeno procede del periciclo. El córtex y la endodermis quedan fuera del súber y se desprenden, mientras que el corte de tallo conserva córtex.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema08-Tejidos meristemáticos.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 27
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 28
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 29
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 30
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 31
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 27
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 28
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K046",
+            "T13-K047",
+            "T13-K048",
+            "T12-K034",
+            "T08-K052",
+            "T08-K053"
+          ]
+        },
+        {
+          "id": "BIO-P017-4",
+          "text": "Que una sección de raíz con crecimiento secundario carezca de restos reconocibles de periciclo es compatible con que este haya contribuido a los dos meristemos laterales.",
+          "truth": true,
+          "explanation": "El periciclo origina el felógeno y parte del cambium vascular. En la estructura secundaria sus restos pueden faltar.",
+          "technique": "G08",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 29
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 32
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K028",
+            "T13-K029",
+            "T13-K030",
+            "T13-K049"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P018",
+      "topics": [
+        13
+      ],
+      "concept": "Origen, anatomía y adaptaciones de la raíz",
+      "difficulty": 3,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P018-1",
+          "text": "Las raíces que sustituyen a la principal en el sistema fasciculado típico de las monocotiledóneas son laterales porque se forman a partir del periciclo de la radícula.",
+          "truth": false,
+          "explanation": "En el sistema fasciculado de monocotiledóneas son adventicias caulógenas y nacen de la base del tallo. Las laterales sí proceden del periciclo de una raíz.",
+          "technique": "G03",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 4
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 5
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 6
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K004",
+            "T13-K005",
+            "T13-K006",
+            "T13-K008"
+          ]
+        },
+        {
+          "id": "BIO-P018-2",
+          "text": "Una sección de raíz con dos haces de xilema primario alternados con dos de floema corresponde a una raíz tetrarca.",
+          "truth": false,
+          "explanation": "Se cuentan únicamente los haces de xilema primario. Dos determinan una raíz diarca.",
+          "technique": "G10",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 21
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 22
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 24
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K032",
+            "T13-K033",
+            "T13-K034"
+          ]
+        },
+        {
+          "id": "BIO-P018-3",
+          "text": "En la raíz de maíz, la presencia de médula central es compatible con numerosos haces de xilema que alternan periféricamente con el floema.",
+          "truth": true,
+          "explanation": "La organización poliarca típica de la monocotiledónea ilustrada deja espacio central para la médula.",
+          "technique": "G06",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 21
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 24
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 25
+            },
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 26
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K036",
+            "T13-K037",
+            "T13-K039",
+            "T13-K040"
+          ]
+        },
+        {
+          "id": "BIO-P018-4",
+          "text": "Entre los tipos de raíces descritos para plantas de suelos encharcados pobres en oxígeno, las raíces zanco son las especializadas en captar aire por encima del agua y conducirlo hasta los órganos sumergidos.",
+          "truth": false,
+          "explanation": "Esa función corresponde a los neumatóforos y su aerénquima. Las raíces zanco aportan estabilidad mecánica.",
+          "technique": "G02",
+          "references": [
+            {
+              "file": "Tema13- La raíz.pdf",
+              "page": 40
+            }
+          ],
+          "knowledgeIds": [
+            "T13-K059",
+            "T13-K060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P019",
+      "topics": [
+        14
+      ],
+      "concept": "Orientación y especialización del limbo",
+      "difficulty": 3,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P019-1",
+          "text": "En las hojas típicas de monocotiledóneas y dicotiledóneas, la posición del xilema respecto al haz foliar se conserva aunque cambie la nerviación.",
+          "truth": true,
+          "explanation": "En ambos casos el xilema mira hacia la cara superior del limbo y el floema hacia el envés. Lo que cambia es la disposición de los nervios.",
+          "technique": "G06",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 11
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 13
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 17
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 21
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K025",
+            "T14-K033"
+          ]
+        },
+        {
+          "id": "BIO-P019-2",
+          "text": "En el haya, una hoja con más capas de empalizada y cutícula más gruesa que otra del mismo árbol reúne los caracteres de una hoja de sol.",
+          "truth": true,
+          "explanation": "La comparación de Fagus sylvatica atribuye a las hojas de sombra una cutícula más delgada y menos capas de empalizada.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 15
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K028"
+          ]
+        },
+        {
+          "id": "BIO-P019-3",
+          "text": "En la acícula de pino, las células lobuladas que contienen cloroplastos corresponden al tejido de transfusión que rodea los haces.",
+          "truth": false,
+          "explanation": "Las células lobuladas pertenecen al parénquima clorofílico del mesófilo. El tejido de transfusión es parénquima sin cloroplastos.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 28
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 29
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 30
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K050",
+            "T14-K051",
+            "T14-K052"
+          ]
+        },
+        {
+          "id": "BIO-P019-4",
+          "text": "En el mesófilo típico de una dicotiledónea, la región con espacios intercelulares más amplios presenta cloroplastos de menor tamaño que la región de células más compactas.",
+          "truth": true,
+          "explanation": "Las células redondeadas del lagunar dejan amplios espacios y tienen cloroplastos más pequeños y menos numerosos que las de empalizada.",
+          "technique": "G08",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 11
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 13
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K020",
+            "T14-K021",
+            "T14-K022",
+            "T14-K023"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P020",
+      "topics": [
+        14
+      ],
+      "concept": "Compartimentación de la fijación de carbono",
+      "difficulty": 5,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P020-1",
+          "text": "En la hoja de una monocotiledónea C3, la existencia de algunos cloroplastos en la vaina perivascular implica que allí se realiza una parte del ciclo de Calvin.",
+          "truth": false,
+          "explanation": "En las C3 estudiadas puede haber unos pocos cloroplastos en la vaina, pero el ciclo de Calvin se localiza en el mesófilo.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 27
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K038",
+            "T14-K039",
+            "T14-K040"
+          ]
+        },
+        {
+          "id": "BIO-P020-2",
+          "text": "En una hoja de maíz con anatomía Kranz, las células pequeñas dispuestas radialmente por fuera de la vaina son las que incorporan inicialmente el CO₂ atmosférico a ácidos de cuatro carbonos.",
+          "truth": true,
+          "explanation": "Esas células forman el mesófilo. En ellas actúa la PEP carboxilasa y se forma, entre otros compuestos, ácido oxalacético.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 24
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 25
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 26
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 27
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K042",
+            "T14-K043",
+            "T14-K047"
+          ]
+        },
+        {
+          "id": "BIO-P020-3",
+          "text": "Tanto en el trigo como en el maíz, la Rubisco participa en la formación de compuestos de tres carbonos, aunque actúa en tipos celulares distintos.",
+          "truth": true,
+          "explanation": "En el trigo C3 la Rubisco fija CO₂ en el mesófilo. En el maíz C4 actúa en la vaina sobre el CO₂ liberado por los ácidos de cuatro carbonos.",
+          "technique": "G06",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 20
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 23
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 24
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 25
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 26
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 27
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K037",
+            "T14-K038",
+            "T14-K045",
+            "T14-K046",
+            "T14-K047"
+          ]
+        },
+        {
+          "id": "BIO-P020-4",
+          "text": "Al comparar hojas de maíz y trigo en corte transversal, se espera contar más células del mesófilo entre dos vainas perivasculares consecutivas en el maíz que en el trigo.",
+          "truth": false,
+          "explanation": "En la comparación docente las vainas se encuentran más próximas en las C4 como el maíz. En el trigo C3 hay más de cuatro células de mesófilo entre vainas.",
+          "technique": "G06",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 17
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 20
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 21
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 22
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 25
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 26
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 27
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K033",
+            "T14-K036",
+            "T14-K037",
+            "T14-K047",
+            "T14-K048"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P021",
+      "topics": [
+        14,
+        12
+      ],
+      "concept": "Adaptaciones foliares al medio",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P021-1",
+          "text": "En una planta acuática, la hoja que permanece sumergida es la que presenta cutícula fina y abundantes estomas elevados en el haz.",
+          "truth": false,
+          "explanation": "Esa combinación corresponde a la hoja emergente. La sumergida es muy delgada y carece de cutícula.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 31
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K054",
+            "T14-K055"
+          ]
+        },
+        {
+          "id": "BIO-P021-2",
+          "text": "La presencia de empalizada en las dos caras de una hoja adaptada a la escasez de agua es compatible con que se conserve parénquima lagunar.",
+          "truth": true,
+          "explanation": "La adelfa conserva parénquima lagunar entre las empalizadas. En otras hojas adaptadas a la aridez puede aparecer parénquima acuífero en su lugar.",
+          "technique": "G07",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 34
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 37
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 38
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K063",
+            "T14-K066",
+            "T14-K067"
+          ]
+        },
+        {
+          "id": "BIO-P021-3",
+          "text": "Cuando las hojas de un cactus se reducen a espinas, el córtex verde de otro órgano puede asumir la función fotosintética.",
+          "truth": true,
+          "explanation": "El parénquima clorofílico del tallo permite que este órgano se encargue de la fotosíntesis.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 3
+            },
+            {
+              "file": "Tema12- El tallo.pdf",
+              "page": 47
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 34
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K061",
+            "T12-K063",
+            "T12-K006"
+          ]
+        },
+        {
+          "id": "BIO-P021-4",
+          "text": "En las hojas acuáticas descritas, la reducción de los tejidos vasculares puede coexistir con un mesófilo que favorece la difusión de gases y la flotación.",
+          "truth": true,
+          "explanation": "El desarrollo de grandes espacios de aire en el mesófilo favorece ambas funciones, mientras los tejidos de conducción pueden estar muy reducidos.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 31
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 32
+            },
+            {
+              "file": "Tema14- La hoja.pdf",
+              "page": 33
+            }
+          ],
+          "knowledgeIds": [
+            "T14-K056",
+            "T14-K057",
+            "T14-K058"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P022",
+      "topics": [
+        15
+      ],
+      "concept": "Piezas de la flor de angiospermas",
+      "difficulty": 1,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P022-1",
+          "text": "Cuando todas las piezas del perianto tienen el mismo aspecto, cada una de ellas recibe el nombre de perigonio.",
+          "truth": false,
+          "explanation": "El perigonio es el conjunto. Cada pieza se llama tépalo.",
+          "technique": "G11",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 5
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 6
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K011",
+            "T15-K012"
+          ]
+        },
+        {
+          "id": "BIO-P022-2",
+          "text": "Las piezas de un mismo verticilo floral se insertan en un mismo plano del receptáculo.",
+          "truth": true,
+          "explanation": "El receptáculo o tálamo es el ensanchamiento del pedúnculo donde se insertan las piezas florales agrupadas en verticilos.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 5
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 6
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K007",
+            "T15-K009"
+          ]
+        },
+        {
+          "id": "BIO-P022-3",
+          "text": "En el estambre, la antera constituye la porción fértil y el filamento es la otra pieza que lo compone.",
+          "truth": true,
+          "explanation": "La antera aloja las tecas y los sacos polínicos. Junto al filamento constituye el estambre.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 8
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K017",
+            "T15-K018"
+          ]
+        },
+        {
+          "id": "BIO-P022-4",
+          "text": "El estilo es la zona terminal del gineceo que recibe los granos de polen.",
+          "truth": false,
+          "explanation": "La recepción corresponde al estigma. El estilo es la porción alargada por la que crece el tubo polínico hacia el ovario.",
+          "technique": "G02",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 12
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K026",
+            "T15-K027",
+            "T15-K028"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P023",
+      "topics": [
+        15
+      ],
+      "concept": "Desarrollo de los gametofitos",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P023-1",
+          "text": "En el modelo de desarrollo de angiospermas estudiado, tanto la célula madre de las microsporas como la de las macrosporas originan cuatro células haploides por meiosis, aunque en la vía femenina solo una de las cuatro continúa el desarrollo.",
+          "truth": true,
+          "explanation": "Ambas meiosis tienen el mismo rendimiento inicial. En el óvulo degeneran tres macrosporas y crece la restante.",
+          "technique": "G10",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 9
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 11
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 20
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K019",
+            "T15-K020",
+            "T15-K040",
+            "T15-K041"
+          ]
+        },
+        {
+          "id": "BIO-P023-2",
+          "text": "Tras quedar incluida en la célula vegetativa, la célula generativa completa la meiosis al originar los dos gametos masculinos.",
+          "truth": false,
+          "explanation": "La célula generativa ya es haploide y se divide por mitosis para originar ambos gametos.",
+          "technique": "G05",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 9
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 11
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K019",
+            "T15-K021",
+            "T15-K024"
+          ]
+        },
+        {
+          "id": "BIO-P023-3",
+          "text": "Al terminar las tres mitosis de la macrospora funcional, la tabicación reparte los ocho núcleos entre ocho células, dos de ellas polares.",
+          "truth": false,
+          "explanation": "Los dos núcleos polares quedan en una misma célula central. El saco maduro consta de siete células con ocho núcleos.",
+          "technique": "G10",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 20
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K042",
+            "T15-K043",
+            "T15-K046"
+          ]
+        },
+        {
+          "id": "BIO-P023-4",
+          "text": "Cuando el tubo polínico penetra por el micrópilo, las tres células del saco embrionario situadas en el extremo de entrada son las tres antípodas.",
+          "truth": false,
+          "explanation": "El tubo entra por el micrópilo. En ese extremo se encuentran la ovocélula y dos sinérgidas, mientras las antípodas se sitúan junto a la calaza.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 17
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 27
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K038",
+            "T15-K044",
+            "T15-K045",
+            "T15-K066"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P024",
+      "topics": [
+        15,
+        16
+      ],
+      "concept": "Carpelos, lóculos e inserción de los óvulos",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P024-1",
+          "text": "La presencia de una única cavidad ovárica es compatible con un gineceo formado por tres carpelos fusionados.",
+          "truth": true,
+          "explanation": "El número de lóculos no determina por sí solo cuántos carpelos se han unido. El tema muestra un gineceo tricarpelar sincárpico unilocular.",
+          "technique": "G08",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 15
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K032",
+            "T15-K033",
+            "T15-K034"
+          ]
+        },
+        {
+          "id": "BIO-P024-2",
+          "text": "La calaza es el pie que une el óvulo a la placenta situada en el margen carpelar.",
+          "truth": false,
+          "explanation": "El pie de unión es el funículo. La calaza es la región donde este se une a los tegumentos.",
+          "technique": "G11",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 13
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 17
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K029",
+            "T15-K036",
+            "T15-K037"
+          ]
+        },
+        {
+          "id": "BIO-P024-3",
+          "text": "La célula diploide que da origen a las macrosporas se diferencia en el tegumento interno del óvulo.",
+          "truth": false,
+          "explanation": "La célula madre se desarrolla en la nucela. Los tegumentos son envolturas del óvulo.",
+          "technique": "G03",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 17
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 20
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K038",
+            "T15-K039",
+            "T15-K040"
+          ]
+        },
+        {
+          "id": "BIO-P024-4",
+          "text": "La flor del manzano y la flor femenina de la sandía son ambas epíginas y, sin embargo, originan tipos distintos de fruto carnoso.",
+          "truth": true,
+          "explanation": "Ambos ejemplos presentan ovario ínfero. La manzana es un pomo y la sandía un pepónide.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 16
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 6
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 7
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 17
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 18
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 26
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K035",
+            "T16-K009",
+            "T16-K039",
+            "T16-K042"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P025",
+      "topics": [
+        15
+      ],
+      "concept": "Polinización y compatibilidad",
+      "difficulty": 3,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P025-1",
+          "text": "Según la clasificación del temario, el traslado de polen entre flores masculina y femenina de un mismo pie de maíz se considera autopolinización.",
+          "truth": true,
+          "explanation": "En la clasificación del tema basta que ambas flores pertenezcan al mismo individuo. En el maíz monoico se encuentran en el mismo pie.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 22
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K050",
+            "T15-K052"
+          ]
+        },
+        {
+          "id": "BIO-P025-2",
+          "text": "En una variedad autoincompatible, el traslado del polen entre dos árboles distintos de esa misma variedad puede dejar sin resolver el problema de la fecundación.",
+          "truth": true,
+          "explanation": "La incompatibilidad puede afectar a gametos de la misma variedad aunque ambos sean viables. Se necesita una variedad polinizante compatible.",
+          "technique": "G08",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 24
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K054",
+            "T15-K055",
+            "T15-K056"
+          ]
+        },
+        {
+          "id": "BIO-P025-3",
+          "text": "La combinación de polen liso y seco con estigmas plumosos es característica de la polinización por viento.",
+          "truth": true,
+          "explanation": "Las flores anemófilas producen gran cantidad de granos pequeños, lisos y secos y presentan estigmas plumosos.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 25
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K059",
+            "T15-K060"
+          ]
+        },
+        {
+          "id": "BIO-P025-4",
+          "text": "Cuando un murciélago transporta el polen adherido a su cuerpo desde una antera hasta el estigma de otra flor de la misma especie, esa polinización zoófila se clasifica como entomófila.",
+          "truth": false,
+          "explanation": "La polinización por murciélagos es quiropterófila. La entomofilia corresponde a insectos, aunque ambos mecanismos sean zoófilos.",
+          "technique": "G11",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 26
+            }
+          ],
+          "knowledgeIds": [
+            "T15-K062",
+            "T15-K063",
+            "T15-K064"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P026",
+      "topics": [
+        16
+      ],
+      "concept": "Apertura y estructura de los frutos secos",
+      "difficulty": 2,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P026-1",
+          "text": "Las dos valvas que se separan al abrirse una legumbre corresponden a los dos carpelos que formaron su ovario.",
+          "truth": false,
+          "explanation": "La legumbre procede de un solo carpelo. Sus dos líneas de apertura dan lugar a dos valvas.",
+          "technique": "G10",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 12
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 13
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K027",
+            "T16-K028"
+          ]
+        },
+        {
+          "id": "BIO-P026-2",
+          "text": "Una cariópside se distingue de un aquenio por la unión del pericarpo a la semilla aunque ambos tengan un pericarpo delgado.",
+          "truth": true,
+          "explanation": "En la cariópside el pericarpo queda soldado a la única semilla y en el aquenio queda libre.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 14
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K031",
+            "T16-K032"
+          ]
+        },
+        {
+          "id": "BIO-P026-3",
+          "text": "La cápsula y la silicua proceden de gineceos sincárpicos y comparten como modo fijo de apertura la separación longitudinal de dos valvas con un falso tabique entre ellas.",
+          "truth": false,
+          "explanation": "La apertura descrita caracteriza a la silicua. Las cápsulas pueden abrirse de distintas maneras, incluida la apertura por poros.",
+          "technique": "G07",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 13
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K029",
+            "T16-K030"
+          ]
+        },
+        {
+          "id": "BIO-P026-4",
+          "text": "En los ejemplos del temario, la presencia de alas permite distinguir la sámara de la núcula sin recurrir al número de semillas.",
+          "truth": true,
+          "explanation": "Ambas son monospermas. La sámara presenta alas y la núcula destaca por su pericarpo duro.",
+          "technique": "G11",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 11
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 14
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K023",
+            "T16-K033",
+            "T16-K034"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P027",
+      "topics": [
+        16,
+        15
+      ],
+      "concept": "Número de flores, carpelos y frutos",
+      "difficulty": 4,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P027-1",
+          "text": "Una flor con tres carpelos soldados puede originar un fruto simple aunque el ovario presente varios lóculos.",
+          "truth": true,
+          "explanation": "Para esta clasificación importa que los carpelos de la flor estén unidos. Un gineceo sincárpico puede ser multilocular.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 15
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 11
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K016",
+            "T16-K017",
+            "T15-K032",
+            "T15-K033"
+          ]
+        },
+        {
+          "id": "BIO-P027-2",
+          "text": "La frambuesa y la mora de Morus nigra son frutos agregados porque en ambas cada pequeña drupa procede de un carpelo libre de una misma flor.",
+          "truth": false,
+          "explanation": "En la frambuesa las drupas proceden de una flor. En Morus nigra proceden de flores distintas de una inflorescencia.",
+          "technique": "G03",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 11
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 20
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 25
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K017",
+            "T16-K018",
+            "T16-K046",
+            "T16-K051",
+            "T16-K052"
+          ]
+        },
+        {
+          "id": "BIO-P027-3",
+          "text": "En la fresa, la parte carnosa procede del receptáculo y cada uno de los pequeños granos visibles sobre su superficie corresponde a un fruto.",
+          "truth": true,
+          "explanation": "El receptáculo crece y se vuelve carnoso. Sobre él se disponen los aquenios derivados de los carpelos libres.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 3
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 22
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K004",
+            "T16-K005",
+            "T16-K048"
+          ]
+        },
+        {
+          "id": "BIO-P027-4",
+          "text": "Según la clasificación del temario, el esquizocarpo es un fruto polispermo e indehiscente aunque al madurar se separe en mericarpos de una sola semilla.",
+          "truth": true,
+          "explanation": "La fragmentación separa mericarpos monospermos. La tabla clasifica el conjunto como polispermo e indehiscente porque se separan unidades con su semilla dentro.",
+          "technique": "G08",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 11
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 14
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K020",
+            "T16-K024",
+            "T16-K035"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P028",
+      "topics": [
+        16
+      ],
+      "concept": "Capas del pericarpo y maduración",
+      "difficulty": 3,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P028-1",
+          "text": "En la naranja, las glándulas se localizan en el epicarpo y la parte jugosa corresponde al mesocarpo.",
+          "truth": false,
+          "explanation": "El epicarpo es glanduloso, pero el mesocarpo es esponjoso. La parte jugosa pertenece al endocarpo.",
+          "technique": "G04",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 9
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 16
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K013",
+            "T16-K014",
+            "T16-K038"
+          ]
+        },
+        {
+          "id": "BIO-P028-2",
+          "text": "El hueso leñoso de la aceituna permite clasificarla como fruto seco aun cuando el mesocarpo conserve una consistencia carnosa.",
+          "truth": false,
+          "explanation": "El hueso es el endocarpo de una drupa. La aceituna se incluye entre los frutos simples carnosos.",
+          "technique": "G01",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 15
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 19
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 26
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 27
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K036",
+            "T16-K044",
+            "T16-K045",
+            "T16-K056"
+          ]
+        },
+        {
+          "id": "BIO-P028-3",
+          "text": "En el tomate y en la sandía pueden ser carnosos tanto el mesocarpo como el endocarpo, aunque el epicarpo sea muy distinto.",
+          "truth": true,
+          "explanation": "La baya del tomate tiene epicarpo fino. El pepónide de la sandía posee una cubierta dura y placentas carnosas muy desarrolladas.",
+          "technique": "G09",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 15
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 17
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K037",
+            "T16-K039",
+            "T16-K040"
+          ]
+        },
+        {
+          "id": "BIO-P028-4",
+          "text": "Entre la flor y el fruto maduro, los sépalos de la cereza se conservan y los de la fresa se desprenden.",
+          "truth": false,
+          "explanation": "En la cereza los sépalos caen durante el desarrollo del fruto. En la fresa se conservan.",
+          "technique": "G05",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 4
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K007"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P029",
+      "topics": [
+        16,
+        15
+      ],
+      "concept": "Doble fecundación y tejidos de la semilla",
+      "difficulty": 3,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P029-1",
+          "text": "En una semilla de angiosperma, la testa y el embrión pueden tener la misma ploidía aunque solo uno de ellos proceda del zigoto.",
+          "truth": true,
+          "explanation": "Ambos son diploides. La testa deriva de los tegumentos del óvulo y el embrión se forma por mitosis del zigoto.",
+          "technique": "G14",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 27
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 28
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 30
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 30
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 35
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 38
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K060",
+            "T16-K061",
+            "T16-K072",
+            "T15-K068",
+            "T15-K072"
+          ]
+        },
+        {
+          "id": "BIO-P029-2",
+          "text": "El núcleo inicial del endospermo es triploide porque en su formación intervienen los dos gametos masculinos y uno de los núcleos polares.",
+          "truth": false,
+          "explanation": "El resultado es 3n, pero intervienen un gameto masculino y los dos núcleos polares. El segundo gameto masculino fecunda la ovocélula.",
+          "technique": "G10",
+          "references": [
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 27
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 28
+            },
+            {
+              "file": "Tema15-La Flor.pdf",
+              "page": 30
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 30
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 33
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 38
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K061",
+            "T16-K066",
+            "T15-K068",
+            "T15-K070"
+          ]
+        },
+        {
+          "id": "BIO-P029-3",
+          "text": "La escasez de endospermo en una semilla madura de dicotiledónea puede deberse al paso de sus reservas a los cotiledones durante el desarrollo.",
+          "truth": true,
+          "explanation": "En las semillas exoalbuminosas descritas, los dos cotiledones absorben casi todo el endospermo. Su escasez final es compatible con su formación previa.",
+          "technique": "G12",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 31
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 33
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 34
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 36
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K062",
+            "T16-K067",
+            "T16-K068"
+          ]
+        },
+        {
+          "id": "BIO-P029-4",
+          "text": "En una cariópside, la unión entre la testa y el pericarpo se explica porque ambos se desarrollan a partir de los tegumentos del óvulo.",
+          "truth": false,
+          "explanation": "La soldadura no implica un origen común. La pared del ovario forma el pericarpo y los tegumentos del óvulo forman la testa.",
+          "technique": "G03",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 14
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 30
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 32
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 38
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K060",
+            "T16-K063",
+            "T16-K032"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BIO-P030",
+      "topics": [
+        16
+      ],
+      "concept": "Unidades y mecanismos de dispersión",
+      "difficulty": 2,
+      "status": "PUBLISHED",
+      "statements": [
+        {
+          "id": "BIO-P030-1",
+          "text": "La anemocoria puede desplazar una planta seca completa, además de frutos o semillas aislados.",
+          "truth": true,
+          "explanation": "La barrilla ilustra cómo el viento puede arrastrar la planta entera después de desprenderse.",
+          "technique": "G08",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 39
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 42
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K078",
+            "T16-K087",
+            "T16-K089"
+          ]
+        },
+        {
+          "id": "BIO-P030-2",
+          "text": "En Rumex, las excrecencias suberificadas procedentes del perianto mantienen el fruto suspendido en el aire y favorecen la anemocoria.",
+          "truth": false,
+          "explanation": "Esas excrecencias permiten al fruto flotar en el agua. El ejemplo corresponde a hidrocoria.",
+          "technique": "G02",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 40
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 41
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K081",
+            "T16-K082",
+            "T16-K084"
+          ]
+        },
+        {
+          "id": "BIO-P030-3",
+          "text": "Si una baya de muérdago viaja pegada al exterior de un animal por la viscina, el transporte descrito es exozoocoria.",
+          "truth": true,
+          "explanation": "La adhesión externa determina la modalidad. En la endozoocoria hay ingestión y posterior eliminación con las heces.",
+          "technique": "G11",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 43
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 44
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K090",
+            "T16-K091",
+            "T16-K094"
+          ]
+        },
+        {
+          "id": "BIO-P030-4",
+          "text": "La apertura explosiva del fruto de Ecballium puede dispersar las semillas por un mecanismo de autocoria.",
+          "truth": true,
+          "explanation": "En la autocoria ilustrada, la fuerza que dispersa las semillas procede de la propia dehiscencia explosiva del fruto.",
+          "technique": "G13",
+          "references": [
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 10
+            },
+            {
+              "file": "Tema16-El Fruto y la semilla.pdf",
+              "page": 39
+            }
+          ],
+          "knowledgeIds": [
+            "T16-K019",
+            "T16-K079",
+            "T16-K080"
+          ]
+        }
+      ]
+    }
+  ]
+}

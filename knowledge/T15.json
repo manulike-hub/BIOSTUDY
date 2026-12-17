@@ -1,0 +1,1497 @@
+[
+  {
+    "id": "T15-K001",
+    "topic": 15,
+    "section": "1. Origen y función de la flor",
+    "concept": "Inducción floral",
+    "proposition": "En la época reproductora los ápices vegetativos del tallo se transforman en ápices florales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T14-K001",
+      "T15-K002"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 2
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T15-K002",
+    "topic": 15,
+    "section": "1. Origen y función de la flor",
+    "concept": "Inducción floral",
+    "proposition": "En Arabidopsis la transición se ilustra mediante el paso de primordios foliares a primordios florales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K001"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T15-K003",
+    "topic": 15,
+    "section": "1. Origen y función de la flor",
+    "concept": "Piezas florales",
+    "proposition": "Las piezas florales son hojas modificadas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K004"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T15-K004",
+    "topic": 15,
+    "section": "1. Origen y función de la flor",
+    "concept": "Piezas florales",
+    "proposition": "La flor interviene en la reproducción sexual al formarse en ella los gametos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K003",
+      "T15-K005"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T15-K005",
+    "topic": 15,
+    "section": "1. Origen y función de la flor",
+    "concept": "Identidad floral",
+    "proposition": "El esquema de Arabidopsis incluye LEAFY, APETALA1, CAULIFLOWER y FRUITFUL entre los genes de identidad del meristemo floral.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K004",
+      "T15-K006"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T15-K006",
+    "topic": 15,
+    "section": "1. Origen y función de la flor",
+    "concept": "Inflorescencia",
+    "proposition": "La ramificación del ápice floral con una o más flores en cada rama origina una inflorescencia.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K005"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T15-K007",
+    "topic": 15,
+    "section": "2. Flor típica de angiospermas",
+    "concept": "Receptáculo",
+    "proposition": "El pedúnculo une la flor al tallo y se ensancha en el receptáculo o tálamo, donde se insertan las piezas florales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K008"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 5
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T15-K008",
+    "topic": 15,
+    "section": "2. Flor típica de angiospermas",
+    "concept": "Receptáculo",
+    "proposition": "Pedúnculo, receptáculo y perianto corresponden a las partes no reproductoras.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K007"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T15-K009",
+    "topic": 15,
+    "section": "2. Flor típica de angiospermas",
+    "concept": "Verticilos",
+    "proposition": "Las piezas de una parte floral insertadas en el mismo plano forman un verticilo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K010"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T15-K010",
+    "topic": 15,
+    "section": "2. Flor típica de angiospermas",
+    "concept": "Verticilos",
+    "proposition": "En una flor completa con cáliz y corola se suceden desde fuera cáliz, corola, androceo y gineceo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K009"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T15-K011",
+    "topic": 15,
+    "section": "2. Flor típica de angiospermas",
+    "concept": "Perianto",
+    "proposition": "Los sépalos forman el cáliz y los pétalos la corola, componentes del perianto.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 5
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T15-K012",
+    "topic": 15,
+    "section": "2. Flor típica de angiospermas",
+    "concept": "Perianto",
+    "proposition": "Cuando las piezas del perianto tienen el mismo aspecto se llaman tépalos y forman el perigonio.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K011"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 5
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T15-K013",
+    "topic": 15,
+    "section": "2. Flor típica de angiospermas",
+    "concept": "Órganos reproductores",
+    "proposition": "El androceo masculino consta de estambres que producen polen y el gineceo femenino consta de uno o más carpelos que albergan óvulos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 5
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T15-K014",
+    "topic": 15,
+    "section": "2. Flor típica de angiospermas",
+    "concept": "Órganos reproductores",
+    "proposition": "El grano de polen representa el gametofito masculino y el saco embrionario el femenino.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K013"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T15-K015",
+    "topic": 15,
+    "section": "2. Flor típica de angiospermas",
+    "concept": "Número de piezas",
+    "proposition": "Los verticilos típicos de monocotiledóneas son trímeros o tienen múltiplos de tres piezas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T15-K016",
+    "topic": 15,
+    "section": "2. Flor típica de angiospermas",
+    "concept": "Número de piezas",
+    "proposition": "Los de dicotiledóneas son tetrámeros, pentámeros o presentan múltiplos de cuatro o de cinco.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K015"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T15-K017",
+    "topic": 15,
+    "section": "3. Androceo",
+    "concept": "Estambre",
+    "proposition": "El estambre consta de filamento y antera, que constituye la porción fértil.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K018"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T15-K018",
+    "topic": 15,
+    "section": "3. Androceo",
+    "concept": "Estambre",
+    "proposition": "La antera descrita contiene dos tecas con dos sacos polínicos cada una, cuatro en total.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K017"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T15-K019",
+    "topic": 15,
+    "section": "3. Androceo",
+    "concept": "Microsporas",
+    "proposition": "Cada célula madre diploide de los sacos polínicos produce por meiosis una tétrada de cuatro microsporas haploides.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K020"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T15-K020",
+    "topic": 15,
+    "section": "3. Androceo",
+    "concept": "Microsporas",
+    "proposition": "Cada microspora origina por mitosis un núcleo vegetativo y otro generativo, ambos haploides.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K019"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T15-K021",
+    "topic": 15,
+    "section": "3. Androceo",
+    "concept": "Grano de polen",
+    "proposition": "La célula generativa se rodea de citoplasma y pared y queda incluida en la vegetativa.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K022"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T15-K022",
+    "topic": 15,
+    "section": "3. Androceo",
+    "concept": "Grano de polen",
+    "proposition": "La intina contiene celulosa y pectinas y la exina debe su resistencia a la esporopolenina.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K021"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T15-K023",
+    "topic": 15,
+    "section": "3. Androceo",
+    "concept": "Gametofito masculino",
+    "proposition": "La célula vegetativa origina el tubo polínico.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T15-K024",
+    "topic": 15,
+    "section": "3. Androceo",
+    "concept": "Gametofito masculino",
+    "proposition": "La célula generativa forma por mitosis dos gametos masculinos haploides.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K023",
+      "T15-K025"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T15-K025",
+    "topic": 15,
+    "section": "3. Androceo",
+    "concept": "Gametofito masculino",
+    "proposition": "El gametofito masculino maduro descrito reúne tres células haploides, una vegetativa y dos gametos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T15-K026",
+    "topic": 15,
+    "section": "4.1. Gineceo",
+    "concept": "Partes del gineceo",
+    "proposition": "El estigma terminal recibe el polen.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K027"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T15-K027",
+    "topic": 15,
+    "section": "4.1. Gineceo",
+    "concept": "Partes del gineceo",
+    "proposition": "El tubo polínico crece hacia el ovario a través del estilo, estrecho y alargado.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K026",
+      "T15-K028"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T15-K028",
+    "topic": 15,
+    "section": "4.1. Gineceo",
+    "concept": "Partes del gineceo",
+    "proposition": "El ovario es la zona fértil ensanchada que aloja los óvulos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K027"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T15-K029",
+    "topic": 15,
+    "section": "4.1. Gineceo",
+    "concept": "Carpelos y placentas",
+    "proposition": "Los óvulos se insertan en las placentas de los márgenes carpelares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K030"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T15-K030",
+    "topic": 15,
+    "section": "4.1. Gineceo",
+    "concept": "Carpelos y placentas",
+    "proposition": "El esquema relaciona el número de placentas con el de carpelos unidos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K029"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T15-K031",
+    "topic": 15,
+    "section": "4.1. Gineceo",
+    "concept": "Unión de carpelos",
+    "proposition": "El gineceo apocárpico descrito presenta un carpelo o varios libres.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K032",
+      "T16-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T15-K032",
+    "topic": 15,
+    "section": "4.1. Gineceo",
+    "concept": "Unión de carpelos",
+    "proposition": "En el gineceo sincárpico varios carpelos se fusionan.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K031",
+      "T15-K033"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T15-K033",
+    "topic": 15,
+    "section": "4.1. Gineceo",
+    "concept": "Unión de carpelos",
+    "proposition": "Los esquemas muestran que un gineceo tricarpelar sincárpico puede tener uno o varios lóculos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K032",
+      "T15-K034"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T15-K034",
+    "topic": 15,
+    "section": "4.1. Gineceo",
+    "concept": "Lóculos",
+    "proposition": "Un ovario unilocular contiene una cavidad y uno multilocular contiene varias.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K033",
+      "T15-K035"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T15-K035",
+    "topic": 15,
+    "section": "4.1. Gineceo",
+    "concept": "Posición del ovario",
+    "proposition": "El tema asocia ovario súpero con flor hipógina, semiínfero con perígina e ínfero con epígina.",
+    "conditions": [
+      "Posición respecto al receptáculo en los tres esquemas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K034",
+      "T16-K008"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T15-K036",
+    "topic": 15,
+    "section": "4.2. Estructura del óvulo",
+    "concept": "Funículo y calaza",
+    "proposition": "El funículo fija el óvulo a la placenta en la pared interna del ovario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K037"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T15-K037",
+    "topic": 15,
+    "section": "4.2. Estructura del óvulo",
+    "concept": "Funículo y calaza",
+    "proposition": "La calaza corresponde a la unión de los tegumentos con el funículo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K036",
+      "T15-K038"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T15-K038",
+    "topic": 15,
+    "section": "4.2. Estructura del óvulo",
+    "concept": "Tegumentos",
+    "proposition": "Los tegumentos envuelven el óvulo y dejan en su extremo libre una abertura llamada micrópilo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K037",
+      "T15-K039"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 17
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "T15-K039",
+    "topic": 15,
+    "section": "4.2. Estructura del óvulo",
+    "concept": "Nucela",
+    "proposition": "La célula madre diploide de la macrospora se desarrolla en la nucela, región central del óvulo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K038"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 17
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T15-K040",
+    "topic": 15,
+    "section": "4.3. Formación del saco embrionario",
+    "concept": "Macrosporas",
+    "proposition": "La meiosis de la célula madre origina cuatro macrosporas haploides.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K041"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T15-K041",
+    "topic": 15,
+    "section": "4.3. Formación del saco embrionario",
+    "concept": "Macrosporas",
+    "proposition": "Tres macrosporas degeneran y la restante crece.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K040"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T15-K042",
+    "topic": 15,
+    "section": "4.3. Formación del saco embrionario",
+    "concept": "Divisiones nucleares",
+    "proposition": "La macrospora funcional experimenta tres mitosis sin tabicación y origina una célula con ocho núcleos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T15-K043",
+    "topic": 15,
+    "section": "4.3. Formación del saco embrionario",
+    "concept": "Divisiones nucleares",
+    "proposition": "La tabicación posterior da lugar a siete células.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T15-K044",
+    "topic": 15,
+    "section": "4.3. Formación del saco embrionario",
+    "concept": "Organización del saco embrionario",
+    "proposition": "Tres antípodas haploides se sitúan junto a la calaza.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K045"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "T15-K045",
+    "topic": 15,
+    "section": "4.3. Formación del saco embrionario",
+    "concept": "Organización del saco embrionario",
+    "proposition": "Dos sinérgidas y la ovocélula, haploides, quedan junto al micrópilo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K044",
+      "T15-K046"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "T15-K046",
+    "topic": 15,
+    "section": "4.3. Formación del saco embrionario",
+    "concept": "Organización del saco embrionario",
+    "proposition": "La célula polar central alberga dos núcleos polares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K045",
+      "T15-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T15-K047",
+    "topic": 15,
+    "section": "4.3. Formación del saco embrionario",
+    "concept": "Organización del saco embrionario",
+    "proposition": "La ovocélula es el gameto femenino contenido en el saco embrionario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K046"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T15-K048",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Concepto de polinización",
+    "proposition": "La polinización traslada polen desde la antera hasta el estigma de una flor de la misma especie.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K049"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T15-K049",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Concepto de polinización",
+    "proposition": "El traslado artificial implica intervención humana y el natural puede ser directo o cruzado.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K048"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T15-K050",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Autogamia",
+    "proposition": "En la polinización directa el polen procede de la misma flor o de otra del mismo individuo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K051"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T15-K051",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Autogamia",
+    "proposition": "La coincidencia de maduración y la posición de estambres o el movimiento del estilo favorecen la autopolinización en flores hermafroditas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K050",
+      "T15-K052"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T15-K052",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Autogamia",
+    "proposition": "El maíz ilustra una planta monoica con flores masculinas y femeninas en el mismo pie.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K051",
+      "T15-K053"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T15-K053",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Alogamia",
+    "proposition": "En la polinización cruzada el polen procede de otra planta y requiere un agente de transporte como agua, viento o animales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K052",
+      "T15-K054"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T15-K054",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Compatibilidad varietal",
+    "proposition": "En fruticultura la polinización cruzada se refiere al traslado entre variedades distintas.",
+    "conditions": [
+      "Uso en fruticultura"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K053",
+      "T15-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T15-K055",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Compatibilidad varietal",
+    "proposition": "Una variedad autoestéril necesita polen de otra variedad polinizante y una autofértil puede polinizarse a sí misma.",
+    "conditions": [
+      "Uso en fruticultura"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K054",
+      "T15-K056"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T15-K056",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Compatibilidad varietal",
+    "proposition": "La autoincompatibilidad genética puede impedir la fecundación entre gametos viables de la misma planta o variedad.",
+    "conditions": [
+      "Uso en fruticultura"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T15-K057",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Hidrofilia",
+    "proposition": "En la polinización hidrófila el agua transporta el polen.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K058"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T15-K058",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Hidrofilia",
+    "proposition": "En Vallisneria spiralis las flores masculinas se desprenden y flotan hasta las femeninas, que permanecen unidas por un pedúnculo largo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K057"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T15-K059",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Anemofilia",
+    "proposition": "El viento transporta el polen en gimnospermas y gramíneas del ejemplo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K060"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T15-K060",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Anemofilia",
+    "proposition": "Las flores anemófilas suelen ser pequeñas y poco vistosas, con estigmas plumosos y abundante polen pequeño, liso y seco.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K059",
+      "T15-K061"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T15-K061",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Anemofilia",
+    "proposition": "La dependencia del azar limita la eficiencia de la anemofilia.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K060"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T15-K062",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Zoofilia",
+    "proposition": "La polinización entomófila corresponde a insectos, la ornitófila a aves y la quiropterófila a murciélagos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T09-K051",
+      "T15-K063"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T15-K063",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Zoofilia",
+    "proposition": "Las flores zoófilas pueden atraer por color u olor y ofrecer néctar o polen como recompensa.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K062",
+      "T15-K064"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T15-K064",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Zoofilia",
+    "proposition": "La superficie pegajosa o con irregularidades facilita que el polen se adhiera al animal.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K063",
+      "T15-K065"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T15-K065",
+    "topic": 15,
+    "section": "5. Polinización",
+    "concept": "Zoofilia",
+    "proposition": "Las abejas destacan como agentes de polinización en frutales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K064"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T15-K066",
+    "topic": 15,
+    "section": "6. Doble fecundación en angiospermas",
+    "concept": "Recorrido del tubo polínico",
+    "proposition": "Desde un estigma adecuado el tubo polínico atraviesa el estilo hacia el ovario y entra en el óvulo por el micrópilo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K067"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T15-K067",
+    "topic": 15,
+    "section": "6. Doble fecundación en angiospermas",
+    "concept": "Recorrido del tubo polínico",
+    "proposition": "La rotura del extremo del tubo libera dos gametos masculinos en el saco embrionario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K066"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T15-K068",
+    "topic": 15,
+    "section": "6. Doble fecundación en angiospermas",
+    "concept": "Formación del embrión",
+    "proposition": "Un gameto masculino haploide se fusiona con la ovocélula haploide y origina el zigoto diploide.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K069",
+      "T16-K072"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 27
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T15-K069",
+    "topic": 15,
+    "section": "6. Doble fecundación en angiospermas",
+    "concept": "Formación del embrión",
+    "proposition": "Las mitosis del zigoto producen el embrión 2n.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K068"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 27
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T15-K070",
+    "topic": 15,
+    "section": "6. Doble fecundación en angiospermas",
+    "concept": "Formación del endospermo",
+    "proposition": "Uno de los dos gametos masculinos se fusiona con los dos núcleos polares y origina el núcleo triploide del endospermo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K071",
+      "T16-K066"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 27
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T15-K071",
+    "topic": 15,
+    "section": "6. Doble fecundación en angiospermas",
+    "concept": "Formación del endospermo",
+    "proposition": "Las mitosis del núcleo del endospermo dan lugar al endospermo 3n.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K070",
+      "T15-K072"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 27
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T15-K072",
+    "topic": 15,
+    "section": "6. Doble fecundación en angiospermas",
+    "concept": "Testa",
+    "proposition": "Los tegumentos diploides del óvulo originan la testa diploide de la semilla.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K071",
+      "T15-K073",
+      "T16-K063"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "T15-K073",
+    "topic": 15,
+    "section": "6. Doble fecundación en angiospermas",
+    "concept": "Fruto y semilla",
+    "proposition": "Tras la fecundación el óvulo se transforma en semilla y el ovario en fruto, que puede ser seco o carnoso.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K072",
+      "T16-K001"
+    ],
+    "references": [
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 28
+      },
+      {
+        "file": "Tema15-La Flor.pdf",
+        "page": 29
+      }
+    ]
+  }
+]

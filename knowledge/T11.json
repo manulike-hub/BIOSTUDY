@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "T11-K001",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Savia bruta",
+    "proposition": "El xilema transporta agua y nutrientes minerales en sentido ascendente desde la raíz hasta las hojas adultas de elevada transpiración.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K002",
+      "T12-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T11-K002",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Fuente y sumidero",
+    "proposition": "El floema lleva fotoasimilados de una fuente a un sumidero.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K001",
+      "T11-K003"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 2
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T11-K003",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Fuente y sumidero",
+    "proposition": "En el floema, la posición relativa de fuente y sumidero determina si el recorrido asciende o desciende.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K002",
+      "T11-K004"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 2
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T11-K004",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Fuente y sumidero",
+    "proposition": "Las hojas adultas actúan como fuentes y las jóvenes, raíces, ápices, flores, frutos y semillas pueden actuar como sumideros.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K003"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T11-K005",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Disposición vascular",
+    "proposition": "Xilema y floema se mantienen próximos por proceder de un mismo meristemo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K006"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T11-K006",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Disposición vascular",
+    "proposition": "Los tejidos conductores pueden organizarse en cilindros continuos, haces en anillo, haces dispersos o haces radiales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K005"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T11-K007",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Tejidos primarios",
+    "proposition": "El procambium forma xilema y floema primarios, ilustrados en malva y maíz.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K008"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 5
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T11-K008",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Tejidos primarios",
+    "proposition": "En el haz caulinar ilustrado el floema primario es externo y el xilema primario interno.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K007"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T11-K009",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Sustitución vascular",
+    "proposition": "En las herbáceas descritas la conducción depende de los tejidos primarios.",
+    "conditions": [
+      "Tallo y raíz con crecimiento secundario"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K010"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T11-K010",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Sustitución vascular",
+    "proposition": "Cuando progresa el crecimiento secundario se destruye el floema primario y el xilema primario deja de conducir.",
+    "conditions": [
+      "Tallo y raíz con crecimiento secundario"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K009"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T11-K011",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Producción anual",
+    "proposition": "Cada año el cambium vascular añade floema secundario hacia fuera y xilema secundario hacia dentro.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T11-K012",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Producción anual",
+    "proposition": "La madera conserva anillos anuales de xilema que permiten estimar la edad del árbol.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K011",
+      "T11-K013"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T11-K013",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Producción anual",
+    "proposition": "El floema secundario se destruye sin acumular anillos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T11-K014",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Anillo anual",
+    "proposition": "Los vasos primaverales tienen mayor diámetro y la madera es menos densa que en verano.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K049",
+      "T11-K015",
+      "T12-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T11-K015",
+    "topic": 11,
+    "section": "1. Origen y transporte vascular",
+    "concept": "Anillo anual",
+    "proposition": "El contraste entre el xilema de verano y el de la primavera siguiente delimita los anillos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T11-K016",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Composición del xilema",
+    "proposition": "El xilema reúne elementos traqueales, fibras y parénquima y predominan las células muertas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K017"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T11-K017",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Composición del xilema",
+    "proposition": "Los elementos traqueales maduros conducen savia bruta y tienen paredes gruesas lignificadas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T11-K018",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Traqueidas",
+    "proposition": "Las traqueidas son alargadas y estrechas, con extremos agudos sin perforar y punteaduras laterales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K019"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T11-K019",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Traqueidas",
+    "proposition": "Gimnospermas y angiospermas poseen traqueidas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K018"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T11-K020",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Elementos de los vasos",
+    "proposition": "En las angiospermas los elementos de los vasos son más cortos y anchos que las traqueidas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K021"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T11-K021",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Elementos de los vasos",
+    "proposition": "Los extremos perforados permiten unir elementos longitudinalmente y formar un vaso.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K020"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 9
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T11-K022",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Circulación xilemática",
+    "proposition": "La savia pasa por las punteaduras entre traqueidas superpuestas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K023"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T11-K023",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Circulación xilemática",
+    "proposition": "Dentro de un vaso circula por perforaciones terminales y entre vasos vecinos por punteaduras laterales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K022",
+      "T11-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T11-K024",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Circulación xilemática",
+    "proposition": "La figura identifica elementos cavitados por su contenido de aire.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K023"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T11-K025",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Punteadura y perforación",
+    "proposition": "La membrana de la punteadura está constituida por pared primaria y lámina media.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K026"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T11-K026",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Punteadura y perforación",
+    "proposition": "La desaparición de la membrana de la punteadura en el extremo de un elemento de vaso origina una perforación.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K025"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T11-K027",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Fibras leñosas",
+    "proposition": "Las fibras del xilema son células muertas de sostén con paredes más gruesas que las traqueidas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K038",
+      "T11-K028",
+      "T11-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T11-K028",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Fibras leñosas",
+    "proposition": "Hay fibras leñosas en el xilema primario y en el secundario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K027"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T11-K029",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Parénquima xilemático",
+    "proposition": "El parénquima del xilema está vivo y almacena reservas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K030"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T11-K030",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Parénquima xilemático",
+    "proposition": "El xilema primario solo presenta el sistema vertical y carece de radios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K029",
+      "T11-K031"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T11-K031",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Parénquima xilemático",
+    "proposition": "El xilema secundario combina parénquima vertical paralelo al eje con parénquima radiomedular perpendicular que forma radios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K030",
+      "T11-K032"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 14
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 15
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T11-K032",
+    "topic": 11,
+    "section": "2. Xilema",
+    "concept": "Sistema vertical",
+    "proposition": "Traqueidas, vasos, fibras y parénquima vertical integran el sistema axial del xilema secundario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K031"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T11-K033",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Composición del floema",
+    "proposition": "El floema es un tejido complejo con elementos cribosos, células acompañantes, fibras y parénquima, de predominio vivo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K034"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T11-K034",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Composición del floema",
+    "proposition": "Los elementos conductores del floema viven en la madurez sin núcleo y conservan la pared primaria.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K033"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T11-K035",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Células cribosas",
+    "proposition": "Las células cribosas son estrechas y alargadas con extremos agudos y carecen de placa cribosa.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K036"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T11-K036",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Células cribosas",
+    "proposition": "La savia pasa entre células cribosas superpuestas por las áreas cribosas laterales.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K035"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T11-K037",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Tubos cribosos",
+    "proposition": "Los elementos del tubo criboso tienen mayor diámetro, extremos planos y se unen longitudinalmente.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K038"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T11-K038",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Tubos cribosos",
+    "proposition": "La savia circula por placas terminales dentro del tubo y por áreas laterales entre tubos vecinos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K037"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T11-K039",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Áreas y placas cribosas",
+    "proposition": "Las áreas cribosas son regiones delgadas de pared primaria lateral cuyas perforaciones dejan pasar prolongaciones citoplasmáticas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K040"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "T11-K040",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Áreas y placas cribosas",
+    "proposition": "Las placas cribosas tienen perforaciones mayores y se restringen a paredes terminales de elementos de tubos cribosos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K039"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "T11-K041",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Calosa",
+    "proposition": "La calosa es un polisacárido de glucosa que se deposita entre membrana y pared celular.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "T11-K042",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Calosa",
+    "proposition": "Su depósito interrumpe temporalmente el transporte floemático en otoño e invierno y se disuelve en primavera.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K041"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "T11-K043",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Células acompañantes",
+    "proposition": "Las células acompañantes o anexas son parenquimáticas y se comunican por plasmodesmos con elementos de tubos cribosos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K044"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 20
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 21
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T11-K044",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Células acompañantes",
+    "proposition": "La conexión con la célula acompañante permite sobrevivir al elemento conductor sin núcleo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T11-K045",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Parénquima floemático",
+    "proposition": "El parénquima vivo del floema acumula reservas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K046"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T11-K046",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Parénquima floemático",
+    "proposition": "En el floema primario el parénquima es vertical y en el secundario se añade el radiomedular que forma radios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K045",
+      "T11-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T11-K047",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Fibras liberianas",
+    "proposition": "Las fibras liberianas están muertas y sirven de sostén en el floema primario y secundario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K027",
+      "T11-K046",
+      "T11-K048"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T11-K048",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Organización secundaria",
+    "proposition": "Los radios de xilema y floema forman el sistema horizontal de la dicotiledónea leñosa representada.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K047",
+      "T11-K049"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 25
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "T11-K049",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Organización secundaria",
+    "proposition": "Los elementos conductores, las fibras y el parénquima vertical se orientan longitudinalmente.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K048",
+      "T11-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T11-K050",
+    "topic": 11,
+    "section": "3. Floema",
+    "concept": "Orden de los tejidos",
+    "proposition": "El corte muestra de dentro afuera médula, xilema secundario, cambium vascular, floema secundario y región de córtex y peridermis.",
+    "conditions": [
+      "Sección de tallo ilustrada"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K049"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "T11-K051",
+    "topic": 11,
+    "section": "4. Comparación de plantas vasculares",
+    "concept": "Gimnospermas",
+    "proposition": "En las gimnospermas la conducción corresponde a traqueidas en el xilema y células cribosas en el floema, de ahí su carácter homogéneo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K052",
+      "T12-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 26
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 27
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T11-K052",
+    "topic": 11,
+    "section": "4. Comparación de plantas vasculares",
+    "concept": "Gimnospermas",
+    "proposition": "En los cortes de gimnospermas se distinguen radios uniseriados.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K051"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 26
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T11-K053",
+    "topic": 11,
+    "section": "4. Comparación de plantas vasculares",
+    "concept": "Angiospermas",
+    "proposition": "Los tejidos heterogéneos de las angiospermas incorporan elementos de vasos y de tubos cribosos a los tipos anteriores.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K054",
+      "T13-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T11-K054",
+    "topic": 11,
+    "section": "4. Comparación de plantas vasculares",
+    "concept": "Angiospermas",
+    "proposition": "Los cortes de angiospermas leñosas ilustran vasos de gran diámetro y radios multiseriados.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T11-K053"
+    ],
+    "references": [
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 26
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 27
+      },
+      {
+        "file": "Tema11-Tejidos conductores, xilema y floema.pdf",
+        "page": 28
+      }
+    ]
+  }
+]

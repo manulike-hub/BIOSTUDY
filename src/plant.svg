@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 152">
+  <defs>
+    <g id="pinna">
+      <path fill="currentColor" d="M0 0Q3-8 9-7L8-10 15-9 14-12 21-11 20-14 27-13 26-15 33-14 32-16Q43-15 53-19Q49-13 39-10L40-9 33-7 34-6 27-4 28-3 21-2 22-1 15 0 16 1Q7 4 0 0"/>
+      <path fill="none" stroke="#264e39" stroke-width=".6" d="M0 0Q26-11 49-17M8-3l1-4m-1 4 7 3m0-6 1-4m-1 4 6 4m0-6 2-4m-2 4 6 3m0-5 2-4m-2 4 5 2m1-4 3-3m-3 3 5 1"/>
+    </g>
+    <g id="pair">
+      <use href="#pinna"/>
+      <use href="#pinna" transform="translate(0 -5) scale(-1 1)"/>
+    </g>
+    <g id="fern">
+      <path d="M0 0V-154" stroke="currentColor" stroke-width="1.6"/>
+      <use href="#pair" y="-25"/>
+      <use href="#pair" y="-42"/>
+      <use href="#pair" transform="translate(0 -59) scale(.93)"/>
+      <use href="#pair" transform="translate(0 -75) scale(.84)"/>
+      <use href="#pair" transform="translate(0 -90) scale(.74)"/>
+      <use href="#pair" transform="translate(0 -104) scale(.62)"/>
+      <use href="#pair" transform="translate(0 -116) scale(.52)"/>
+      <use href="#pair" transform="translate(0 -127) scale(.41)"/>
+      <use href="#pair" transform="translate(0 -136) scale(.32)"/>
+      <use href="#pair" transform="translate(0 -144) scale(.23)"/>
+      <use href="#pinna" transform="translate(0 -151) rotate(-70) scale(.3)"/>
+    </g>
+  </defs>
+  <use href="#fern" color="#528d71" transform="translate(86 180) rotate(47) scale(.84)"/>
+  <use href="#fern" color="#77a987" transform="translate(86 180) rotate(-30) scale(.78)"/>
+  <use href="#fern" color="#cedf95" transform="translate(74 174) rotate(17)"/>
+</svg>

@@ -1,0 +1,985 @@
+[
+  {
+    "id": "T10-K001",
+    "topic": 10,
+    "section": "1. Parénquima",
+    "concept": "Función y origen",
+    "proposition": "El parénquima es un tejido simple que interviene en fotosíntesis, respiración, almacenamiento y cicatrización.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K002"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T10-K002",
+    "topic": 10,
+    "section": "1. Parénquima",
+    "concept": "Función y origen",
+    "proposition": "Puede originarse en el meristemo fundamental, el procambium o los cambium vascular y suberoso.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K001"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T10-K003",
+    "topic": 10,
+    "section": "1. Parénquima",
+    "concept": "Células parenquimáticas",
+    "proposition": "Las células parenquimáticas viven y pueden recuperar la actividad meristemática.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K004"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T10-K004",
+    "topic": 10,
+    "section": "1. Parénquima",
+    "concept": "Células parenquimáticas",
+    "proposition": "Su pared primaria delgada y sin lignificar es deformable.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K003",
+      "T10-K005"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T10-K005",
+    "topic": 10,
+    "section": "1. Parénquima",
+    "concept": "Células parenquimáticas",
+    "proposition": "La gran vacuola favorece una turgencia que da solidez a la planta.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K004",
+      "T10-K006"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T10-K006",
+    "topic": 10,
+    "section": "1. Parénquima",
+    "concept": "Células parenquimáticas",
+    "proposition": "Pueden presentar cloroplastos, amiloplastos o cromoplastos y disponerse con espacios intercelulares o sin ellos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K005",
+      "T10-K007"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T10-K007",
+    "topic": 10,
+    "section": "1. Parénquima",
+    "concept": "Células parenquimáticas",
+    "proposition": "Pueden ser alargadas, redondeadas o poliédricas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K006",
+      "T10-K008"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T10-K008",
+    "topic": 10,
+    "section": "1. Parénquima",
+    "concept": "Distribución",
+    "proposition": "El parénquima aparece en córtex y médula de tallos y raíces, mesófilo foliar, pulpa carnosa, endospermo y junto a tejidos vasculares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K007"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T10-K009",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Clorénquima",
+    "proposition": "El parénquima clorofílico posee numerosos cloroplastos y realiza la fotosíntesis en el mesófilo y el córtex de tallos verdes.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K010",
+      "T14-K020"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T10-K010",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Clorénquima",
+    "proposition": "En la hoja ilustrada la empalizada es compacta y el parénquima lagunar presenta espacios intercelulares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K009"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T10-K011",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Parénquima de reserva",
+    "proposition": "Sintetizar y almacenar almidón, grasas o proteínas es propio del parénquima de reserva, generalmente compacto.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T10-K012",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Parénquima de reserva",
+    "proposition": "Se localiza en córtex y médula, pulpa carnosa, endospermo y tejidos vasculares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K011",
+      "T10-K013"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T10-K013",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Parénquima de reserva",
+    "proposition": "El parénquima de lenteja muestra granos de almidón.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K012"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T10-K014",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Plastos de reserva",
+    "proposition": "La luz puede transformar los amiloplastos de la patata en cloroplastos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K015"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T10-K015",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Plastos de reserva",
+    "proposition": "La diapositiva de la patata identifica la solanina como un alcaloide amargo y tóxico.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "T10-K016",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Aerénquima",
+    "proposition": "El parénquima aerífero tiene células pequeñas y grandes espacios para el aire.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K017",
+      "T12-K056"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 7
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T10-K017",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Aerénquima",
+    "proposition": "El aire almacenado facilita el intercambio gaseoso y la flotación de órganos sumergidos o flotantes de plantas acuáticas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K016"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T10-K018",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Parénquima acuífero",
+    "proposition": "El parénquima acuífero almacena agua en vacuolas muy grandes de hojas o tallos suculentos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K019",
+      "T12-K065"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T10-K019",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Parénquima acuífero",
+    "proposition": "Los espacios intercelulares suelen faltar o ser muy reducidos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K018",
+      "T10-K020"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T10-K020",
+    "topic": 10,
+    "section": "1.3. Tipos funcionales de parénquima",
+    "concept": "Parénquima acuífero",
+    "proposition": "La hoja de Aloe vera ilustra la coexistencia de parénquima acuífero y clorofílico.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K019"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T10-K021",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Sostén en crecimiento",
+    "proposition": "El colénquima es un tejido simple que sostiene órganos jóvenes mientras crecen.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K022"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T10-K022",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Sostén en crecimiento",
+    "proposition": "Sus células están vivas y pueden recuperar actividad meristemática.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K021",
+      "T10-K023"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T10-K023",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Sostén en crecimiento",
+    "proposition": "Las células son alargadas en sentido longitudinal y redondeadas en corte transversal.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K022"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T10-K024",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Pared del colénquima",
+    "proposition": "El fuerte engrosamiento de la pared primaria sin lignificar permite mantener la plasticidad durante el crecimiento.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K025"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T10-K025",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Pared del colénquima",
+    "proposition": "Las células del colénquima pueden tener cloroplastos, como ilustra el pecíolo de Apium graveolens.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T10-K026",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Engrosamiento primario",
+    "proposition": "En el colénquima angular el engrosamiento se concentra en los ángulos celulares, como en Hedera helix.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K027"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 13
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T10-K027",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Engrosamiento primario",
+    "proposition": "En el laminar se engrosan las paredes tangenciales, paralelas a la superficie, como en Euphorbia helioscopia.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K026",
+      "T10-K028"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 13
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T10-K028",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Engrosamiento primario",
+    "proposition": "En el anular la pared se engrosa uniformemente, como en Malva sylvestris.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K027",
+      "T10-K029"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 13
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T10-K029",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Colénquima lagunar",
+    "proposition": "El colénquima lagunar presenta engrosamientos angulares que rodean pequeños espacios intercelulares.",
+    "conditions": [
+      "Variedad lagunar"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K028",
+      "T10-K030"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T10-K030",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Localización caulinar",
+    "proposition": "En el tallo el colénquima suele situarse bajo la epidermis, en la periferia.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K029",
+      "T10-K031"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 15
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 16
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T10-K031",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Localización caulinar",
+    "proposition": "Las secciones muestran tanto una banda periférica como refuerzos localizados en las prominencias del tallo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K030",
+      "T10-K032"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 15
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 17
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T10-K032",
+    "topic": 10,
+    "section": "2.1. Colénquima",
+    "concept": "Localización foliar",
+    "proposition": "El colénquima aparece en pecíolos, nervios foliares y bordes del limbo.",
+    "conditions": [],
+    "exceptions": [
+      "El tema excluye la raíz de su distribución."
+    ],
+    "relatedIds": [
+      "T10-K031"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 15
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T10-K033",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Sostén de órganos adultos",
+    "proposition": "El esclerénquima sostiene órganos que han dejado de crecer y comprende fibras y esclereidas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K034"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T10-K034",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Sostén de órganos adultos",
+    "proposition": "Puede proceder del procambium o del cambium vascular.",
+    "conditions": [],
+    "exceptions": [
+      "En algunos casos no se precisa su origen."
+    ],
+    "relatedIds": [
+      "T10-K033"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T10-K035",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Células esclerenquimáticas",
+    "proposition": "En la madurez las células mueren y pierden la posibilidad de recuperar actividad meristemática.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K036"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T10-K036",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Células esclerenquimáticas",
+    "proposition": "Las paredes primaria y secundaria muy gruesas y lignificadas impiden el crecimiento.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K035",
+      "T10-K037"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T10-K037",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Células esclerenquimáticas",
+    "proposition": "Las células se disponen sin espacios intercelulares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K036"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T10-K038",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Fibras",
+    "proposition": "Las fibras son largas, con extremos agudos, cavidad reducida y punteaduras.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K039",
+      "T11-K027"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T10-K039",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Fibras",
+    "proposition": "Las fibras leñosas se asocian al xilema y las liberianas al floema.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K038",
+      "T10-K040"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T10-K040",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Fibras",
+    "proposition": "Las corticales acompañan al parénquima del córtex y las perivasculares rodean tejidos vasculares.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K039"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T10-K041",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Esclereidas",
+    "proposition": "Las esclereidas son más cortas y de forma más diversa que las fibras.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T10-K042",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Esclereidas",
+    "proposition": "Las braquiesclereidas son redondeadas o poliédricas y las macroesclereidas tienen forma de columna.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K041",
+      "T10-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T10-K043",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Esclereidas",
+    "proposition": "Las osteoesclereidas recuerdan un hueso, las tricoesclereidas un pelo y las astroesclereidas una estrella.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K042",
+      "T10-K044"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T10-K044",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Esclereidas",
+    "proposition": "En la cubierta seminal del guisante se ilustran macroesclereidas y osteoesclereidas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K043",
+      "T10-K045"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T10-K045",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Distribución del esclerénquima",
+    "proposition": "Las células del esclerénquima aparecen aisladas o agrupadas en tejidos fundamentales, vasculares, frutos y semillas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K044",
+      "T10-K046"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T10-K046",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Astroesclereidas",
+    "proposition": "En el tallo de Nymphoides las astroesclereidas acompañan al aerénquima.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K045",
+      "T10-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T10-K047",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Mesófilo",
+    "proposition": "En Mauritiella pumila el mesófilo contiene grupos de fibras y macroesclereidas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K046",
+      "T10-K048"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T10-K048",
+    "topic": 10,
+    "section": "2.2. Esclerénquima",
+    "concept": "Células pétreas",
+    "proposition": "Las braquiesclereidas aparecen en el hueso de la cereza y en la pulpa de la pera.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K047",
+      "T16-K044"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 23
+      },
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T10-K049",
+    "topic": 10,
+    "section": "3. Comparación microscópica",
+    "concept": "Diagnóstico por la pared",
+    "proposition": "En los cortes, el parénquima vivo tiene pared primaria fina y el colénquima vivo la tiene engrosada.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "T10-K050",
+    "topic": 10,
+    "section": "3. Comparación microscópica",
+    "concept": "Diagnóstico por la pared",
+    "proposition": "Fibras y esclereidas maduras se reconocen por sus gruesas paredes primaria y secundaria y la ausencia de contenido vivo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K049"
+    ],
+    "references": [
+      {
+        "file": "Tema10-Tejidos parénquimaticos y mecánicos.pdf",
+        "page": 28
+      }
+    ]
+  }
+]

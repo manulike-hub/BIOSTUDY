@@ -1,0 +1,1853 @@
+[
+  {
+    "id": "T16-K001",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Fruto y semilla",
+    "proposition": "El fruto suele proceder de la maduración del ovario tras la fecundación y la semilla del óvulo fecundado y maduro.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K073",
+      "T16-K002",
+      "T16-K010"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T16-K002",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Fruto y semilla",
+    "proposition": "El fruto protege las semillas y favorece su dispersión.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K001",
+      "T16-K003"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T16-K003",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Número de semillas",
+    "proposition": "Un fruto monospermo contiene una semilla y uno polispermo varias, según el número de óvulos fecundados.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K002",
+      "T16-K004"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "T16-K004",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Frutos accesorios",
+    "proposition": "En un fruto complejo, accesorio o falso fruto contribuyen estructuras adicionales al ovario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K003",
+      "T16-K005"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T16-K005",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Frutos accesorios",
+    "proposition": "Interviene el receptáculo en fresa, pera y manzana, las brácteas y el eje de la inflorescencia en piña y los sépalos en granada.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K004"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "T16-K006",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Piezas tras el cuajado",
+    "proposition": "Durante el desarrollo del fruto suelen caer los pétalos y estambres y marchitarse los estigmas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K007"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T16-K007",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Piezas tras el cuajado",
+    "proposition": "Los sépalos caen en cereza, se conservan en fresa, se marchitan en manzana y crecen en granada.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K006"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "T16-K008",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Desarrollo floral",
+    "proposition": "El naranjo ilustra el desarrollo de un fruto a partir de una flor con ovario súpero.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K035",
+      "T16-K009"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "T16-K009",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Desarrollo floral",
+    "proposition": "La flor del manzano y la femenina de sandía muestran ovario ínfero y son epíginas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K008"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 6
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "T16-K010",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Partenocarpia",
+    "proposition": "Los frutos partenocárpicos carecen de semillas y pueden mostrar pseudosemillas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K001",
+      "T16-K011"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T16-K011",
+    "topic": 16,
+    "section": "1. Origen y función del fruto",
+    "concept": "Partenocarpia",
+    "proposition": "En la comparación de plátanos, el silvestre muestra semillas y la variedad Cavendish ilustra la partenocarpia.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K010"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "T16-K012",
+    "topic": 16,
+    "section": "2. Pared del fruto",
+    "concept": "Pericarpo",
+    "proposition": "De fuera hacia dentro el pericarpo comprende epicarpo o exocarpo, mesocarpo y endocarpo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K013"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T16-K013",
+    "topic": 16,
+    "section": "2. Pared del fruto",
+    "concept": "Pericarpo",
+    "proposition": "El epicarpo puede ser liso en cereza, piloso en melocotón, ceroso en uva o glanduloso en naranja.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K012",
+      "T16-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T16-K014",
+    "topic": 16,
+    "section": "2. Pared del fruto",
+    "concept": "Pericarpo",
+    "proposition": "El mesocarpo puede ser delgado y seco en almendra, grueso y carnoso en ciruela o esponjoso en naranja.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K013",
+      "T16-K015"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T16-K015",
+    "topic": 16,
+    "section": "2. Pared del fruto",
+    "concept": "Pericarpo",
+    "proposition": "El endocarpo es la capa interna de la pared del fruto que rodea la semilla.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K014"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "T16-K016",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Origen floral",
+    "proposition": "El fruto simple procede de una sola flor con un carpelo o varios soldados.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K031",
+      "T16-K017"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T16-K017",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Origen floral",
+    "proposition": "El agregado procede de varios carpelos libres de una sola flor.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K016",
+      "T16-K018"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T16-K018",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Origen floral",
+    "proposition": "Una infrutescencia reúne frutos de distintas flores de una inflorescencia.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K017"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T16-K019",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Dehiscencia",
+    "proposition": "El fruto dehiscente se abre al madurar para liberar semillas, como en guisante y judía.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K020"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T16-K020",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Dehiscencia",
+    "proposition": "El indehiscente permanece cerrado al madurar, como en la pipa y la manzana.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K019"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T16-K021",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Consistencia del pericarpo",
+    "proposition": "El pericarpo carnoso es blando y el seco es duro y seco.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K022"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "T16-K022",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Consistencia del pericarpo",
+    "proposition": "Entre los frutos simples secos se distinguen dehiscentes e indehiscentes.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K021"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 10
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 11
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "T16-K023",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Clasificación de frutos secos",
+    "proposition": "Aquenio, sámara, núcula, glande y cariópside se agrupan como secos indehiscentes monospermos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K024"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T16-K024",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Clasificación de frutos secos",
+    "proposition": "Esquizocarpo y lomento se agrupan como secos indehiscentes polispermos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K023"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T16-K025",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Agregados e infrutescencias",
+    "proposition": "La tabla incluye polidrupa, polibaya y cinorrodón entre los agregados carnosos y polisámara y polifolículo entre los secos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K026"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T16-K026",
+    "topic": 16,
+    "section": "3. Criterios de clasificación",
+    "concept": "Agregados e infrutescencias",
+    "proposition": "La cúpula del castaño se presenta como infrutescencia seca.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K025"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "T16-K027",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Folículo y legumbre",
+    "proposition": "El folículo deriva de un carpelo y se abre por su sutura.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K028"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T16-K028",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Folículo y legumbre",
+    "proposition": "La legumbre también deriva de un carpelo pero se abre por dos líneas que separan dos valvas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K027"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 12
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T16-K029",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Silicua y cápsula",
+    "proposition": "La silicua procede de dos carpelos abiertos soldados, presenta un falso tabique y se abre longitudinalmente en dos valvas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K030"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T16-K030",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Silicua y cápsula",
+    "proposition": "La cápsula deriva de un gineceo sincárpico y admite distintas formas de apertura.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K029"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "T16-K031",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Aquenio y cariópside",
+    "proposition": "En el aquenio el pericarpo delgado queda libre de la única semilla.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K032"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T16-K032",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Aquenio y cariópside",
+    "proposition": "En la cariópside o grano el pericarpo delgado está íntimamente unido a la única semilla.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K031"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T16-K033",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Núcula y sámara",
+    "proposition": "La nuez o núcula se asemeja al aquenio pero tiene un pericarpo muy duro.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K034"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T16-K034",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Núcula y sámara",
+    "proposition": "La sámara es un aquenio alado adaptado al transporte por viento.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K033",
+      "T16-K035"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T16-K035",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Esquizocarpo",
+    "proposition": "Al madurar el esquizocarpo se separa en tantos mericarpos monospermos como carpelos soldados tenía el ovario.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K034",
+      "T16-K036"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "T16-K036",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Baya",
+    "proposition": "Los frutos simples carnosos descritos son indehiscentes.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K035",
+      "T16-K037"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T16-K037",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Baya",
+    "proposition": "La baya tiene piel muy fina y mesocarpo y endocarpo carnosos, como en plátano, tomate o kiwi.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K036",
+      "T16-K038"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "T16-K038",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Hesperidio",
+    "proposition": "El hesperidio es una baya de cítricos con epicarpo glanduloso delgado, mesocarpo esponjoso y endocarpo jugoso.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K037",
+      "T16-K039"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "T16-K039",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Pepónide",
+    "proposition": "El pepónide es una baya de cucurbitáceas con epicarpo duro, mesocarpo y endocarpo carnosos y placentas carnosas muy desarrolladas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K038",
+      "T16-K040"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T16-K040",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Pepónide",
+    "proposition": "Pepino, sandía, melón y calabaza ejemplifican el pepónide.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K039"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "T16-K041",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Pomo",
+    "proposition": "El pomo tiene piel fina y mesocarpo carnoso.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K042"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T16-K042",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Pomo",
+    "proposition": "Níspero, manzana, pera y membrillo se clasifican como pomos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K041",
+      "T16-K043"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 18
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T16-K043",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Pomo y endocarpo",
+    "proposition": "La descripción general del pomo caracteriza el endocarpo como coriáceo o cartilaginoso.",
+    "conditions": [
+      "Descripción del tipo de fruto, sin asignar una textura exclusiva a la manzana"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K042",
+      "T16-K044"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "T16-K044",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Drupa",
+    "proposition": "La drupa posee epicarpo fino, mesocarpo carnoso y endocarpo leñoso que forma el hueso.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T10-K048",
+      "T16-K043",
+      "T16-K045"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T16-K045",
+    "topic": 16,
+    "section": "3.1. Frutos simples",
+    "concept": "Drupa",
+    "proposition": "Melocotón, ciruela, cereza y aceituna son ejemplos de drupa.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K044"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 19
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T16-K046",
+    "topic": 16,
+    "section": "3.2. Frutos agregados",
+    "concept": "Polidrupa",
+    "proposition": "En la frambuesa los carpelos libres de una flor forman numerosas drupas sobre un receptáculo seco.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "T16-K047",
+    "topic": 16,
+    "section": "3.2. Frutos agregados",
+    "concept": "Polifolículo",
+    "proposition": "En el polifolículo cada carpelo origina un folículo libre sobre el eje, como en Magnolia grandiflora.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K046",
+      "T16-K048"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "T16-K048",
+    "topic": 16,
+    "section": "3.2. Frutos agregados",
+    "concept": "Fresa",
+    "proposition": "Los carpelos libres de la fresa originan aquenios sobre un receptáculo carnoso.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K047"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "T16-K049",
+    "topic": 16,
+    "section": "3.3. Infrutescencias",
+    "concept": "Sicono",
+    "proposition": "En el sicono del higo el eje forma un receptáculo cóncavo y envolvente que encierra los frutos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K050"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "T16-K050",
+    "topic": 16,
+    "section": "3.3. Infrutescencias",
+    "concept": "Sorosis de la piña",
+    "proposition": "La piña ilustrada posee un eje cilíndrico carnoso, brácteas persistentes y frutos tipo baya soldados.",
+    "conditions": [
+      "Ejemplo de la piña"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K049",
+      "T16-K051"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "T16-K051",
+    "topic": 16,
+    "section": "3.3. Infrutescencias",
+    "concept": "Mora",
+    "proposition": "La infrutescencia de Morus nigra reúne drupas procedentes de flores femeninas distintas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K050",
+      "T16-K052"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T16-K052",
+    "topic": 16,
+    "section": "3.3. Infrutescencias",
+    "concept": "Frambuesa y mora",
+    "proposition": "Las drupas de la frambuesa proceden de una flor y las de la mora de Morus nigra de flores diferentes.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K051"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 20
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "T16-K053",
+    "topic": 16,
+    "section": "4. Histología de la pared",
+    "concept": "Fruto carnoso",
+    "proposition": "En la pared del fruto carnoso se desarrolla abundante parénquima.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K054"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T16-K054",
+    "topic": 16,
+    "section": "4. Histología de la pared",
+    "concept": "Fruto carnoso",
+    "proposition": "La maduración modifica textura, color, sabor y aroma.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K053",
+      "T16-K055"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T16-K055",
+    "topic": 16,
+    "section": "4. Histología de la pared",
+    "concept": "Fruto carnoso",
+    "proposition": "La naturaleza del endocarpo es un criterio principal para diferenciar los tipos carnosos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K054"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "id": "T16-K056",
+    "topic": 16,
+    "section": "4. Histología de la pared",
+    "concept": "Fruto seco",
+    "proposition": "El fruto seco desarrolla escaso parénquima y pocas capas celulares en cada región del pericarpo.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K057"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T16-K057",
+    "topic": 16,
+    "section": "4. Histología de la pared",
+    "concept": "Fruto seco",
+    "proposition": "Durante la maduración pierde agua y se seca la pared del fruto.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K056"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "T16-K058",
+    "topic": 16,
+    "section": "5. Origen y función de la semilla",
+    "concept": "Semilla",
+    "proposition": "La semilla se desarrolla a partir del óvulo fecundado dentro del ovario.",
+    "conditions": [
+      "Angiospermas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K059"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "T16-K059",
+    "topic": 16,
+    "section": "5. Origen y función de la semilla",
+    "concept": "Semilla",
+    "proposition": "Permite originar un individuo que combina caracteres hereditarios de ambos progenitores y facilita la dispersión.",
+    "conditions": [
+      "Angiospermas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K058"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "T16-K060",
+    "topic": 16,
+    "section": "5. Origen y función de la semilla",
+    "concept": "Destino de los tejidos",
+    "proposition": "La pared ovárica da lugar al pericarpo y los tegumentos del óvulo a la testa.",
+    "conditions": [
+      "Doble fecundación de angiospermas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K061"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 30
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "T16-K061",
+    "topic": 16,
+    "section": "5. Origen y función de la semilla",
+    "concept": "Destino de los tejidos",
+    "proposition": "De la fecundación de la ovocélula deriva el embrión 2n y de la fusión con los núcleos polares deriva el endospermo 3n.",
+    "conditions": [
+      "Doble fecundación de angiospermas"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K060"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 30
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "T16-K062",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Partes de la semilla",
+    "proposition": "La estructura de la semilla descrita comprende testa, embrión y endospermo o albumen.",
+    "conditions": [],
+    "exceptions": [
+      "El endospermo puede reducirse o desaparecer en la semilla madura."
+    ],
+    "relatedIds": [
+      "T16-K063"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 31
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "id": "T16-K063",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Testa",
+    "proposition": "La testa diploide deriva por mitosis de los tegumentos y protege al embrión.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K072",
+      "T16-K062",
+      "T16-K064"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T16-K064",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Testa",
+    "proposition": "Pelos y alas favorecen el transporte aéreo y cubiertas impermeables o corchosas el transporte acuático.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K063",
+      "T16-K065"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T16-K065",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Testa",
+    "proposition": "Las testas carnosas, duras o pegajosas se relacionan con dispersión animal.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K064"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "T16-K066",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Endospermo",
+    "proposition": "El endospermo triploide se forma por mitosis del núcleo del endospermo y rodea al embrión bajo la testa.",
+    "conditions": [
+      "Angiospermas con endospermo"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T15-K070",
+      "T16-K067"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "id": "T16-K067",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Endospermo",
+    "proposition": "El albumen acumula glúcidos, proteínas y grasas para alimentar al embrión.",
+    "conditions": [
+      "Angiospermas con endospermo"
+    ],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K066"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "id": "T16-K068",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Reservas y cotiledones",
+    "proposition": "En muchas dicotiledóneas los dos cotiledones absorben casi todo el endospermo y resultan semillas exoalbuminosas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K069"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 33
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 34
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "T16-K069",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Reservas y cotiledones",
+    "proposition": "En las monocotiledóneas ilustradas se conserva un endospermo grande y el embrión tiene un cotiledón.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K068"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 33
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 34
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "T16-K070",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Habichuela y trigo",
+    "proposition": "La habichuela permite distinguir cotiledón, primeras hojas, epicótilo, hipocótilo y radícula.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K071"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 34
+      }
+    ]
+  },
+  {
+    "id": "T16-K071",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Habichuela y trigo",
+    "proposition": "En el grano de trigo la imagen distingue pericarpo, endospermo y embrión.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K070"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 34
+      }
+    ]
+  },
+  {
+    "id": "T16-K072",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Embrión",
+    "proposition": "El embrión diploide se forma por mitosis del zigoto y originará una nueva planta.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T13-K001",
+      "T15-K068",
+      "T16-K073"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 35
+      }
+    ]
+  },
+  {
+    "id": "T16-K073",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Embrión",
+    "proposition": "El hipocótilo es el tallo embrionario y los cotiledones son hojas embrionarias.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K072",
+      "T16-K074"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 35
+      }
+    ]
+  },
+  {
+    "id": "T16-K074",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Embrión",
+    "proposition": "La plúmula origina tallo, hojas y ramas y la radícula da lugar a la raíz principal.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K073"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 35
+      }
+    ]
+  },
+  {
+    "id": "T16-K075",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Número de cotiledones",
+    "proposition": "Las monocotiledóneas presentan un cotiledón, las dicotiledóneas dos y las gimnospermas del tema varios.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T08-K018",
+      "T16-K076"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 35
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 36
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "T16-K076",
+    "topic": 16,
+    "section": "6. Estructura de la semilla",
+    "concept": "Número de cotiledones",
+    "proposition": "El piñón y la plántula de pino ilustran la presencia de varios cotiledones.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K075"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "T16-K077",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Dispersión",
+    "proposition": "Alejarse de la planta madre reduce la competencia entre plántulas y facilita colonizar lugares con condiciones adecuadas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K078"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 39
+      }
+    ]
+  },
+  {
+    "id": "T16-K078",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Dispersión",
+    "proposition": "Pueden dispersarse semillas, frutos enteros, fragmentos de frutos o infrutescencias e incluso la planta completa.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K077"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 39
+      }
+    ]
+  },
+  {
+    "id": "T16-K079",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Autocoria",
+    "proposition": "En la autocoria descrita la apertura explosiva del fruto produce la dispersión mecánica.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K080"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 39
+      }
+    ]
+  },
+  {
+    "id": "T16-K080",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Autocoria",
+    "proposition": "Ecballium, Geranium y Erodium se ilustran como ejemplos de autocoria.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K079"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 39
+      }
+    ]
+  },
+  {
+    "id": "T16-K081",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Hidrocoria",
+    "proposition": "La dispersión por agua es frecuente en plantas costeras, acuáticas y de pantanos.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K082"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 40
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "id": "T16-K082",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Hidrocoria",
+    "proposition": "Los tejidos impermeables y corchosos favorecen la flotación de frutos y semillas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K081"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 40
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "id": "T16-K083",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Ejemplos de hidrocoria",
+    "proposition": "Los frutos de Cocos nucifera pueden flotar en el mar y germinar al llegar a la playa.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K084"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "T16-K084",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Ejemplos de hidrocoria",
+    "proposition": "En Rumex la flotación depende de excrecencias suberificadas procedentes del perianto.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K083",
+      "T16-K085"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "T16-K085",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Ejemplos de hidrocoria",
+    "proposition": "Las vainas flotantes de Entada gigas pueden alcanzar 2 m y sus semillas unos 5 cm.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K084",
+      "T16-K086"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "T16-K086",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Coco de mar",
+    "proposition": "La semilla de Lodoicea maldivica puede pesar 20 kg y el tema sitúa el origen de la especie en las Seychelles.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K085",
+      "T16-K087"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "id": "T16-K087",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Anemocoria",
+    "proposition": "El viento dispersa unidades diminutas o provistas de alas o pelos que las mantienen suspendidas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K086",
+      "T16-K088"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "T16-K088",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Anemocoria",
+    "proposition": "El vilano del aquenio de diente de león y las semillas aladas de pino ilustran la anemocoria.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K087",
+      "T16-K089"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "T16-K089",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Anemocoria",
+    "proposition": "En la barrilla el viento puede arrastrar la planta seca completa.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K088"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "T16-K090",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Zoocoria",
+    "proposition": "En la endozoocoria los animales ingieren frutos o semillas y los liberan con las heces.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K091"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 43
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 44
+      }
+    ]
+  },
+  {
+    "id": "T16-K091",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Zoocoria",
+    "proposition": "En la exozoocoria los frutos o semillas se adhieren externamente mediante pelos, ganchos o superficies pegajosas.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K090",
+      "T16-K092"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 43
+      },
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 44
+      }
+    ]
+  },
+  {
+    "id": "T16-K092",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Endozoocoria",
+    "proposition": "El color atractivo, los cambios de color al madurar y los azúcares favorecen la ingestión, mientras las semillas están protegidas frente a la digestión.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K091",
+      "T16-K093"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 43
+      }
+    ]
+  },
+  {
+    "id": "T16-K093",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Exozoocoria",
+    "proposition": "Los elaiosomas contienen aceites nutritivos y las hormigas transportan semillas de acacia que los presentan.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K092",
+      "T16-K094"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 44
+      }
+    ]
+  },
+  {
+    "id": "T16-K094",
+    "topic": 16,
+    "section": "7. Dispersión de frutos y semillas",
+    "concept": "Exozoocoria",
+    "proposition": "Las bayas de muérdago ilustran la adhesión mediante viscina.",
+    "conditions": [],
+    "exceptions": [],
+    "relatedIds": [
+      "T16-K093"
+    ],
+    "references": [
+      {
+        "file": "Tema16-El Fruto y la semilla.pdf",
+        "page": 44
+      }
+    ]
+  }
+]
