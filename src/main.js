@@ -1,7 +1,7 @@
 import {modes,validateBank,validateProgress,eligible,generate,score,total,analyze} from './core.js'
 import {storage} from './store.js'
+import defaultBank from '../question_bank/published/expanded.json'
 
-const pilot = Object.values(import.meta.glob('../question_bank/published/pilot.json',{eager:true,import:'default'}))[0]
 const $ = s=>document.querySelector(s)
 const main = $('main')
 const paths = {
@@ -286,8 +286,8 @@ function banks() {
 
 try {
   bank=await storage('bank')
-  if (!bank) {
-    bank=pilot?validateBank(pilot):{schemaVersion:1,bankVersion:'Sin banco',questions:[]}
+  if (!bank || bank.bankVersion === '1.0.0-pilot.1') {
+    bank=validateBank(defaultBank)
     await storage('bank',bank)
   }
   sessions=await storage('sessions')||[]

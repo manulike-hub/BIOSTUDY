@@ -1,5 +1,5 @@
 # BioStudy
-Aplicación local de estudio de Biología, temas 8–16. El primer inicio carga `question_bank/published/pilot.json` en IndexedDB. El banco incluye 30 preguntas y 120 afirmaciones. No se requiere cuenta, backend ni conexión después de instalar las dependencias.
+Aplicación local de estudio de Biología, temas 8–16. El banco predeterminado es `question_bank/published/expanded.json`, con 100 preguntas y 400 afirmaciones. Al iniciar, BioStudy instala este banco en IndexedDB si aún no hay uno o si el activo es el piloto. Las sesiones guardadas y los demás bancos importados se conservan. `question_bank/published/pilot.json` queda como respaldo. No se requiere cuenta, backend ni conexión después de instalar las dependencias.
 
 ## Ejecución en Windows
 
